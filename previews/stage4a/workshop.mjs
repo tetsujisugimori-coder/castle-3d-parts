@@ -7,9 +7,10 @@ const $=id=>document.getElementById(id);
 const host=$('viewport'),status=$('status'),root=new URL('../../',import.meta.url);
 const msg=(state,text)=>{status.dataset.state=state;status.textContent=text};
 const gatePage=document.body.dataset.model==='west-gate-left';
-const wave2=document.body.dataset.model==='west-gate-wave2';
+const wave3=document.body.dataset.model==='west-gate-wave3';
+const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
 const viewing=(gatePage||wave2)&&document.body.dataset.view==='exhibit';
-const modelRoot=wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const modelRoot=wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -28,11 +29,12 @@ try{
   let initialText=exampleText,wave2Preset=null,initialPreset='closed';
   if(wave2){
     const [{poseDocument,poses},designText,leftText]=await Promise.all([
-      import('../../assembly/stage4b-wave2/poses.mjs'),
+      wave3?import('../../assembly/stage4b-wave3/poses.mjs'):import('../../assembly/stage4b-wave2/poses.mjs'),
       fetchText(modelRoot+'design.json'),fetchText('assembly/stage4b/example.json')
     ]);
     const design=parseUniqueJson(designText),left=parseUniqueJson(leftText);
-    wave2Preset=key=>poseDocument(catalog,design,left,key);
+    const predecessors=wave3?{left,d1:parseUniqueJson(await fetchText('assembly/stage4b-wave2/design.json'))}:left;
+    wave2Preset=key=>poseDocument(catalog,design,predecessors,key);
     if(await wave2Preset('closed')!==exampleText)throw Error('固定基準姿勢の不一致');
     const linked=new URLSearchParams(location.search).get('pose');
     if(Object.hasOwn(poses,linked)){
