@@ -81,6 +81,7 @@ try{
    await page.goto(home,{waitUntil:'domcontentloaded'});
    await go(page,'west-gate-wave3',newGallery,true);
    await counts(page,31,14);assert(!(await overflow()));chk('public gallery route by keyboard and 31 rendered at viewport');
+   if(width===1280&&reducedMotion==="no-preference") await page.screenshot({path:resolve(out,"exhibit-desktop.png"),fullPage:true});
    const hashes=new Set();
    for(const p of ['closed','left','right','both']){
     await preset(page,p,true);await counts(page,31,14);
@@ -98,6 +99,7 @@ try{
    await preset(page,'right');
    await go(page,'open-wave2-workshop',newWorkshop+'?pose=right',true);
    await counts(page,31,14);assert(!(await overflow()));chk('workshop transfers prescribed pose and responsive display');
+   if(width===1280&&reducedMotion==="no-preference") await page.screenshot({path:resolve(out,"workshop-desktop.png"),fullPage:true});
    assert.deepEqual(await save(page),await presetDoc('right'));chk('right pose save includes rotation and connections');
    for(const p of ['left','closed','both']){
     await preset(page,p,true);

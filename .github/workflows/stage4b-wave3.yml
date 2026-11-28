@@ -131,9 +131,9 @@ jobs:
           dpkg-query -W blender freecad-python3 > "$out/versions.txt"
           sha256sum -c docs/stage4b/wave3-SHA256SUMS | tee "$out/asset-checks.log"
           node scripts/stage4b/wave3/poses-json.mjs > "$out/poses.json"
-          python3 -B scripts/stage4b/wave3/native.py |& tee "$out/freecad.log"
+          python3 -B scripts/stage4b/wave3/native.py --mesh "$out/native-mesh.json" |& tee "$out/freecad.log"
           python3 -B scripts/stage4b/wave3/sweep.py "$out/poses.json" "$out/sweep.json" |& tee "$out/sweep.log"
-          blender --background --factory-startup --python-exit-code 1 --python scripts/stage4b/wave3/mesh.py -- check |& tee "$out/blender.log"
+          blender --background --factory-startup --python-exit-code 1 --python scripts/stage4b/wave3/mesh.py -- check "$out/native-mesh.json" |& tee "$out/blender.log"
       - name: Hash native evidence
         if: always() && env.STAGE4B_NATIVE_OUT != ''
         shell: bash
