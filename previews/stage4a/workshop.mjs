@@ -7,10 +7,11 @@ const $=id=>document.getElementById(id);
 const host=$('viewport'),status=$('status'),root=new URL('../../',import.meta.url);
 const msg=(state,text)=>{status.dataset.state=state;status.textContent=text};
 const gatePage=document.body.dataset.model==='west-gate-left';
+const wave4=document.body.dataset.model==='wooden-defence-wave4';
 const wave3=document.body.dataset.model==='west-gate-wave3';
 const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
-const viewing=(gatePage||wave2)&&document.body.dataset.view==='exhibit';
-const modelRoot=wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const viewing=(gatePage||wave2||wave4)&&document.body.dataset.view==='exhibit';
+const modelRoot=wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -40,6 +41,18 @@ try{
     if(Object.hasOwn(poses,linked)){
       initialText=await wave2Preset(linked);
       initialPreset=linked;
+    }
+  }
+  if(wave4){
+    const [{poseDocument,presets},layoutText]=await Promise.all([
+      import('../../assembly/stage4b-wave4/poses.mjs'),fetchText(modelRoot+'layout.json')
+    ]);
+    const layout=parseUniqueJson(layoutText);
+    wave2Preset=key=>poseDocument(catalog,layout,key);
+    if(await wave2Preset('closed')!==exampleText)throw Error('固定基準姿勢の不一致');
+    const linked=new URLSearchParams(location.search).get('pose');
+    if(presets.includes(linked)&&!['fence','gate'].includes(linked)){
+      initialText=await wave2Preset(linked);initialPreset=linked;
     }
   }
   const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'});
@@ -187,7 +200,7 @@ try{
     if(file.size>MAX_IMPORT_BYTES)throw Error('ファイルが大きすぎます。');
     await controller.load(await file.text());
   },'ファイルを読み込みました。');
-  $('example').onclick=()=>run(async()=>{await controller.load(exampleText);if(wave2)setWave2Preset('closed')},gatePage?'左門扉の初期配置に戻しました。':'代表配置に戻しました。',gatePage?'B01':'F01');
+  $('example').onclick=()=>run(async()=>{await controller.load(exampleText);if(wave2||wave4)setWave2Preset('closed')},gatePage?'左門扉の初期配置に戻しました。':'代表配置に戻しました。',gatePage?'B01':'F01');
   $('fit').onclick=()=>fit();$('turn').onclick=()=>{camera.position.sub(orbit.target).applyAxisAngle(new THREE.Vector3(0,1,0),Math.PI/6).add(orbit.target);orbit.update()};
   function zoom(scale){
     const d=camera.position.clone().sub(orbit.target);
@@ -233,10 +246,10 @@ try{
   function setWave2Preset(key){
     for(const b of document.querySelectorAll('button[data-preset]'))b.setAttribute('aria-pressed',String(b.dataset.preset===key));
     const link=$('open-wave2-workshop');
-    if(link)link.href='../workshop/'+(['closed','left','right','both'].includes(key)?'?pose='+key:'');
+    if(link)link.href='../workshop/'+((wave4?['closed','half','open','extension']:['closed','left','right','both']).includes(key)?'?pose='+key:'');
     $('wave2-state').textContent=key?document.querySelector('button[data-preset="'+key+'"]').textContent:'編集・読込済みの配置';
   }
-  if(wave2){
+  if(wave2||wave4){
     for(const button of document.querySelectorAll('button[data-preset]')){
       button.onclick=()=>run(async()=>{
         await controller.load(await wave2Preset(button.dataset.preset));

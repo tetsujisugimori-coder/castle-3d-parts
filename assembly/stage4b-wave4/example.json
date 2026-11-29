@@ -1,0 +1,68 @@
+{
+  "basis": "D",
+  "catalog_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+  "connections": [
+    {
+      "a": {
+        "instance_id": "F01",
+        "port": "right"
+      },
+      "b": {
+        "instance_id": "G01",
+        "port": "left"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "G01",
+        "port": "right"
+      },
+      "b": {
+        "instance_id": "F02",
+        "port": "left"
+      }
+    }
+  ],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "PAL-U01",
+      "id": "F01",
+      "pose": null,
+      "revision": "B0",
+      "translation_m": [
+        -3.525,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "GATE-SIMPLE-01",
+      "id": "G01",
+      "pose": "B0",
+      "revision": "stage3a-fixed",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "PAL-U01",
+      "id": "F02",
+      "pose": null,
+      "revision": "B0",
+      "translation_m": [
+        3.525,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "58b9afc41d003ab4d2dfa2bcbf0eaad142925436819b1aa4941f64028bbb668a"
+}

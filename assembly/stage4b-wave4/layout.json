@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "basis": "D",
+  "catalog_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+  "instances": [
+    {
+      "id": "F01",
+      "definition_id": "PAL-U01",
+      "revision": "B0",
+      "pose": null,
+      "translation_m": [
+        -3.525,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "id": "G01",
+      "definition_id": "GATE-SIMPLE-01",
+      "revision": "stage3a-fixed",
+      "pose": "B0",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "id": "F02",
+      "definition_id": "PAL-U01",
+      "revision": "B0",
+      "pose": null,
+      "translation_m": [
+        3.525,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "connections": [
+    {
+      "a": {
+        "instance_id": "F01",
+        "port": "right"
+      },
+      "b": {
+        "instance_id": "G01",
+        "port": "left"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "G01",
+        "port": "right"
+      },
+      "b": {
+        "instance_id": "F02",
+        "port": "left"
+      }
+    }
+  ]
+}

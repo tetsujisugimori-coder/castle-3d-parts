@@ -164,7 +164,13 @@
       "historical_form": "UNKNOWN",
       "historical_dimensions": "UNKNOWN",
       "placement": "NOT_AUTHORIZED",
-      "note": "PAL-ASSEMBLY B0 U01。B1/B2を混同せず、採用版は城側で固定。"
+      "note": "PAL-ASSEMBLY B0 U01。B1/B2を混同せず、採用版は城側で固定。",
+      "stage4b_wave4_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "PAL-GATE-REFERENCE-D",
+        "handoff": "docs/stage4b/wooden-defence-wave4.md",
+        "adoption": "NOT_AUTHORIZED"
+      }
     },
     {
       "id": "YAM-007",
@@ -180,7 +186,13 @@
       "historical_form": "UNKNOWN",
       "historical_dimensions": "UNKNOWN",
       "placement": "NOT_AUTHORIZED",
-      "note": "GATE-SIMPLE-01 B0姿勢と既存監査の接続を再利用。西木戸口模型への自動置換禁止。"
+      "note": "GATE-SIMPLE-01 B0姿勢と既存監査の接続を再利用。西木戸口模型への自動置換禁止。",
+      "stage4b_wave4_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "PAL-GATE-REFERENCE-D",
+        "handoff": "docs/stage4b/wooden-defence-wave4.md",
+        "adoption": "NOT_AUTHORIZED"
+      }
     },
     {
       "id": "YAM-008",
