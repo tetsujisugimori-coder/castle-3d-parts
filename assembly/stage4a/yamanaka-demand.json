@@ -105,11 +105,16 @@
         "pages_run": 46078977673
       },
       "stage4b_wave3_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "status": "RELEASED_TRIAL_CANDIDATE_D2",
         "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "4fc6e431457d5610b1cd256cdf8f8eee8596ff46",
+        "library_release_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+        "release_pull_request": 59,
+        "pages_run": 46254686085,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67"
       }
     },
     {
@@ -143,11 +148,16 @@
         "pages_run": 46078977673
       },
       "stage4b_wave3_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "status": "RELEASED_TRIAL_CANDIDATE_D2",
         "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "4fc6e431457d5610b1cd256cdf8f8eee8596ff46",
+        "library_release_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+        "release_pull_request": 59,
+        "pages_run": 46254686085,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67"
       }
     },
     {
