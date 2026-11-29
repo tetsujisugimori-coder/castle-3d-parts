@@ -57,3 +57,5 @@ await writeFile(metadata,JSON.stringify(version,null,2)+'\n');
 console.log('Stage 4-B left leaf: fixed models and both workshop entry points included.');
 
 await import('./stage4b/wave2/site.mjs');
+
+await import('./stage4b/wave3/site.mjs');

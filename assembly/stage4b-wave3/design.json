@@ -1,0 +1,14 @@
+{
+  "revision": "D2",
+  "basis": "D",
+  "unit": "mm",
+  "frame": "right-handed-Z-up",
+  "baseline": "1cf2f8318b242a23545afe1a8b6d4f4ed16ecd62",
+  "post_centres_mm": [[-2300,200,0],[2300,200,0]],
+  "beam_origin_mm": [0,200,3000],
+  "parts": {
+    "YAM-WEST-FOOT": {"stem":"west-gate-foot","node":"WestGateFoot","label":"柱脚台（D2・左右共通）","material":"石色（展示上の仮定）","bounds_mm":[-230,-230,-150,230,230,0],"color":[0.48,0.45,0.38,1]},
+    "YAM-WEST-BASE": {"stem":"west-gate-base","node":"WestGateBase","label":"仮基礎（D2・左右共通）","material":"土色（展示上の仮定）","bounds_mm":[-360,-360,-200,360,360,0],"color":[0.37,0.33,0.29,1]},
+    "YAM-WEST-LINTEL": {"stem":"west-gate-lintel","node":"WestGateLintel","label":"上部横架材（D2）","material":"木色（展示上の仮定）","bounds_mm":[-2750,-195,0,2750,195,390],"color":[0.46,0.25,0.13,1]}
+  }
+}

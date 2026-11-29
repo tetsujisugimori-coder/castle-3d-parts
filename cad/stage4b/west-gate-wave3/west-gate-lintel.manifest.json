@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "assembly_id": "YAM-WEST-LINTEL",
+  "revision": "D2",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "material": "木色（展示上の仮定）",
+  "ports": {
+    "L-seat": {
+      "point_m": [
+        -2.3,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "type": "west-gate-d2-lintel"
+    },
+    "R-seat": {
+      "point_m": [
+        2.3,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "type": "west-gate-d2-lintel"
+    }
+  },
+  "files": {
+    "glb": {
+      "path": "west-gate-lintel.glb",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-lintel.glb",
+      "sha256": "cb78f2fb5c0d3b38755e08493aa7933876f51d96179907fcfcc2125214bbbe42"
+    },
+    "cad": {
+      "path": "west-gate-lintel.FCStd",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-lintel.FCStd",
+      "sha256": "ee1e8b38052b37fd1c0b0e881bbece02c0fb9d4546c4ff0b98935ab916fad272"
+    },
+    "step": {
+      "path": "west-gate-lintel.step",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-lintel.step",
+      "sha256": "f35bdfa4f15b917e93a75fdd3b3f915591ae8f77e64a0f43fa7ae7a4728baf91"
+    },
+    "blender": {
+      "path": "west-gate-lintel.blend",
+      "repository_path": "blender/stage4b/wave3/west-gate-lintel.blend",
+      "sha256": "4070476e7dc3be2009c6a0243803334ff0a690b1314bed82fa3c11df39fc97fb"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "WestGateLintel",
+      "bounds_m": [
+        -2.75,
+        -0.195,
+        0,
+        2.75,
+        0.195,
+        0.39
+      ]
+    }
+  ]
+}

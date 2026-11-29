@@ -103,6 +103,13 @@
         "library_release_commit": "8f07c93ce0ed9a68dcae03d0debb5fd21ba43e6d",
         "release_pull_request": 56,
         "pages_run": 46078977673
+      },
+      "stage4b_wave3_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
+        "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
+        "handoff": "docs/stage4b/west-gate-wave3.md",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {
@@ -134,6 +141,13 @@
         "library_release_commit": "8f07c93ce0ed9a68dcae03d0debb5fd21ba43e6d",
         "release_pull_request": 56,
         "pages_run": 46078977673
+      },
+      "stage4b_wave3_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
+        "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
+        "handoff": "docs/stage4b/west-gate-wave3.md",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {

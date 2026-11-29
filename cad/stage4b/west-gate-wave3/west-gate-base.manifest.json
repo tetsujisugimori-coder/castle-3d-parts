@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "assembly_id": "YAM-WEST-BASE",
+  "revision": "D2",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "material": "土色（展示上の仮定）",
+  "ports": {
+    "top": {
+      "point_m": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "type": "west-gate-d2-base"
+    }
+  },
+  "files": {
+    "glb": {
+      "path": "west-gate-base.glb",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-base.glb",
+      "sha256": "b544820e9505e742264a53ae7d91dfa28280d5221a832e68f70030ed10a8fa55"
+    },
+    "cad": {
+      "path": "west-gate-base.FCStd",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-base.FCStd",
+      "sha256": "f3189cc09c83852b69e747f829989973606545bc63f4665c496740f232b23e70"
+    },
+    "step": {
+      "path": "west-gate-base.step",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-base.step",
+      "sha256": "9d59c3a3fbaad1bc0e9a923eace700aa419d6339a259ad0973aa4bece91165b5"
+    },
+    "blender": {
+      "path": "west-gate-base.blend",
+      "repository_path": "blender/stage4b/wave3/west-gate-base.blend",
+      "sha256": "8d927ff5e3e919376b029854b75be161d24097082a6a7b5ecedf4d052c01d5d1"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "WestGateBase",
+      "bounds_m": [
+        -0.36,
+        -0.36,
+        -0.2,
+        0.36,
+        0.36,
+        0
+      ]
+    }
+  ]
+}

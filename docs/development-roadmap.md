@@ -14,4 +14,8 @@ Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4
 - [Issue #55](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/55)・[PR #56](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/56)：D1の左右門扉・門柱・支持部品を限定受入。対象HEAD `4b50b1517dc315cbc356cf02859a62f633d0548d`、mainマージ／公開コミット `8f07c93ce0ed9a68dcae03d0debb5fd21ba43e6d`、両者同一tree `3cbd845807f63f3819b91ba90493e41d24197697`。[Pages run 46078977673](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46078977673) 成功。
 - [需要台帳](../assembly/stage4a/yamanaka-demand.json) の YAM-004/005 はライブラリ公開済みの試験導入候補。採用・配置は未承認で、山中城側の成果は変更しない。
 - WebKit専用APTの `file://` 混在検出は非阻害P3としてOPEN。ランナーや設定の変更・一般化時に混在入力の負対照を行う。実機Safari、連続開閉全域、実物の荷重・抜け止め、現地適合・史実寸法は未確認。既存Stage 3の一般判定は不変。
-- 第3便の候補は引き続き構想段階。制作開始は未承認で、着手しない。
+- 当時の第3便候補は構想段階で、制作開始は未承認だった。現在の承認範囲は下節と #58 を参照。
+
+### Stage 4-B 第3便：柱脚支持と上部横架材
+
+[#58](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/58)。建築組立単位の試作D2としてD1の4,600mmを維持し、左右の柱脚台・仮基礎・上部横架材を追加する。推定Cの4,200mmとは別構成、現地適合・実物安全性・仕口の史料根拠は未確定。有限角度と連続区間のCAD検証、工房・展示の受入、独立レビューと証拠保全を分離する。[設計・引継ぎ仕様](stage4b/west-gate-wave3.md)。
