@@ -9,6 +9,13 @@
 
 Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4b/west-gate-wave2.md)。山中城での試験導入は別判断。第3便候補は基礎・支持と上部構造の設計単位で、史料上確認できない点を最初に切り分ける。
 
+## 2026-12-01：Stage 4-B 第4便の限定受入・公開・供給
+
+- [Issue #61](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/61)・[PR #62](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/62) で、木柵B0 U01・簡易木戸B0・既存左右接続材を使う参考組立 `PAL-GATE-REFERENCE-D` を限定受入。受入HEAD `619cfa2f5eda8ce98cb2deb089bed504326882cc`、mainマージ／公開コミット `347137de2a9c844e27c412d1476cb881a643a828`、共通tree `9f771117f22f492eb751e7cf1af34b7a7ca51289`。
+- 固定版CIは22/22ワークフロー・41/41ジョブ成功。統合後は[main検証](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46448081132)・[Pages公開](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46448081176)が成功。[公開展示室](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave4/exhibit/)・[公開工房](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave4/workshop/)。
+- [需要台帳](../assembly/stage4a/yamanaka-demand.json) YAM-006/007 は公開済みのオフライン試験導入候補。[山中城 Issue #69](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/69) に固定版、座標系、元配置、原本とSHA-256を供給済み。山中城での採用・配置は未承認。
+- [固定設計・制約](stage4b/wooden-defence-wave4.md)。木戸の45°・90°は固定比較姿勢。連続開閉、現地適合、実物強度と安全性、史実・実機Safariは未確認。YAM-008は調査のみ。既存WebKit APT P3の非阻害判定は現行条件に限る。
+
 ## 2026-11-28：Stage 4-B 第2便の限定受入・公開
 
 - [Issue #55](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/55)・[PR #56](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/56)：D1の左右門扉・門柱・支持部品を限定受入。対象HEAD `4b50b1517dc315cbc356cf02859a62f633d0548d`、mainマージ／公開コミット `8f07c93ce0ed9a68dcae03d0debb5fd21ba43e6d`、両者同一tree `3cbd845807f63f3819b91ba90493e41d24197697`。[Pages run 46078977673](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46078977673) 成功。
