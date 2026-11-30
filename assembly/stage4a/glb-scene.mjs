@@ -25,7 +25,9 @@ export function checkAssetManifest(d,m) {
   check(m?.schema_version===1 && m.assembly_id===d.upstream_id &&
     m.revision===(d.pose??d.revision) && m.basis==='D' &&
     m.cad_eligibility==='reference_only','manifest identity mismatch');
-  check(d.pose===null || m.pose_angle_degrees===0,'unexpected gate pose');
+  const angle=d.pose_angle_degrees??0;
+  const knownAngle=d.upstream_id==='GATE-SIMPLE-01'?({B0:0,B1:45,B2:90})[d.pose]:0;
+  check(d.pose===null || (Number.isFinite(angle)&&angle===knownAngle&&m.pose_angle_degrees===angle),'unexpected gate pose');
   check(m.files?.glb?.path===d.glb.split('/').at(-1) &&
     m.files.glb.sha256===d.glb_sha256,'manifest GLB mismatch');
   check(Array.isArray(m.parts)&&m.parts.length>0,'manifest parts missing');

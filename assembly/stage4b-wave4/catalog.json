@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "baseline_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+  "definitions": [
+    {
+      "id": "PAL-U01",
+      "upstream_id": "PAL-ASSEMBLY",
+      "revision": "B0",
+      "pose": null,
+      "subset": "U01",
+      "basis": "D",
+      "eligibility": "reference_only",
+      "manifest": "cad/stage2c/generated/B0/link-manifest.json",
+      "glb": "cad/stage2c/generated/B0/assembly.glb",
+      "glb_sha256": "0a64c2ab5629e43d61b7f3ae719d532bc69322f57b0050af56fe393bb1f5a0cc",
+      "nodes": [
+        "U01_Post_001",
+        "U01_Post_002",
+        "U01_Post_003",
+        "U01_Post_004",
+        "U01_Post_005",
+        "U01_Rail_001",
+        "U01_Rail_002"
+      ],
+      "ports": {
+        "left": {
+          "point_m": [
+            -2.475,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        },
+        "right": {
+          "point_m": [
+            2.475,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        }
+      },
+      "label": "木柵 U01（改訂B0）"
+    },
+    {
+      "id": "GATE-SIMPLE-01",
+      "upstream_id": "GATE-SIMPLE-01",
+      "revision": "stage3a-fixed",
+      "pose": "B0",
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "manifest": "cad/stage3a/generated/B0/link-manifest.json",
+      "glb": "cad/stage3a/generated/B0/assembly.glb",
+      "glb_sha256": "c82d0f634570d3f0e87ced3f432d693e4703a5663d9ff1312e289cc65d02fe69",
+      "nodes": [
+        "GATE_Post_Left",
+        "GATE_Post_Right",
+        "GATE_Beam",
+        "GATE_Door",
+        "GATE_Axis",
+        "GATE_Connector_Left",
+        "GATE_Connector_Right"
+      ],
+      "ports": {
+        "left": {
+          "point_m": [
+            -1.05,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        },
+        "right": {
+          "point_m": [
+            1.05,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        }
+      },
+      "label": "簡易木戸 B0（0°）"
+    },
+    {
+      "id": "GATE-SIMPLE-01-B1",
+      "upstream_id": "GATE-SIMPLE-01",
+      "revision": "stage3a-fixed",
+      "pose": "B1",
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "manifest": "cad/stage3a/generated/B1/link-manifest.json",
+      "glb": "cad/stage3a/generated/B1/assembly.glb",
+      "glb_sha256": "b1246b575cdf637f1e76ffa286d5bde7cda969815696713847d49dda02691e1d",
+      "nodes": [
+        "GATE_Post_Left",
+        "GATE_Post_Right",
+        "GATE_Beam",
+        "GATE_Door",
+        "GATE_Axis",
+        "GATE_Connector_Left",
+        "GATE_Connector_Right"
+      ],
+      "ports": {
+        "left": {
+          "point_m": [
+            -1.05,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        },
+        "right": {
+          "point_m": [
+            1.05,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        }
+      },
+      "label": "簡易木戸 B1（45°比較）",
+      "pose_angle_degrees": 45
+    },
+    {
+      "id": "GATE-SIMPLE-01-B2",
+      "upstream_id": "GATE-SIMPLE-01",
+      "revision": "stage3a-fixed",
+      "pose": "B2",
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "manifest": "cad/stage3a/generated/B2/link-manifest.json",
+      "glb": "cad/stage3a/generated/B2/assembly.glb",
+      "glb_sha256": "7eef6ef4e577bbdfdeca8250817220eb699aacc50ef8dc00efd494e8a2910cd2",
+      "nodes": [
+        "GATE_Post_Left",
+        "GATE_Post_Right",
+        "GATE_Beam",
+        "GATE_Door",
+        "GATE_Axis",
+        "GATE_Connector_Left",
+        "GATE_Connector_Right"
+      ],
+      "ports": {
+        "left": {
+          "point_m": [
+            -1.05,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        },
+        "right": {
+          "point_m": [
+            1.05,
+            -0.1245,
+            1.4666666666666666
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ],
+          "type": "upper-rail-end-v1"
+        }
+      },
+      "label": "簡易木戸 B2（90°比較）",
+      "pose_angle_degrees": 90
+    }
+  ],
+  "limits": {
+    "historical": "UNKNOWN",
+    "physical_strength": "NOT_TESTED",
+    "continuous_motion": "UNKNOWN",
+    "new_cad_verification": "NOT_TESTED",
+    "connection": "ANCHOR_ALIGNMENT_ONLY"
+  }
+}

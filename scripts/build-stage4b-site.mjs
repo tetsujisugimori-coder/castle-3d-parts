@@ -59,3 +59,5 @@ console.log('Stage 4-B left leaf: fixed models and both workshop entry points in
 await import('./stage4b/wave2/site.mjs');
 
 await import('./stage4b/wave3/site.mjs');
+
+await import('./stage4b/wave4/site.mjs');
