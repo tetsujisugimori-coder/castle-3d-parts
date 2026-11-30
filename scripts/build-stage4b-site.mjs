@@ -61,3 +61,5 @@ await import('./stage4b/wave2/site.mjs');
 await import('./stage4b/wave3/site.mjs');
 
 await import('./stage4b/wave4/site.mjs');
+
+await import('./stage4b/wave5/site.mjs');

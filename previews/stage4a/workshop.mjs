@@ -1,5 +1,5 @@
 import {createGlbAssembler} from '../../assembly/stage4a/glb-scene.mjs';
-import {saveAssembly} from '../../assembly/stage4a/contract.mjs';
+import {catalogSha256,saveAssembly} from '../../assembly/stage4a/contract.mjs';
 import {parseUniqueJson} from '../../assembly/stage4a/json-data.mjs';
 import {createWorkshopController,nextPlacement,translationFromFields,portOptions,MAX_IMPORT_BYTES} from '../../assembly/stage4a/workshop-ui.mjs';
 
@@ -8,10 +8,12 @@ const host=$('viewport'),status=$('status'),root=new URL('../../',import.meta.ur
 const msg=(state,text)=>{status.dataset.state=state;status.textContent=text};
 const gatePage=document.body.dataset.model==='west-gate-left';
 const wave4=document.body.dataset.model==='wooden-defence-wave4';
+const wave5=document.body.dataset.model==='wooden-defence-wave5';
+const lockStates=['unlocked','partial','locked','open'];
 const wave3=document.body.dataset.model==='west-gate-wave3';
 const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
-const viewing=(gatePage||wave2||wave4)&&document.body.dataset.view==='exhibit';
-const modelRoot=wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const viewing=(gatePage||wave2||wave4||wave5)&&document.body.dataset.view==='exhibit';
+const modelRoot=wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -28,6 +30,21 @@ try{
     await validateFixedLeaf(catalog,exampleText);
   }
   let initialText=exampleText,wave2Preset=null,initialPreset='closed';
+  let lockActions=null,lockLayout=null,observedGate=null,isolatedObservation=null,wave4Catalog=null,wave4Digest=null;
+  if(wave5){
+    const [actions,layoutText,priorText]=await Promise.all([
+      import('../../assembly/stage4b-wave5/poses.mjs'),fetchText(modelRoot+'layout.json'),
+      fetchText('assembly/stage4b-wave4/catalog.json')
+    ]);
+    lockActions=actions;lockLayout=parseUniqueJson(layoutText);
+    wave4Catalog=parseUniqueJson(priorText);wave4Digest=await catalogSha256(wave4Catalog);
+    if(await actions.poseDocument(catalog,lockLayout,'unlocked')!==exampleText)throw Error('閉鎖解除の固定配置と不一致');
+    const linked=new URLSearchParams(location.search).get('pose');
+    if(lockStates.includes(linked)){
+      initialText=await actions.poseDocument(catalog,lockLayout,linked);
+    }
+    observedGate=parseUniqueJson(initialText);
+  }
   if(wave2){
     const [{poseDocument,poses},designText,leftText]=await Promise.all([
       wave3?import('../../assembly/stage4b-wave3/poses.mjs'):import('../../assembly/stage4b-wave2/poses.mjs'),
@@ -123,6 +140,33 @@ try{
     el.replaceChildren(...options);
     if([...el.options].some(o=>o.value===keep))el.value=keep;
   }
+  // Before acting, classify the loaded instance, not the last button pressed.
+  // This remains correct after v2 restoration or after moving/adding other parts.
+  const simpleGate='GATE-SIMPLE-01';
+  const lockState=i=>{const key=i?lockActions.gatePreset(i.definition_id):null;return lockStates.includes(key)?key:null};
+  const lockTarget=a=>{
+    if(!a)return null;
+    const isGate=i=>lockState(i)!==null||i.definition_id===simpleGate;
+    return a.instances.find(i=>i.id===selected&&isGate(i))??a.instances.find(i=>i.id==='G01'&&isGate(i))??null;
+  };
+  function syncLock(a,ready){
+    const target=lockTarget(viewing?observedGate:a),pose=lockState(target);
+    const displayed=isolatedObservation??pose;
+    for(const b of document.querySelectorAll('button[data-lock-pose]')){
+      const state=b.dataset.lockPose;
+      b.disabled=!ready||(lockStates.includes(state)&&!pose);
+      b.setAttribute('aria-pressed',String(state===displayed));
+    }
+    const install=$('wave5-install'),remove=$('wave5-remove');
+    if(install)install.disabled=!ready||target?.definition_id!==simpleGate;
+    if(remove)remove.disabled=!ready||!pose;
+    const name=document.querySelector('button[data-lock-pose][aria-pressed="true"]')?.textContent;
+    $('wave5-state').textContent=name??(target?.definition_id===simpleGate?'簡易木戸（閂未装着）':'閂付き木戸なし');
+    $('wave5-lock-state').textContent=pose?document.querySelector('button[data-lock-pose="'+pose+'"]').textContent:target?.definition_id===simpleGate?'閂なし':'対象なし';
+    $('wave5-target').textContent=target?.id??'—';
+    const transfer=$('open-wave5-workshop');
+    if(transfer)transfer.href='../workshop/'+(pose?'?pose='+pose:'');
+  }
   function syncEnabled(){
     const a=controller.snapshot(),ready=Boolean(a)&&!busy&&!lost;
     for(const el of document.querySelectorAll('[data-edit]'))el.disabled=!ready;
@@ -130,6 +174,7 @@ try{
     for(const el of document.querySelectorAll('button[data-view], button[data-preset]'))el.disabled=!view||lost||busy;
     for(const el of document.querySelectorAll('[data-connect]'))el.disabled=!ready||!$('port-a').value||!$('port-b').value;
     $('disconnect').disabled=!ready||!$('connection').value;
+    if(wave5)syncLock(a,ready);
   }
   function fillSelection(a){
     const i=a.instances.find(i=>i.id===selected);
@@ -168,7 +213,8 @@ try{
   const edit=(command,success,preferred)=>run(()=>controller.edit(command()),success,preferred);
   const current=()=>controller.snapshot().instances.find(i=>i.id===selected);
   const pair=()=>({a:JSON.parse($('port-a').value),b:JSON.parse($('port-b').value)});
-  setOptions($('definition'),catalog.definitions.map(d=>opt(label(d),d.id)));
+  const addable=new Set(['PAL-U01',simpleGate,'GATE-LOCK-01-UNLOCKED']);
+  setOptions($('definition'),catalog.definitions.filter(d=>!wave5||addable.has(d.id)).map(d=>opt(label(d),d.id)));
   function select(id){
     if(busy||lost)return;
     selected=id;$('instance').value=id;
@@ -179,7 +225,7 @@ try{
   for(const id of ['port-a','port-b','connection'])$(id).onchange=syncEnabled;
   $('add').onclick=()=>{
     let id='';
-    return edit(()=>{const op=nextPlacement(controller.snapshot(),$('definition').value);id=op.id;return op},'部品を追加しました。',()=>id);
+    return edit(()=>{const definition=$('definition').value;if(wave5&&!addable.has(definition))throw Error('追加できるのは固定初期部品のみです');const op=nextPlacement(controller.snapshot(),definition);id=op.id;return op},'部品を追加しました。',()=>id);
   };
   $('move').onclick=()=>edit(()=>({kind:'move',id:selected,translation_m:translationFromFields(['x','y','z'].map(k=>$(k).value))}),'座標を更新しました。');
   for(const [id,step] of [['left',3],['right',1]])$(id).onclick=()=>edit(()=>({kind:'rotate',id:selected,yaw_quarters:(current().yaw_quarters+step)%4}),'回転しました。');
@@ -194,13 +240,25 @@ try{
     const a=document.createElement('a');a.href=url;a.download='castle-assembly-v2.json';document.body.append(a);
     a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
   },'保存用JSONを作成し、ダウンロードを要求しました。');
-  $('load').onclick=()=>run(()=>controller.load($('json').value),'JSONを読み込みました。');
+  async function loadSaved(text){
+    if(wave5&&text.length<=MAX_IMPORT_BYTES){
+      const saved=parseUniqueJson(text);
+      // Rebinding is allowed only for the known previous catalog, never a
+      // fallback for corrupted current saves or unsupported foreign files.
+      if(saved?.catalog_commit===wave4Catalog.baseline_commit&&saved.catalog_sha256===wave4Digest){
+        text=await lockActions.importWave4(catalog,wave4Catalog,text);
+      }
+    }
+    if(wave5)await lockActions.assertWorkshopDocument(catalog,text);
+    return controller.load(text);
+  }
+  $('load').onclick=()=>run(()=>loadSaved($('json').value),'JSONを読み込みました。');
   $('load-file').onclick=()=>run(async()=>{
     const file=$('file').files[0];if(!file)throw Error('ファイルを選択してください。');
     if(file.size>MAX_IMPORT_BYTES)throw Error('ファイルが大きすぎます。');
-    await controller.load(await file.text());
+    await loadSaved(await file.text());
   },'ファイルを読み込みました。');
-  $('example').onclick=()=>run(async()=>{await controller.load(exampleText);if(wave2||wave4)setWave2Preset('closed')},gatePage?'左門扉の初期配置に戻しました。':'代表配置に戻しました。',gatePage?'B01':'F01');
+  $('example').onclick=()=>run(async()=>{await controller.load(exampleText);if(wave2||wave4)setWave2Preset('closed');if(wave5){observedGate=parseUniqueJson(exampleText);isolatedObservation=null}},gatePage?'左門扉の初期配置に戻しました。':'代表配置に戻しました。',gatePage?'B01':'F01');
   $('fit').onclick=()=>fit();$('turn').onclick=()=>{camera.position.sub(orbit.target).applyAxisAngle(new THREE.Vector3(0,1,0),Math.PI/6).add(orbit.target);orbit.update()};
   function zoom(scale){
     const d=camera.position.clone().sub(orbit.target);
@@ -262,6 +320,35 @@ try{
       $(id).onclick=async()=>{await original();if(status.dataset.state==='ready')setWave2Preset(null)};
     }
     setWave2Preset(initialPreset);
+  }
+  if(wave5){
+    for(const button of document.querySelectorAll('button[data-lock-pose]')){
+      button.onclick=()=>run(async()=>{
+        const key=button.dataset.lockPose;
+        if(viewing&&!lockStates.includes(key)){
+          await controller.load(await lockActions.poseDocument(catalog,lockLayout,key));
+          isolatedObservation=key;
+        }else{
+          const active=viewing?observedGate:controller.snapshot();
+          const target=lockTarget(active);
+          if(!target)throw Error('閂を観察する木戸を選んでください');
+          const next=await lockActions.transitionDocument(catalog,active,key,target.id);
+          await controller.load(next);
+          if(viewing)observedGate=parseUniqueJson(next);
+          isolatedObservation=null;
+        }
+      },button.textContent+'を表示しました。');
+    }
+    for(const [button,apply,message] of [
+      ['wave5-install',lockActions.installLock,'簡易木戸を外し、同じ接続位置に閂付き木戸を置きました。'],
+      ['wave5-remove',lockActions.removeLock,'閂付き木戸を外し、同じ接続位置に簡易木戸を置きました。'],
+    ]){
+      if($(button))$(button).onclick=()=>run(async()=>{
+        const a=controller.snapshot(),target=lockTarget(a);
+        if(!target||typeof apply!=='function')throw Error('交換する木戸を選んでください');
+        await controller.load(await apply(catalog,a,target.id));
+      },message);
+    }
   }
   await run(()=>controller.load(initialText),wave2?'西木戸口の組立を読み込みました。':gatePage?'左門扉を読み込みました。':'代表配置を読み込みました。',gatePage?'B01':'F01');
   // Initial loading may fail; a reload is a deliberate fresh page request.
