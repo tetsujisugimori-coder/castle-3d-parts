@@ -1,7 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {existsSync,readFileSync,readdirSync} from 'node:fs';
+import {existsSync,mkdirSync,mkdtempSync,readFileSync,readdirSync,rmSync,writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import {createNormalWorkshopCatalog} from '../assembly/stage4a/normal-catalog.mjs';
 
 const h=bytes=>createHash('sha256').update(bytes).digest('hex');
@@ -85,4 +88,31 @@ test('Wave 7 routes use the published workshop, and every comparison GLB is pinn
   assert.deepEqual(readFileSync(p),readFileSync('dist/'+p),p);
   assert.equal(show[p],h(readFileSync('dist/'+p)),p);
  }
+});
+
+test('Wave 7 offline D1 navigation only links to bundled local targets',t=>{
+ const root=mkdtempSync(join(tmpdir(),'wave7-offline-'));
+ t.after(()=>rmSync(root,{recursive:true,force:true}));
+ const three=join(root,'three'),output=join(root,'viewer');
+ // The generator copies Three.js, but checking the HTML links needs no browser package.
+ mkdirSync(join(three,'build'),{recursive:true});
+ mkdirSync(join(three,'examples/jsm'),{recursive:true});
+ writeFileSync(join(three,'LICENSE'),'Test fixture');
+ writeFileSync(join(three,'package.json'),'{"name":"three","version":"0.180.0"}');
+ const d1='stage4b/wave2/exhibit/index.html';
+ const original=readFileSync('dist/'+d1,'utf8');
+ const links=html=>[...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(([,href])=>href);
+ const publishedOnly=['../workshop/','../../exhibit/','../../wave3/exhibit/'];
+ for(const href of publishedOnly)assert.ok(links(original).includes(href),href);
+ execFileSync(process.execPath,['scripts/stage4b/wave7/offline.mjs',three,output]);
+ const offline=links(readFileSync(join(output,d1),'utf8'));
+ assert.deepEqual(offline,links(original).filter(href=>!publishedOnly.includes(href)));
+ const origin='https://offline.test';
+ for(const href of offline){
+  const target=new URL(href,origin+'/'+d1);
+  if(target.origin!==origin)continue;
+  const path=target.pathname.endsWith('/')?target.pathname+'index.html':target.pathname;
+  assert.ok(existsSync(join(output,path)),href);
+ }
+ assert.equal(readFileSync('dist/'+d1,'utf8'),original);
 });

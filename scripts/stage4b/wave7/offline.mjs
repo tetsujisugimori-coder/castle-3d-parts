@@ -8,6 +8,7 @@ if(out===dist||out.startsWith(dist+sep)||out===deps||out.startsWith(deps+sep))th
 const version=JSON.parse(await readFile(resolve(deps,'package.json'),'utf8'));
 if(version.name!=='three'||version.version!=='0.180.0')throw Error('require local three@0.180.0');
 const entry=['stage4a/workshop','stage4b/wave2/exhibit','stage4b/wave7/exhibit'];
+const d1OnlineOnlyLinks=/ · <a (?:id="open-wave2-workshop" )?href="(?:\.\.\/workshop\/|\.\.\/\.\.\/exhibit\/|\.\.\/\.\.\/wave3\/exhibit\/)">[^<]*<\/a>/g;
 for(const p of entry) await stat(resolve(dist,p,'index.html'));
 await mkdir(out); // fail if it exists, including symlinks; no overwriting originals
 for(const p of ['assembly','cad',...entry])await cp(resolve(dist,p),resolve(out,p),{recursive:true,errorOnExist:true,force:false,filter: x=>x!==resolve(dist,'cad/index.html')});
@@ -19,7 +20,9 @@ for(const page of entry){
   const input=await readFile(path,'utf8');
   const cdn='https://cdn.jsdelivr.net/npm/three@0.180.0/';
   if(input.split(cdn).length!==3)throw Error('unexpected Three.js import map: '+page);
-  await writeFile(path,input.replaceAll(cdn,prefix));
+  let html=input.replaceAll(cdn,prefix);
+  if(page==='stage4b/wave2/exhibit')html=html.replace(d1OnlineOnlyLinks,'');
+  await writeFile(path,html);
 }
 await writeFile(resolve(out,'index.html'),`<!doctype html><html lang="ja"><meta charset="utf-8"><title>西木戸口・オフライン比較</title><main><h1>西木戸口・オフライン比較（試作D）</h1><p>史実寸法・現地配置の認定ではありません。</p><ul><li><a id="west-gate-wave7" href="stage4b/wave7/exhibit/">4,200／4,600 mm比較展示</a></li><li><a href="stage4a/workshop/">通常工房</a></li><li><a href="stage4b/wave2/exhibit/">既存D1展示</a></li></ul></main></html>\n`,{flag:'wx'});
 console.log(out);
