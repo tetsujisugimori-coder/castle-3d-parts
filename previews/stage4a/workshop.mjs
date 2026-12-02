@@ -12,8 +12,10 @@ const wave5=document.body.dataset.model==='wooden-defence-wave5';
 const lockStates=['unlocked','partial','locked','open'];
 const wave3=document.body.dataset.model==='west-gate-wave3';
 const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
-const viewing=(gatePage||wave2||wave4||wave5)&&document.body.dataset.view==='exhibit';
-const modelRoot=wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const wave7=document.body.dataset.model==='west-gate-wave7';
+const regular=!(gatePage||wave2||wave4||wave5||wave7);
+const viewing=(gatePage||wave2||wave4||wave5||wave7)&&document.body.dataset.view==='exhibit';
+const modelRoot=wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -25,11 +27,13 @@ try{
     fetchText(modelRoot+'catalog.json'),fetchText(modelRoot+'example.json')
   ]);
   let catalog=parseUniqueJson(catalogText),exampleText=sourceExample,normalCatalog=null;
-  if(!gatePage&&!wave2&&!wave4&&!wave5){
-    const [{createNormalWorkshopCatalog},timberCatalogText]=await Promise.all([
-      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json')
+  let gate4200Catalog=wave7?catalog:null;
+  if(regular){
+    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText]=await Promise.all([
+      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json')
     ]);
-    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText));
+    gate4200Catalog=parseUniqueJson(gateCatalogText);
+    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog);
     catalog=normalCatalog.catalog;
     exampleText=await normalCatalog.rebind(sourceExample);
   }
@@ -80,6 +84,18 @@ try{
       initialText=await wave2Preset(linked);initialPreset=linked;
     }
   }
+  let gate4200Document=null;
+  if(regular||wave7){
+    const {poseDocument,poses}=await import('../../assembly/stage4b-wave7/poses.mjs');
+    const fixed=key=>poseDocument(gate4200Catalog,key);
+    const gateExample=wave7?sourceExample:await fetchText('assembly/stage4b-wave7/example.json');
+    if(await fixed('closed')!==gateExample)throw Error('4,200 mmの固定基準姿勢と不一致');
+    gate4200Document=async key=>{
+      if(!Object.hasOwn(poses,key))throw Error('不明な比較姿勢');
+      const text=await fixed(key);
+      return normalCatalog?normalCatalog.rebind(text):text;
+    };
+  }
   const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'});
   renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
   host.append(renderer.domElement);
@@ -99,15 +115,16 @@ try{
     renderer.setSize(host.clientWidth,host.clientHeight,false);
     camera.aspect=host.clientWidth/host.clientHeight;camera.updateProjectionMatrix();render();
   };
-  function fit(target=view){
+  function fit(target=view, direction=null, comparisonFrame=false){
     if(!target||lost)return;
-    const b=new THREE.Box3().setFromObject(target.group,true),centre=b.getCenter(new THREE.Vector3());
-    const radius=Math.max(.2,b.getBoundingSphere(new THREE.Sphere()).radius);
+    const b=new THREE.Box3().setFromObject(target.group,true);
+    const centre=comparisonFrame?new THREE.Vector3(0,1.45,-.2):b.getCenter(new THREE.Vector3());
+    const radius=comparisonFrame?3.7:Math.max(.2,b.getBoundingSphere(new THREE.Sphere()).radius);
     const halfY=THREE.MathUtils.degToRad(camera.fov)/2;
     const halfX=Math.atan(Math.tan(halfY)*camera.aspect);
     const dist=1.2*radius/Math.sin(Math.min(halfX,halfY));
     orbit.maxDistance=Math.max(100,dist*2);camera.far=Math.max(200,dist*4);camera.updateProjectionMatrix();
-    orbit.target.copy(centre);camera.position.copy(centre).add(new THREE.Vector3(wave2 ? .34 : gatePage ? .08 : .30,wave2 ? .58 : gatePage ? .22 : .36,gatePage ? -1 : 1).normalize().multiplyScalar(dist));
+    orbit.target.copy(centre);camera.position.copy(centre).add((direction??new THREE.Vector3(wave2 ? .34 : gatePage ? .08 : .30,wave2 ? .58 : gatePage ? .22 : .36,gatePage ? -1 : 1)).normalize().multiplyScalar(dist));
     orbit.update();render();
   }
   function clearBox(){
@@ -329,6 +346,29 @@ try{
       $(id).onclick=async()=>{await original();if(status.dataset.state==='ready')setWave2Preset(null)};
     }
     setWave2Preset(initialPreset);
+  }
+  if(regular||wave7){
+    const comparison=$('west-gate-compare');
+    comparison.hidden=false;
+    const choose=$('west-gate-pose');
+    const load=$('west-gate-load');
+    const comparisonStatus=$('west-gate-selection');
+    let fixedPose=wave7?'closed':null;
+    comparisonStatus.textContent=wave7?'4,200 mm・閉鎖':'比較模型は未選択';
+    load.onclick=()=>run(async()=>{
+      await controller.load(await gate4200Document(choose.value));
+      fixedPose=choose.value;
+      comparisonStatus.textContent=choose.selectedOptions[0].textContent;
+      fit();
+    },'比較模型を読み込みました。');
+    const directions={front:[0,0,1],side:[1,0,0],top:[0,1,0.000001],oblique:[.34,.58,1]};
+    for(const button of comparison.querySelectorAll('[data-gate-camera]')){
+      button.onclick=()=>fit(view,new THREE.Vector3(...directions[button.dataset.gateCamera]),Boolean(fixedPose&&!['board','rail','lintel'].includes(fixedPose)));
+    }
+    for(const id of ['add','move','left','right','remove','connect','align','disconnect','load','load-file','example']){
+      const original=$(id).onclick;
+      $(id).onclick=async()=>{await original();if(status.dataset.state==='ready'){fixedPose=null;comparisonStatus.textContent='編集・読込済みの配置';}};
+    }
   }
   if(wave5){
     for(const button of document.querySelectorAll('button[data-lock-pose]')){

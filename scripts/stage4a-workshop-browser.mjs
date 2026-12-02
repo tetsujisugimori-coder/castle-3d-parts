@@ -5,6 +5,7 @@ import {resolve,extname,sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import assert from 'node:assert/strict';
+import {createNormalWorkshopCatalog} from '../assembly/stage4a/normal-catalog.mjs';
 import {catalogSha256} from '../assembly/stage4a/contract.mjs';
 
 const out=resolve(process.env.STAGE4A_OUT||'stage4a-ui-evidence');
@@ -12,8 +13,9 @@ mkdirSync(out,{recursive:true});
 const distribution=process.env.STAGE4A_DISTRIBUTION==='1';
 const prefix='/castle-3d-parts/';
 const root=resolve(distribution?'dist':'.');
-const allow=['previews/stage4a/','assembly/stage4a/','assembly/stage4b-wave6/',
-  'cad/stage2c/generated/B0/','cad/stage3a/generated/B0/','cad/stage4b/timber-bay/'];
+const allow=['previews/stage4a/','assembly/stage4a/','assembly/stage4b-wave2/','assembly/stage4b-wave6/','assembly/stage4b-wave7/',
+  'cad/stage2c/generated/B0/','cad/stage3a/generated/B0/','cad/stage4b/timber-bay/',
+  'cad/stage4b/west-gate-left/','cad/stage4b/west-gate-wave2/','cad/stage4b/west-gate-wave3/','cad/stage4b/west-gate-wave7/'];
 const mime={'.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.glb':'model/gltf-binary'};
 const server=createServer((req,res)=>{
   try{
@@ -43,9 +45,9 @@ const timber=readJson('assembly/stage4b-wave6/example.json');
 const timberDefinition=timber.instances[0].definition_id;
 const legacyCatalog=readJson('assembly/stage4a/catalog.json');
 const timberCatalog=readJson('assembly/stage4b-wave6/catalog.json');
-const original={...legacy,catalog_sha256:await catalogSha256({
-  ...legacyCatalog,definitions:[...legacyCatalog.definitions,...timberCatalog.definitions]
-})};
+const gateCatalog=readJson('assembly/stage4b-wave7/catalog.json');
+const {catalog:normalCatalog}=await createNormalWorkshopCatalog(legacyCatalog,timberCatalog,gateCatalog);
+const original={...legacy,catalog_sha256:await catalogSha256(normalCatalog)};
 const key=(id,port)=>JSON.stringify({instance_id:id,port});
 const ready=p=>p.waitForSelector('#status[data-state=ready]',{timeout:30000});
 const error=p=>p.waitForSelector('#status[data-state=error]',{timeout:30000});

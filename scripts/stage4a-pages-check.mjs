@@ -49,3 +49,40 @@ test('Pages ships only the runtime workshop files and catalog-pinned assets',asy
  assert.deepEqual(readdirSync('dist/stage4a/workshop').sort(),['index.html','workshop.css','workshop.mjs']);
  assert(!existsSync('dist/previews'));
 });
+
+test('Wave 7 routes use the published workshop, and every comparison GLB is pinned',async()=>{
+ const origin='https://example.test/castle-3d-parts/';
+ const index=readFileSync('dist/index.html','utf8');
+ const link=(html,id)=>html.match(new RegExp('<a id="'+id+'" href="([^"]+)"'))?.[1];
+ const gallery=new URL(link(index,'west-gate-wave7'),origin);
+ assert.equal(gallery.href,origin+'stage4b/wave7/exhibit/');
+ const exhibit=readFileSync('dist/stage4b/wave7/exhibit/index.html','utf8');
+ const workshop=readFileSync('dist/stage4a/workshop/index.html','utf8');
+ assert.equal(new URL(link(exhibit,'open-wave7-workshop'),gallery).href,origin+'stage4a/workshop/');
+ assert.match(exhibit,/data-model="west-gate-wave7" data-view="exhibit"/);
+ assert.match(workshop,/id="west-gate-pose"/);
+ const base='assembly/stage4b-wave7/';
+ const read=path=>JSON.parse(readFileSync(path,'utf8'));
+ const original=read('assembly/stage4a/catalog.json'),timber=read('assembly/stage4b-wave6/catalog.json');
+ const wave7=read(base+'catalog.json');
+ const live=await createNormalWorkshopCatalog(original,timber,wave7);
+ const prior=await createNormalWorkshopCatalog(original,timber);
+ const priorTimber=await prior.rebind(readFileSync('assembly/stage4b-wave6/example.json','utf8'));
+ const imported=JSON.parse(await live.rebind(priorTimber));
+ assert.deepEqual(imported.instances,JSON.parse(priorTimber).instances);
+ assert.notEqual(imported.catalog_sha256,JSON.parse(priorTimber).catalog_sha256);
+ const disagreement=structuredClone(wave7);
+ disagreement.definitions[0]={...original.definitions[0],glb_sha256:'b'.repeat(64)};
+ await assert.rejects(createNormalWorkshopCatalog(original,timber,disagreement),/部品IDが重複/);
+ const show=read('dist/deployment-manifest.json').stage4b_wave7_assets;
+ const expected=new Set(['catalog.json','example.json','layout.mjs','poses.mjs'].map(f=>base+f));
+ for(const {manifest,glb,glb_sha256} of wave7.definitions){
+  expected.add(manifest);expected.add(glb);
+  assert.equal(show[glb],glb_sha256);
+ }
+ assert.deepEqual(Object.keys(show).sort(),[...expected].sort());
+ for(const p of expected){
+  assert.deepEqual(readFileSync(p),readFileSync('dist/'+p),p);
+  assert.equal(show[p],h(readFileSync('dist/'+p)),p);
+ }
+});
