@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {test} from 'node:test';
 import {loadAssembly, saveAssembly} from '../assembly/stage4a/contract.mjs';
 import {checkGlbNodes, inspectGlb, verifyGlbBytes} from '../assembly/stage4a/glb-scene.mjs';
+import {createNormalWorkshopCatalog} from '../assembly/stage4a/normal-catalog.mjs';
 
 const folder = 'assembly/stage4b-wave6/';
 const decode = async path => JSON.parse(await readFile(path, 'utf8'));
@@ -58,4 +59,31 @@ test('the whole bay round-trips as one rigid Stage 4-A v2 instance', async () =>
   assert.deepEqual(JSON.parse(await saveAssembly(catalog, assembly)), JSON.parse(example));
   assembly.instances[0].revision = 'wrong';
   await assert.rejects(saveAssembly(catalog, assembly), /unknown definition\/revision\/pose/);
+});
+
+test('regular workshop preserves saved assemblies and rebinds only validated source documents', async () => {
+  const originalCatalog = await decode('assembly/stage4a/catalog.json');
+  const original = await readFile('assembly/stage4a/example.json', 'utf8');
+  const {catalog: normal, rebind} = await createNormalWorkshopCatalog(originalCatalog, catalog);
+  assert.deepEqual(normal.definitions, [...originalCatalog.definitions, definition]);
+  await assert.rejects(createNormalWorkshopCatalog(originalCatalog, originalCatalog), /部品IDが重複/);
+  for (const text of [original, example]) {
+    const saved = JSON.parse(text);
+    const updated = await rebind(text);
+    const loaded = await loadAssembly(normal, updated);
+    assert.equal(loaded.catalog_commit, normal.baseline_commit);
+    assert.notEqual(loaded.catalog_sha256, saved.catalog_sha256);
+    assert.deepEqual(loaded.instances, saved.instances);
+    assert.deepEqual(loaded.connections, saved.connections);
+    assert.equal(await rebind(updated), updated);
+  }
+
+  const old = JSON.parse(original);
+  const timber = JSON.parse(example);
+  await assert.rejects(rebind(JSON.stringify({...old, instances: [...old.instances, ...timber.instances]})), /unknown definition/);
+  await assert.rejects(rebind(JSON.stringify({...old, schema_version: 3})), /unsupported assembly schema/);
+  old.instances[0].translation_m[0] += 1;
+  await assert.rejects(rebind(JSON.stringify(old)), /misaligned ports/);
+  const foreign = JSON.stringify({...timber, catalog_commit: normal.baseline_commit});
+  await assert.rejects(loadAssembly(normal, await rebind(foreign)), /catalog SHA-256 mismatch/);
 });

@@ -20,11 +20,19 @@ const endLabel=e=>e.instance_id+' / '+e.port;
 async function fetchText(path){const r=await fetch(new URL(path,root));if(!r.ok)throw Error('HTTP '+r.status+' '+path);return r.text()}
 let lost=false;
 try{
-  const [THREE,{GLTFLoader},{OrbitControls},catalogText,exampleText]=await Promise.all([
+  const [THREE,{GLTFLoader},{OrbitControls},catalogText,sourceExample]=await Promise.all([
     import('three'),import('three/addons/loaders/GLTFLoader.js'),import('three/addons/controls/OrbitControls.js'),
     fetchText(modelRoot+'catalog.json'),fetchText(modelRoot+'example.json')
   ]);
-  const catalog=parseUniqueJson(catalogText);
+  let catalog=parseUniqueJson(catalogText),exampleText=sourceExample,normalCatalog=null;
+  if(!gatePage&&!wave2&&!wave4&&!wave5){
+    const [{createNormalWorkshopCatalog},timberCatalogText]=await Promise.all([
+      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json')
+    ]);
+    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText));
+    catalog=normalCatalog.catalog;
+    exampleText=await normalCatalog.rebind(sourceExample);
+  }
   if(gatePage){
     const {validateFixedLeaf}=await import('../../assembly/stage4b/fixed-leaf.mjs');
     await validateFixedLeaf(catalog,exampleText);
@@ -241,6 +249,7 @@ try{
     a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
   },'保存用JSONを作成し、ダウンロードを要求しました。');
   async function loadSaved(text){
+    if(normalCatalog)text=await normalCatalog.rebind(text);
     if(wave5&&text.length<=MAX_IMPORT_BYTES){
       const saved=parseUniqueJson(text);
       // Rebinding is allowed only for the known previous catalog, never a

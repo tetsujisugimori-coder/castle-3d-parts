@@ -17,7 +17,13 @@
 
 ## 原本・検証
 
-[CAD・STEP・Blender・GLBの固定版とSHA-256](../../cad/stage4b/timber-bay/timber-floor-bay.manifest.json)。[工房v2形式の保存例](../../assembly/stage4b-wave6/example.json)は既存契約で一体配置を扱う。原本側の17部材を自由に編集する形式ではなく、部品棚・Pagesへの統合は後続工程。
+[CAD・STEP・Blender・GLBの固定版とSHA-256](../../cad/stage4b/timber-bay/timber-floor-bay.manifest.json)。
+
+## 通常工房
+
+[城郭組立工房](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4a/workshop/)の部品棚で「柱・梁・床の一間架構（試作D）」を選ぶと、17部材が一体で配置される。工房では一体の移動、90°単位の回転、削除、v2保存・再読込ができる。接続ポートは未設定。柱・梁などの個別編集はCAD原本で行う。
+
+旧通常工房のv2保存と[第6便単独のv2保存例](../../assembly/stage4b-wave6/example.json)は、元のカタログと照合してから通常工房のカタログへ変換する。配置・回転・接続は引き継ぎ、保存時は通常工房のカタログに結び付く。既存の木柵・簡易木戸の代表配置は引き続き開く。
 
 Work Cloud Debian、FreeCAD 1.0.0、Blender 4.3.2。FCStdとSTEPを再読込し各17ソリッドを照合。136組で交差体積を検査し、面接触37組、体積交差0。1 mmの重なりと隙間を検出する2件の負対照を通過。BlenderとGLB再読込で17部材・204三角形、CAD座標からの転送と実寸を確認。
 

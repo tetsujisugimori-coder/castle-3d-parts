@@ -5,13 +5,15 @@ import {resolve,extname,sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import assert from 'node:assert/strict';
+import {catalogSha256} from '../assembly/stage4a/contract.mjs';
 
 const out=resolve(process.env.STAGE4A_OUT||'stage4a-ui-evidence');
 mkdirSync(out,{recursive:true});
 const distribution=process.env.STAGE4A_DISTRIBUTION==='1';
 const prefix='/castle-3d-parts/';
 const root=resolve(distribution?'dist':'.');
-const allow=['previews/stage4a/','assembly/stage4a/','cad/stage2c/generated/B0/','cad/stage3a/generated/B0/'];
+const allow=['previews/stage4a/','assembly/stage4a/','assembly/stage4b-wave6/',
+  'cad/stage2c/generated/B0/','cad/stage3a/generated/B0/','cad/stage4b/timber-bay/'];
 const mime={'.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.glb':'model/gltf-binary'};
 const server=createServer((req,res)=>{
   try{
@@ -35,7 +37,15 @@ const touchProbes=[];
 const browserVersions={};
 const engines=process.env.STAGE4A_ENGINE?[process.env.STAGE4A_ENGINE]:['chromium','webkit'];
 const threeRoot=resolve(process.env.THREE_ROOT||'/tmp/castle2d-pw/node_modules/three');
-const original=JSON.parse(readFileSync('assembly/stage4a/example.json','utf8'));
+const readJson=path=>JSON.parse(readFileSync(path,'utf8'));
+const legacy=readJson('assembly/stage4a/example.json');
+const timber=readJson('assembly/stage4b-wave6/example.json');
+const timberDefinition=timber.instances[0].definition_id;
+const legacyCatalog=readJson('assembly/stage4a/catalog.json');
+const timberCatalog=readJson('assembly/stage4b-wave6/catalog.json');
+const original={...legacy,catalog_sha256:await catalogSha256({
+  ...legacyCatalog,definitions:[...legacyCatalog.definitions,...timberCatalog.definitions]
+})};
 const key=(id,port)=>JSON.stringify({instance_id:id,port});
 const ready=p=>p.waitForSelector('#status[data-state=ready]',{timeout:30000});
 const error=p=>p.waitForSelector('#status[data-state=error]',{timeout:30000});
@@ -102,6 +112,46 @@ async function returnToExhibition(p,row,input){
   assert.equal(await p.locator('#width-value').textContent(),'4.95 m');
   row.checks.push(input+' navigation in both directions','exhibition rendering and live dimensions after return');
 }
+async function timberBay(p,row){
+  await p.selectOption('#definition',timberDefinition);
+  await click(p,'add');
+  assert.match(await p.locator('#selection').textContent(),/一間架構（試作D）/);
+  assert.match(await p.locator('#summary').textContent(),/配置数：4 \/ メッシュ数：38 \/ 接続数：2/);
+  for(const [axis,value] of Object.entries({x:8,y:2,z:0.25}))await p.locator('#'+axis).fill(String(value));
+  await click(p,'move');await click(p,'right');
+  const mixed=await save(p);
+  assert.deepEqual(mixed.instances.slice(0,3),original.instances);
+  assert.deepEqual(mixed.connections,original.connections);
+  const [placed]=mixed.instances.slice(3);
+  assert.equal(placed.definition_id,timberDefinition);
+  assert.deepEqual(placed.translation_m,[8,2,0.25]);
+  assert.equal(placed.yaw_quarters,1);
+  const [download]=await Promise.all([p.waitForEvent('download'),p.locator('#download').click()]);
+  const file=readFileSync(await download.path());
+  assert.deepEqual(JSON.parse(file),mixed);
+  if(row.width===1280&&row.motion==='no-preference'){
+    await p.locator('#fit').click();
+    await p.screenshot({path:resolve(out,row.engine+'-wave6-workshop.png'),fullPage:true});
+  }
+  await p.reload({waitUntil:'domcontentloaded'});await ready(p);
+  await p.locator('#file').setInputFiles({name:'mixed.json',mimeType:'application/json',buffer:file});
+  await click(p,'load-file');assert.deepEqual(await save(p),mixed);
+
+  const input=p.locator('#json');
+  await input.fill(JSON.stringify({...mixed,catalog_sha256:'0'.repeat(64)}));await click(p,'load',false);
+  assert.deepEqual(await save(p),mixed);
+  await input.fill(JSON.stringify(timber));await click(p,'load');
+  assert.match(await p.locator('#summary').textContent(),/配置数：1 \/ メッシュ数：17 \/ 接続数：0/);
+  assert.equal(await p.locator('#port-a option').count(),1);
+  assert.equal(await p.locator('#port-b option').count(),1);
+  assert.equal(await p.locator('#connect').isDisabled(),true);
+  assert.deepEqual(await save(p),{
+    ...timber,catalog_commit:original.catalog_commit,catalog_sha256:original.catalog_sha256
+  });
+  await input.fill(JSON.stringify(legacy));await click(p,'load');assert.deepEqual(await save(p),original);
+  row.checks.push('Wave 6 add, display 17 meshes, move, rotate, download, reload',
+    'strict rejection and exact legacy / standalone Wave 6 import');
+}
 async function normal(p,row){
   const input=row.motion==='reduce'?'keyboard':'mouse';
   await initial(p,input);
@@ -155,6 +205,7 @@ async function normal(p,row){
   assert.match(await p.locator('#selection').textContent(),/^G01 /);
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'horizontal overflow');
   row.checks=['initial actual GLB load','connected edit rejection','add/move/rotate','align/reject/disconnect/remove','v2 JSON paste and file load','download byte equality','3D mouse selection','view buttons and exact keyboard selection','responsive width'];
+  await timberBay(p,row);
 }
 async function observeTouchInput(page){
   return page.evaluate(()=>{
