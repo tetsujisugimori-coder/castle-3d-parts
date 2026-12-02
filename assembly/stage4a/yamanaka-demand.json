@@ -209,7 +209,18 @@
       "historical_form": "UNKNOWN",
       "historical_dimensions": "UNKNOWN",
       "placement": "NOT_AUTHORIZED",
-      "note": "GATE-LOCK-01は試作D。実Solid安全性UNKNOWN。山中城での存在未確認。"
+      "note": "GATE-LOCK-01は試作D。実Solid安全性UNKNOWN。山中城での存在未確認。",
+      "stage4b_wave5_candidate": {
+        "status": "RELEASED_TRIAL_CANDIDATE_D",
+        "assembly_id": "PAL-GATE-LOCK-REFERENCE-D",
+        "handoff": "docs/stage4b/gate-lock-wave5.md",
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "533fcdde20d6e278c36cc78f86513c1daa062a74",
+        "library_release_commit": "25468a570f24f2bc0f11119332524d31e22f068c",
+        "release_pull_request": 65,
+        "pages_run": 46854500197,
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/71"
+      }
     },
     {
       "id": "YAM-009",

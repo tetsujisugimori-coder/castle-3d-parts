@@ -19,3 +19,9 @@ Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4
 ### Stage 4-B 第3便：柱脚支持と上部横架材
 
 [#58](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/58)。建築組立単位の試作D2としてD1の4,600mmを維持し、左右の柱脚台・仮基礎・上部横架材を追加する。推定Cの4,200mmとは別構成、現地適合・実物安全性・仕口の史料根拠は未確定。有限角度と連続区間のCAD検証、工房・展示の受入、独立レビューと証拠保全を分離する。[設計・引継ぎ仕様](stage4b/west-gate-wave3.md)。
+
+## 2026-12-02：Stage 4-B 第5便の限定受入・公開
+
+- [Issue #64](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/64)・[PR #65](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/65)。閂・案内・受け・戸当たりを再利用した `PAL-GATE-LOCK-REFERENCE-D` を4固定姿勢の参考組立として限定受入。固定HEAD `533fcdde20d6e278c36cc78f86513c1daa062a74`、公開コミット `25468a570f24f2bc0f11119332524d31e22f068c`。[main検証](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46854500191)・[Pages公開](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46854500197) 成功。
+- [公開展示室](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave5/exhibit/)と[公開工房](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave5/workshop/)をEdgeで確認。4姿勢、固定中の開扉拒否、開放中の閂挿入拒否、相互移動を確認済み。
+- [需要台帳](../assembly/stage4a/yamanaka-demand.json)のYAM-008をオフライン試験導入候補として記録。[山中城への供給記録](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/71)。採用・配置は `NOT_AUTHORIZED`。実機Safari、連続運動、実Solidの厳密保証、実物強度、現地・史実適合は今回の受入範囲外。
