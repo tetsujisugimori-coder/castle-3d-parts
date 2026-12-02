@@ -53,6 +53,21 @@ const metadata='dist/deployment-manifest.json';
 const version=JSON.parse(await readFile(metadata));
 version.stage4b_assets={};
 for(const path of assets)version.stage4b_assets[path]=createHash('sha256').update(await readFile('dist/'+path)).digest('hex');
+
+// Wave 6 is a single rigid placement in the regular workshop.
+const timberCatalogPath='assembly/stage4b-wave6/catalog.json';
+const timberCatalog=JSON.parse(await readFile(timberCatalogPath,'utf8'));
+const timberAssets=[timberCatalogPath,...timberCatalog.definitions.flatMap(({glb,manifest})=>[glb,manifest])];
+version.stage4b_wave6_assets={};
+await cp('assembly/stage4a/normal-catalog.mjs','dist/assembly/stage4a/normal-catalog.mjs');
+for(const path of timberAssets){
+  await mkdir('dist/'+path.split('/').slice(0,-1).join('/'),{recursive:true});
+  await cp(path,'dist/'+path);
+  version.stage4b_wave6_assets[path]=createHash('sha256').update(await readFile('dist/'+path)).digest('hex');
+}
+for(const {glb,glb_sha256} of timberCatalog.definitions){
+  if(version.stage4b_wave6_assets[glb]!==glb_sha256)throw new Error('Wave 6 GLB hash mismatch: '+glb);
+}
 await writeFile(metadata,JSON.stringify(version,null,2)+'\n');
 console.log('Stage 4-B left leaf: fixed models and both workshop entry points included.');
 
