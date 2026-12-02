@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "25468a570f24f2bc0f11119332524d31e22f068c",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-FLOOR-BAY-REFERENCE-D",
+      "id": "Bay01",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "f9fd6fad3c98fbc38849581e48aefba09a448ffc8a2b83e52a14474fdf3b11e0"
+}

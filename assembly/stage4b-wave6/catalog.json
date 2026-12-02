@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "basis": "D",
+  "baseline_commit": "25468a570f24f2bc0f11119332524d31e22f068c",
+  "definitions": [
+    {
+      "id": "TIMBER-FLOOR-BAY-REFERENCE-D",
+      "upstream_id": "TIMBER-FLOOR-BAY-REFERENCE-D",
+      "revision": "D0",
+      "basis": "D",
+      "pose": null,
+      "subset": null,
+      "eligibility": "reference_only",
+      "label": "柱・梁・床の一間架構（試作D）",
+      "nodes": [
+        "Post_SW",
+        "Post_SE",
+        "Post_NW",
+        "Post_NE",
+        "Beam_S",
+        "Beam_N",
+        "Joist_W",
+        "Joist_C",
+        "Joist_E",
+        "Floor_01",
+        "Floor_02",
+        "Floor_03",
+        "Floor_04",
+        "Floor_05",
+        "Floor_06",
+        "Floor_07",
+        "Floor_08"
+      ],
+      "ports": {},
+      "manifest": "cad/stage4b/timber-bay/timber-floor-bay.manifest.json",
+      "glb": "cad/stage4b/timber-bay/timber-floor-bay.glb",
+      "glb_sha256": "6dc3e1c630d23dfd2c8e4085ab2e3f2b1252cbc006b4bd453995d3ab523133c4"
+    }
+  ]
+}
