@@ -1,0 +1,41 @@
+"""Improve tracked masters' initial model visibility using the real FreeCAD GUI.
+
+Set WAVE8_FREECAD_SOURCE and WAVE8_FREECAD_DESTINATION to separate directories.
+The destination copies are opened by running this macro via FreeCAD's UI.
+"""
+import os
+from pathlib import Path
+
+import FreeCAD as App
+import FreeCADGui as Gui
+from PySide import QtWidgets
+
+source = Path(os.environ["WAVE8_FREECAD_SOURCE"])
+destination = Path(os.environ["WAVE8_FREECAD_DESTINATION"])
+assets = (
+    ("west-gate-foot-100", "WestGateFoot100"),
+    ("west-gate-foot-200", "WestGateFoot200"),
+    ("west-gate-landing", "WestGateLanding"),
+    ("west-gate-stair", "WestGateStair"),
+)
+if source.resolve() == destination.resolve():
+    raise ValueError("Select an independent destination directory")
+destination.mkdir(parents=True, exist_ok=True)
+if any((destination / f"{stem}.FCStd").exists() for stem, _ in assets):
+    raise FileExistsError("Select fresh destinations for the GUI masters")
+
+for stem, name in assets:
+    doc = App.openDocument(str(source / f"{stem}.FCStd"))
+    try:
+        for obj in doc.Objects:
+            obj.ViewObject.Visibility = obj.Name == name
+        view = Gui.activeDocument().activeView()
+        view.viewAxonometric()
+        view.fitAll()
+        output = destination / f"{stem}.FCStd"
+        doc.saveAs(str(output))
+        assert output.is_file()
+    finally:
+        App.closeDocument(doc.Name)
+print("PASS FreeCAD GUI prepared all four FCStd masters")
+QtWidgets.QApplication.quit()

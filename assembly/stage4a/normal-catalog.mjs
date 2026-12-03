@@ -9,7 +9,8 @@ export async function createNormalWorkshopCatalog(originalCatalog, timberCatalog
     throw new Error('通常工房の部品IDが重複しています。');
   }
   const definitions = new Map(prior.definitions.map(d => [d.id, d]));
-  for (const source of additional) {
+  const mergedPredecessors = [];
+  for (const [index, source] of additional.entries()) {
     const ids = new Set();
     for (const definition of source.definitions) {
       const existing = definitions.get(definition.id);
@@ -19,9 +20,12 @@ export async function createNormalWorkshopCatalog(originalCatalog, timberCatalog
       ids.add(definition.id);
       if (!existing) definitions.set(definition.id, definition);
     }
+    if (index < additional.length - 1) {
+      mergedPredecessors.push({ ...originalCatalog, definitions: [...definitions.values()] });
+    }
   }
   const catalog = { ...originalCatalog, definitions: [...definitions.values()] };
-  const sources = additional.length ? [originalCatalog, timberCatalog, prior, ...additional] : [originalCatalog, timberCatalog];
+  const sources = additional.length ? [originalCatalog, timberCatalog, prior, ...additional, ...mergedPredecessors] : [originalCatalog, timberCatalog];
   const sourceDigests = await Promise.all(sources.map(catalogSha256));
   async function rebind(text) {
     if (text.length > MAX_IMPORT_BYTES) return text;

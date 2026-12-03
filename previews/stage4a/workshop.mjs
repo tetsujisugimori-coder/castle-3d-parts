@@ -13,9 +13,10 @@ const lockStates=['unlocked','partial','locked','open'];
 const wave3=document.body.dataset.model==='west-gate-wave3';
 const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
 const wave7=document.body.dataset.model==='west-gate-wave7';
-const regular=!(gatePage||wave2||wave4||wave5||wave7);
-const viewing=(gatePage||wave2||wave4||wave5||wave7)&&document.body.dataset.view==='exhibit';
-const modelRoot=wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const wave8=document.body.dataset.model==='west-gate-wave8';
+const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8);
+const viewing=!regular&&document.body.dataset.view==='exhibit';
+const modelRoot=wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -29,11 +30,11 @@ try{
   let catalog=parseUniqueJson(catalogText),exampleText=sourceExample,normalCatalog=null;
   let gate4200Catalog=wave7?catalog:null;
   if(regular){
-    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText]=await Promise.all([
-      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json')
+    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText]=await Promise.all([
+      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json')
     ]);
     gate4200Catalog=parseUniqueJson(gateCatalogText);
-    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog);
+    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText));
     catalog=normalCatalog.catalog;
     exampleText=await normalCatalog.rebind(sourceExample);
   }
@@ -96,6 +97,13 @@ try{
       return normalCatalog?normalCatalog.rebind(text):text;
     };
   }
+  let siting=null,supportDesign=null;
+  if(regular||wave8){
+    const [module,designText]=await Promise.all([
+      import('../../assembly/stage4b-wave8/siting.mjs'),fetchText('assembly/stage4b-wave3/design.json'),
+    ]);
+    siting=module;supportDesign=parseUniqueJson(designText);
+  }
   const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'});
   renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
   host.append(renderer.domElement);
@@ -144,12 +152,14 @@ try{
       const marker=new THREE.Mesh(markerGeometry,markerMaterial);marker.position.fromArray(row.point);markers.add(marker);
     }
     candidate.group.add(markers);
+    candidate.markers=markers;
     if(old)scene.remove(old.group);
     clearBox();scene.add(candidate.group);
     try{
       if(!old||viewing)fit(candidate);else render();
       if(lost||renderer.getContext().isContextLost())throw Error('WebGL context lost');
       view=candidate;
+      if(wave8)$('siting-explode').setAttribute('aria-pressed','false');
     }catch(e){
       scene.remove(candidate.group);
       if(old)scene.add(old.group);
@@ -200,6 +210,10 @@ try{
     for(const el of document.querySelectorAll('[data-connect]'))el.disabled=!ready||!$('port-a').value||!$('port-b').value;
     $('disconnect').disabled=!ready||!$('connection').value;
     if(wave5)syncLock(a,ready);
+    if(siting){
+      const exchange=a?.instances.some(i=>i.id===$('siting-side').value+'-foot');
+      $('siting-exchange').disabled=!ready||!exchange;
+    }
   }
   function fillSelection(a){
     const i=a.instances.find(i=>i.id===selected);
@@ -368,6 +382,47 @@ try{
     for(const id of ['add','move','left','right','remove','connect','align','disconnect','load','load-file','example']){
       const original=$(id).onclick;
       $(id).onclick=async()=>{await original();if(status.dataset.state==='ready'){fixedPose=null;comparisonStatus.textContent='編集・読込済みの配置';}};
+    }
+  }
+  if(siting){
+    $('west-gate-siting').hidden=false;
+    $('siting-load').onclick=()=>run(async()=>{
+      const options={
+        span:Number($('siting-span').value),situation:$('siting-condition').value,
+        pose:$('siting-pose').value,lift:Number($('siting-lift').value),
+      };
+      await controller.load(await siting.sitingDocument(catalog,supportDesign,options));
+      fit();
+    },'設置比較を読み込みました。');
+    $('siting-side').onchange=syncEnabled;
+    $('siting-exchange').onclick=()=>run(async()=>{
+      const side=$('siting-side').value;
+      const next=siting.replaceSupport(catalog,controller.snapshot(),side,Number($('siting-height').value));
+      await controller.load(await saveAssembly(catalog,next));
+    },'柱脚と基礎の接続を照合して交換しました。',()=>$('siting-side').value+'-foot');
+    if(wave8){
+      $('siting-component-load').onclick=()=>run(async()=>{
+        await controller.load(await siting.componentDocument(catalog,$('siting-component').value));
+      },'部品単体を表示しました。');
+      $('siting-explode').onclick=()=>{
+        if(!view||busy||lost)return;
+        const button=$('siting-explode'),explode=button.getAttribute('aria-pressed')!=='true';
+        for(const [id,group] of view.instances){
+          const vertical=id==='lintel'?.55:id.endsWith('-base')?-.55:id.endsWith('-foot')?-.28:0;
+          const lateral=id.startsWith('L-')?-.36:id.startsWith('R-')?.36:0;
+          if(!group.userData.sitingPosition)group.userData.sitingPosition=group.position.clone();
+          group.position.copy(group.userData.sitingPosition);
+          if(explode){
+            group.position.x+=lateral;
+            group.position.y+=vertical;
+            if(id==='stairs')group.position.z+=.55;
+            if(id==='landing')group.position.z-=.55;
+          }
+        }
+        view.markers.visible=!explode;
+        button.setAttribute('aria-pressed',String(explode));
+        fit();
+      };
     }
   }
   if(wave5){
