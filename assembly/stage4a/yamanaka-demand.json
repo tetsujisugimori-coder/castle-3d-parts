@@ -275,6 +275,13 @@
         "handoff": "docs/stage4b/timber-underfloor-wave9.md",
         "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/74",
         "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave10_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "TIMBER-RESTRAINED-BAY-D",
+        "handoff": "docs/stage4b/timber-joist-restraint-wave10.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/76",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {

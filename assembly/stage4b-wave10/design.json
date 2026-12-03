@@ -1,0 +1,20 @@
+{
+ "schema_version":1,
+ "id":"TIMBER-RESTRAINED-BAY-D",
+ "revision":"D0",
+ "basis":"D",
+ "unit":"mm",
+ "frame":"right-handed-Z-up",
+ "baseline_commit":"520e4a652860e818ffc1076941c533e30e2494fd",
+ "baseline_tree":"4c7d378179dcda5382f72f052a1cae951972f1af",
+ "selected":"C2",
+ "site_safety":"UNKNOWN",
+ "historical_joinery":"UNKNOWN",
+ "placement":"NOT_AUTHORIZED",
+ "joist_centres_x_mm":[-900,0,900],
+ "slot_width_mm":141,
+ "cheek_height_mm":60,
+ "c1_end_tab_length_mm":45,
+ "c1_end_tab_height_mm":60,
+ "c3_ungrounded_block_count":2
+}
