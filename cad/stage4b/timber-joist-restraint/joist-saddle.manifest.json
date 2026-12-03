@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-JOIST-SADDLE-GIRDER-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-underfloor/underfloor-one.FCStd",
+    "sha256": "ac422238e5239b6120fd6c9123c396ff0579c2281ef7069a0f6a0687f9cf7610"
+  },
+  "files": {
+    "cad": {
+      "path": "joist-saddle.FCStd",
+      "sha256": "e6eaedb9483d2194aa0ab575568466ae94d9c262372011ac3a7cdda59b4a9595"
+    },
+    "step": {
+      "path": "joist-saddle.step",
+      "sha256": "a29ef78a72491314d0425f277a5f3ca5026ee8929deacbd99df3044b28349c64"
+    },
+    "blender": {
+      "path": "joist-saddle.blend",
+      "sha256": "138f38efc960a6eabc0d2cab60c7250f9d25baf6a8db6da79b4529403c36720a"
+    },
+    "glb": {
+      "path": "joist-saddle.glb",
+      "sha256": "f63668c6d759ae83efb7e02cd2f9b7c68a00a44676c6a605dbb47fcd3374776a"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Girder_Saddle",
+      "bounds_m": [
+        0,
+        0,
+        0,
+        2.1,
+        0.22,
+        0.3
+      ]
+    }
+  ]
+}

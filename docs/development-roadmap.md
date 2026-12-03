@@ -34,3 +34,7 @@ Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4
 ### Stage 4-B 第9便：西櫓を想定した床下架構
 
 YAM-009の参考組立。第6便の17部材に、下から根太を受ける梁と中央支持柱を追加。二間の重複排除と高低差を別比較する。 [設計と供給候補](stage4b/timber-underfloor-wave9.md)。西櫓の史実寸法・位置・上部構造・山中城での採用は別判定。
+
+### Stage 4-B 第10便：床組の根太と回転拘束
+
+[Issue #76](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/76)。YAM-009の第9便を対照とし、根太は原寸再利用、中央受け梁だけ肩付きに派生した参考架構を比較。[設計と供給候補](stage4b/timber-joist-restraint-wave10.md)。剛体・指定変位の範囲で横滑りとねじれの拘束を検査し、浮上や実物強度は別判定。山中城への正式供給・採用は未承認。

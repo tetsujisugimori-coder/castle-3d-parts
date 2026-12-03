@@ -8,6 +8,10 @@ on:
       - 'cad/stage4b/timber-underfloor/**'
       - 'scripts/stage4b/wave9/**'
       - 'tests/stage4b-wave9.test.mjs'
+      - 'assembly/stage4b-wave10/**'
+      - 'cad/stage4b/timber-joist-restraint/**'
+      - 'scripts/stage4b/wave10/**'
+      - 'tests/stage4b-wave10.test.mjs'
       - 'previews/stage4a/**'
       - 'scripts/stage4a-workshop-browser.mjs'
       - 'scripts/stage4a-pages-check.mjs'
@@ -94,6 +98,13 @@ jobs:
           export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
           node --test tests/stage4b-wave9.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave9-unit.log"
           node scripts/stage4b/wave9/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave9-browser.log"
+      - name: Check Wave 10 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave10.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave10-unit.log"
+          node scripts/stage4b/wave10/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave10-browser.log"
       - name: Record final evidence inventory
         if: always()
         shell: bash
