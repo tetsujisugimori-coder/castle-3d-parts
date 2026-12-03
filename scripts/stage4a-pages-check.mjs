@@ -140,3 +140,26 @@ test('Wave 8 layout, dimension drawing and offline entry ship under Pages',t=>{
  assert.doesNotMatch(exhibit,/cdn\.jsdelivr/);
  assert.match(readFileSync(join(output,'index.html'),'utf8'),/id="west-gate-wave8"/);
 });
+
+test('Wave 11 exhibition uses the same Pages workshop and the fixed asset inventory',()=>{
+ const p='dist/stage4b/wave11/exhibit/index.html';
+ const html=readFileSync(p,'utf8');
+ assert.match(readFileSync('dist/index.html','utf8'),/id="timber-wave11" href="\.\/stage4b\/wave11\/exhibit\//);
+ assert.match(html,/data-model="timber-edge-wave11" data-view="exhibit"/);
+ assert.match(html,/id="underfloor-workshop" href="\.\.\/\.\.\/\.\.\/stage4a\/workshop\//);
+ assert.match(html,/id="upper-reference"/);
+ const dir='assembly/stage4b-wave11/';
+ const expected=new Set(['catalog','example','example-two','example-slope'].map(s=>dir+s+'.json'));
+ const assets=JSON.parse(readFileSync('dist/deployment-manifest.json','utf8')).stage4b_wave11_assets;
+ const {definitions}=JSON.parse(readFileSync(dir+'catalog.json','utf8'));
+ for(const d of definitions){
+   expected.add(d.glb);expected.add(d.manifest);
+   assert.equal(assets[d.glb],d.glb_sha256);
+ }
+ assert.deepEqual(Object.keys(assets).sort(),[...expected].sort());
+ for(const path of expected){
+   const bytes=readFileSync('dist/'+path);
+   assert.deepEqual(bytes,readFileSync(path),path);
+   assert.equal(assets[path],h(bytes),path);
+ }
+});

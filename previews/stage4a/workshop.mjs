@@ -14,11 +14,12 @@ const wave3=document.body.dataset.model==='west-gate-wave3';
 const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
 const wave7=document.body.dataset.model==='west-gate-wave7';
 const wave8=document.body.dataset.model==='west-gate-wave8';
+const wave11=document.body.dataset.model==='timber-edge-wave11';
 const wave10=document.body.dataset.model==='timber-restraint-wave10';
 const wave9=document.body.dataset.model==='timber-underfloor-wave9';
-const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8||wave9||wave10);
+const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8||wave9||wave10||wave11);
 const viewing=!regular&&document.body.dataset.view==='exhibit';
-const modelRoot=wave10?'assembly/stage4b-wave10/':wave9?'assembly/stage4b-wave9/':wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const modelRoot=wave11?'assembly/stage4b-wave11/':wave10?'assembly/stage4b-wave10/':wave9?'assembly/stage4b-wave9/':wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -32,11 +33,11 @@ try{
   let catalog=parseUniqueJson(catalogText),exampleText=sourceExample,normalCatalog=null;
   let gate4200Catalog=wave7?catalog:null;
   if(regular){
-    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText,underfloorCatalogText,restraintCatalogText]=await Promise.all([
-      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json'),fetchText('assembly/stage4b-wave9/catalog.json'),fetchText('assembly/stage4b-wave10/catalog.json')
+    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText,underfloorCatalogText,restraintCatalogText,edgeCatalogText]=await Promise.all([
+      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json'),fetchText('assembly/stage4b-wave9/catalog.json'),fetchText('assembly/stage4b-wave10/catalog.json'),fetchText('assembly/stage4b-wave11/catalog.json')
     ]);
     gate4200Catalog=parseUniqueJson(gateCatalogText);
-    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText),parseUniqueJson(underfloorCatalogText),parseUniqueJson(restraintCatalogText));
+    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText),parseUniqueJson(underfloorCatalogText),parseUniqueJson(restraintCatalogText),parseUniqueJson(edgeCatalogText));
     catalog=normalCatalog.catalog;
     exampleText=await normalCatalog.rebind(sourceExample);
   }
@@ -162,7 +163,8 @@ try{
       if(lost||renderer.getContext().isContextLost())throw Error('WebGL context lost');
       view=candidate;
       if(wave8)$('siting-explode').setAttribute('aria-pressed','false');
-      if(wave9||wave10)for(const name of ['underfloor-hide','underfloor-explode'])$(name).setAttribute('aria-pressed','false');
+      if(wave11)$('upper-reference').setAttribute('aria-pressed','false');
+      if(wave9||wave10||wave11)for(const name of ['underfloor-hide','underfloor-explode'])$(name).setAttribute('aria-pressed','false');
     }catch(e){
       scene.remove(candidate.group);
       if(old)scene.add(old.group);
@@ -428,7 +430,7 @@ try{
       };
     }
   }
-  if(wave9||wave10){
+  if(wave9||wave10||wave11){
     const hidden=$('underfloor-hide'),exploded=$('underfloor-explode');
     const direction={oblique:[.65,.65,1],side:[1,0,0]};
     for(const [key,xyz] of Object.entries(direction)){
@@ -445,15 +447,46 @@ try{
       }));
       fit(view,new THREE.Vector3(...direction.oblique),false);
     },'床下架構の模型を表示しました。','Underfloor01');
-    if(wave10){
+    if(wave10||wave11){
       $('underfloor-detail').onclick=()=>{
         if(!view||lost)return;
         // First bay of every assembly shares the same center seat. The
         // individual saddle is drawn from its manufacturing datum instead.
-        const standAlone=controller.snapshot().instances[0]?.definition_id==='TIMBER-JOIST-SADDLE-GIRDER-D';
+        const id=controller.snapshot().instances[0]?.definition_id;
+        const standAlone=['TIMBER-JOIST-SADDLE-GIRDER-D','TIMBER-OUTER-SEAT-BEAM-D','TIMBER-SHARED-SEAT-BEAM-D'].includes(id);
         if(standAlone){fit();return}
-        orbit.target.set(0,3.10,0);camera.position.set(.62,3.82,.82);
+        if(wave11){
+          const lift=exploded.getAttribute('aria-pressed')==='true'?.36:0;
+          orbit.target.set(0,3.05+lift,.88);camera.position.set(.56,3.70+lift,-.05);
+        }else{
+          orbit.target.set(0,3.10,0);camera.position.set(.62,3.82,.82);
+        }
         orbit.update();render();
+      };
+    }
+    if(wave11){
+      const upper=$('upper-reference');
+      const upperMaterial=new THREE.MeshBasicMaterial({color:0x1552d1});
+      upper.onclick=()=>{
+        if(!view||lost||busy)return;
+        const id=controller.snapshot().instances[0]?.definition_id;
+        const show=upper.getAttribute('aria-pressed')!=='true';
+        if(view.upperMarkers){
+          view.group.remove(view.upperMarkers);
+          view.upperMarkers=null;
+        }
+        if(show&&!id?.endsWith('SEAT-BEAM-D')){
+          // Reference only: CAD axes x,y,z -> WebGL x,z,-y; no connection added.
+          const y=id==='TIMBER-EDGE-TWO-BAY-D'?[-1.05,1.05,3.15]:[-1.05,1.05];
+          view.upperMarkers=new THREE.Group();
+          for(const x of [-1.05,1.05])for(const row of y){
+            const marker=new THREE.Mesh(markerGeometry,upperMaterial);
+            marker.position.set(x,3.35,-row);view.upperMarkers.add(marker);
+          }
+          view.group.add(view.upperMarkers);
+        }
+        upper.setAttribute('aria-pressed',String(Boolean(view.upperMarkers)));
+        render();
       };
     }
     const layer={Post:0,Pier:0,Beam:.36,Girder:.28,Block:.50,Joist:.71,Floor:1.15};

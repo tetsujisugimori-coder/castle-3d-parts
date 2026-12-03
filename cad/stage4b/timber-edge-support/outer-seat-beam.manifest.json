@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-OUTER-SEAT-BEAM-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-joist-restraint/joist-c2.FCStd",
+    "sha256": "4e9d5dc4c258add54d861938f2e71a0ab1ce8509bbe8831535815be3424a5c5a",
+    "commit": "cf6df620650a4d24d0727f5f9d215f384b76a3c4",
+    "tree": "25c11b3685b91d7dd37eb486809341c839ae0e90"
+  },
+  "files": {
+    "cad": {
+      "path": "outer-seat-beam.FCStd",
+      "sha256": "962584dd0278c7e00d78146848c270e28056b2e3105fd08a8ecfe7362e6af23f"
+    },
+    "step": {
+      "path": "outer-seat-beam.step",
+      "sha256": "53057da0ea318e8129d1f34c8579be1208c87552e82b61f517b9cc206f58312c"
+    },
+    "blender": {
+      "path": "outer-seat-beam.blend",
+      "sha256": "2083a39783f7877e1057ae17244c0b000c078c72818e35a3f8a0d7cc73ded581"
+    },
+    "glb": {
+      "path": "outer-seat-beam.glb",
+      "sha256": "920429242544d279991cd8cbbf3da45554e8aa7ac58e1a3a3975a02b1803a9a5"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Beam_OuterSeat",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        2.4,
+        0.365,
+        0.24
+      ]
+    }
+  ]
+}
