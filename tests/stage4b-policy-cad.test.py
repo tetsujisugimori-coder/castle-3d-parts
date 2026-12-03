@@ -12,7 +12,9 @@ class PolicyCADContract(unittest.TestCase):
         current=(ROOT/'AGENTS.md').read_bytes()
         sha='214c11b29e29c95284150648314ec7c9faaa41c42e89ab7c365af796f5ab09de'
         validate_policy_append(old,current,sha)
-        for prior,candidate in ((old,current[1:]),(old,current+b'\n'),(old+b'\n',current)):
+        previous=current[:7717]
+        validate_policy_append(old,previous,sha)
+        for prior,candidate in ((old,current[1:]),(old,current+b'\n'),(old+b'\n',current),(old,previous+b'\n')):
             with self.assertRaises(AssertionError):
                 validate_policy_append(prior,candidate,sha)
 if __name__=='__main__':
