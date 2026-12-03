@@ -29,3 +29,8 @@ Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4
 ### Stage 4-B 第7便：4,200 mmの水平比較
 
 [Issue #69](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/69)。D1（4,600 mm）と、D2の支持接続を生かして別設計した4,200 mmの参考組立を、[山中城 #67](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67)のオフライン比較へ試験供給する。[仕様・再現手順](stage4b/west-gate-wave7.md)。第6便とは分離。4,200 mmは史実寸法ではなく、採用・本番配置は未承認。第8便候補は左右柱の実効支持高・通過域の地表根拠が山中城で照合された後の、支持高さ違いの比較用アダプタ。根拠が得られない場合は設計・制作を未決とする。
+
+
+### Stage 4-B 第9便：西櫓を想定した床下架構
+
+YAM-009の参考組立。第6便の17部材に、下から根太を受ける梁と中央支持柱を追加。二間の重複排除と高低差を別比較する。 [設計と供給候補](stage4b/timber-underfloor-wave9.md)。西櫓の史実寸法・位置・上部構造・山中城での採用は別判定。

@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "b3fd5c5c18d9061596b0c804315ec041e661dbaf",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-UNDERFLOOR-REFERENCE-D",
+      "id": "Underfloor01",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "d957cb098d99f6c707dee59ca3f13dcafde517c95f05529e2145bb208eb994cf"
+}

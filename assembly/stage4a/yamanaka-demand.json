@@ -268,7 +268,14 @@
       "historical_form": "UNKNOWN",
       "historical_dimensions": "UNKNOWN",
       "placement": "NOT_AUTHORIZED",
-      "note": "西櫓geometry=null、placementAllowed=false。建物形式・部材構成の調査候補に限る。"
+      "note": "西櫓geometry=null、placementAllowed=false。建物形式・部材構成の調査候補に限る。",
+      "stage4b_wave9_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "TIMBER-UNDERFLOOR-REFERENCE-D",
+        "handoff": "docs/stage4b/timber-underfloor-wave9.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/74",
+        "adoption": "NOT_AUTHORIZED"
+      }
     },
     {
       "id": "YAM-010",

@@ -14,9 +14,10 @@ const wave3=document.body.dataset.model==='west-gate-wave3';
 const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
 const wave7=document.body.dataset.model==='west-gate-wave7';
 const wave8=document.body.dataset.model==='west-gate-wave8';
-const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8);
+const wave9=document.body.dataset.model==='timber-underfloor-wave9';
+const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8||wave9);
 const viewing=!regular&&document.body.dataset.view==='exhibit';
-const modelRoot=wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const modelRoot=wave9?'assembly/stage4b-wave9/':wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -30,11 +31,11 @@ try{
   let catalog=parseUniqueJson(catalogText),exampleText=sourceExample,normalCatalog=null;
   let gate4200Catalog=wave7?catalog:null;
   if(regular){
-    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText]=await Promise.all([
-      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json')
+    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText,underfloorCatalogText]=await Promise.all([
+      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json'),fetchText('assembly/stage4b-wave9/catalog.json')
     ]);
     gate4200Catalog=parseUniqueJson(gateCatalogText);
-    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText));
+    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText),parseUniqueJson(underfloorCatalogText));
     catalog=normalCatalog.catalog;
     exampleText=await normalCatalog.rebind(sourceExample);
   }
@@ -160,6 +161,7 @@ try{
       if(lost||renderer.getContext().isContextLost())throw Error('WebGL context lost');
       view=candidate;
       if(wave8)$('siting-explode').setAttribute('aria-pressed','false');
+      if(wave9)for(const name of ['underfloor-hide','underfloor-explode'])$(name).setAttribute('aria-pressed','false');
     }catch(e){
       scene.remove(candidate.group);
       if(old)scene.add(old.group);
@@ -424,6 +426,43 @@ try{
         fit();
       };
     }
+  }
+  if(wave9){
+    const hidden=$('underfloor-hide'),exploded=$('underfloor-explode');
+    const direction={oblique:[.65,.65,1],side:[1,0,0]};
+    for(const [key,xyz] of Object.entries(direction)){
+      $('underfloor-'+key).onclick=()=>fit(view,new THREE.Vector3(...xyz),false);
+    }
+    $('underfloor-load').onclick=()=>run(async()=>{
+      const chosen=catalog.definitions.find(d=>d.id===$('underfloor-model').value);
+      if(!chosen)throw Error('不明な第9便部品');
+      await controller.load(await saveAssembly(catalog,{
+        ...controller.snapshot(),connections:[],instances:[{
+          id:'Underfloor01',definition_id:chosen.id,revision:chosen.revision,pose:null,
+          translation_m:[0,0,0],yaw_quarters:0,
+        }],
+      }));
+      fit(view,new THREE.Vector3(...direction.oblique),false);
+    },'第9便の模型を表示しました。','Underfloor01');
+    const layer={Post:0,Pier:0,Beam:.36,Girder:.28,Joist:.71,Floor:1.15};
+    function display(){
+      for(const group of view.instances.values()){
+        for(const mesh of group.children){
+          const type=mesh.name.split('_')[0];
+          mesh.visible=type!=='Floor'||hidden.getAttribute('aria-pressed')!=='true';
+          if(!mesh.userData.underfloorBase)mesh.userData.underfloorBase=mesh.matrix.clone();
+          mesh.matrix.copy(mesh.userData.underfloorBase);
+          if(exploded.getAttribute('aria-pressed')==='true')mesh.matrix.elements[13]+=layer[type]??0;
+          mesh.matrixWorldNeedsUpdate=true;
+        }
+      }
+      fit(view,new THREE.Vector3(...direction.oblique),false);
+    }
+    for(const button of [hidden,exploded])button.onclick=()=>{
+      if(!view||busy||lost)return;
+      button.setAttribute('aria-pressed',String(button.getAttribute('aria-pressed')!=='true'));
+      display();
+    };
   }
   if(wave5){
     for(const button of document.querySelectorAll('button[data-lock-pose]')){
