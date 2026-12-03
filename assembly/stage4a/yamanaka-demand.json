@@ -110,6 +110,14 @@
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
         "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave7_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "YAM-WEST-GATE-COMPARISON-D4200",
+        "post_centres_mm": 4200,
+        "handoff": "docs/stage4b/west-gate-wave7.md",
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {
@@ -147,6 +155,14 @@
         "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave7_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "YAM-WEST-GATE-COMPARISON-D4200",
+        "post_centres_mm": 4200,
+        "handoff": "docs/stage4b/west-gate-wave7.md",
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67",
         "adoption": "NOT_AUTHORIZED"
       }
     },

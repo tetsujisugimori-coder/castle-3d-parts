@@ -1,18 +1,28 @@
 import {catalogSha256, loadAssembly, saveAssembly} from './contract.mjs';
-import {parseUniqueJson} from './json-data.mjs';
+import {canonicalJson,parseUniqueJson} from './json-data.mjs';
 import {MAX_IMPORT_BYTES} from './workshop-ui.mjs';
 
-export async function createNormalWorkshopCatalog(originalCatalog, timberCatalog) {
-  const sources = [originalCatalog, timberCatalog];
-  const sourceDigests = await Promise.all(sources.map(catalogSha256));
-  const catalog = {
-    ...originalCatalog,
-    definitions: sources.flatMap(source => source.definitions),
-  };
-  if (new Set(catalog.definitions.map(definition => definition.id)).size !== catalog.definitions.length) {
+export async function createNormalWorkshopCatalog(originalCatalog, timberCatalog, ...additional) {
+  // Keep the exact old merged catalog as an authorized import source.
+  const prior = { ...originalCatalog, definitions: [...originalCatalog.definitions, ...timberCatalog.definitions] };
+  if (new Set(prior.definitions.map(definition => definition.id)).size !== prior.definitions.length) {
     throw new Error('通常工房の部品IDが重複しています。');
   }
-
+  const definitions = new Map(prior.definitions.map(d => [d.id, d]));
+  for (const source of additional) {
+    const ids = new Set();
+    for (const definition of source.definitions) {
+      const existing = definitions.get(definition.id);
+      if (ids.has(definition.id) || (existing && canonicalJson(existing) !== canonicalJson(definition))) {
+        throw new Error('通常工房の部品IDが重複しています。');
+      }
+      ids.add(definition.id);
+      if (!existing) definitions.set(definition.id, definition);
+    }
+  }
+  const catalog = { ...originalCatalog, definitions: [...definitions.values()] };
+  const sources = additional.length ? [originalCatalog, timberCatalog, prior, ...additional] : [originalCatalog, timberCatalog];
+  const sourceDigests = await Promise.all(sources.map(catalogSha256));
   async function rebind(text) {
     if (text.length > MAX_IMPORT_BYTES) return text;
     const saved = parseUniqueJson(text);

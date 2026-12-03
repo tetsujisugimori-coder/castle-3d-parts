@@ -25,3 +25,7 @@ Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4
 - [Issue #64](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/64)・[PR #65](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/65)。閂・案内・受け・戸当たりを再利用した `PAL-GATE-LOCK-REFERENCE-D` を4固定姿勢の参考組立として限定受入。固定HEAD `533fcdde20d6e278c36cc78f86513c1daa062a74`、公開コミット `25468a570f24f2bc0f11119332524d31e22f068c`。[main検証](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46854500191)・[Pages公開](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46854500197) 成功。
 - [公開展示室](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave5/exhibit/)と[公開工房](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave5/workshop/)をEdgeで確認。4姿勢、固定中の開扉拒否、開放中の閂挿入拒否、相互移動を確認済み。
 - [需要台帳](../assembly/stage4a/yamanaka-demand.json)のYAM-008をオフライン試験導入候補として記録。[山中城への供給記録](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/71)。採用・配置は `NOT_AUTHORIZED`。実機Safari、連続運動、実Solidの厳密保証、実物強度、現地・史実適合は今回の受入範囲外。
+
+### Stage 4-B 第7便：4,200 mmの水平比較
+
+[Issue #69](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/69)。D1（4,600 mm）と、D2の支持接続を生かして別設計した4,200 mmの参考組立を、[山中城 #67](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67)のオフライン比較へ試験供給する。[仕様・再現手順](stage4b/west-gate-wave7.md)。第6便とは分離。4,200 mmは史実寸法ではなく、採用・本番配置は未承認。第8便候補は左右柱の実効支持高・通過域の地表根拠が山中城で照合された後の、支持高さ違いの比較用アダプタ。根拠が得られない場合は設計・制作を未決とする。
