@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "TIMBER-UNDERFLOOR-REFERENCE-D",
+  "revision": "D0",
+  "basis": "D",
+  "demand": "YAM-009",
+  "historical_floor_system": "UNKNOWN",
+  "placement": "NOT_AUTHORIZED",
+  "site_safety": "UNKNOWN",
+  "unit": "mm",
+  "frame": "right-handed-Z-up",
+  "source_cad": "cad/stage4b/timber-bay/timber-floor-bay.FCStd",
+  "source_sha256": "71391c73428d1b65dfe0a55ff0bedf77ac3edde2288d74e78b57dc1b4ba0cf59",
+  "bay_pitch_mm": 2100,
+  "slope_offset_mm": 120,
+  "slope_lowered_posts": ["Post_SW", "Post_SE"],
+  "types": {"girder":[2100,220,240], "bearing-post":[220,220,2820]},
+  "added":[
+    {"id":"Girder_C","type":"girder","at":[-1050,-110,2820]},
+    {"id":"Pier_W","type":"bearing-post","at":[-810,-110,0]},
+    {"id":"Pier_E","type":"bearing-post","at":[590,-110,0]}
+  ]
+}

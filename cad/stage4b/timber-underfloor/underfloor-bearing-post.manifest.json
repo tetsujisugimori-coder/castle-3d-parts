@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-UNDERFLOOR-POST-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-bay/timber-floor-bay.FCStd",
+    "sha256": "71391c73428d1b65dfe0a55ff0bedf77ac3edde2288d74e78b57dc1b4ba0cf59"
+  },
+  "files": {
+    "cad": {
+      "path": "underfloor-bearing-post.FCStd",
+      "sha256": "414a3e8b8343c8eb3f790dd6661a52136eee36baf345c51ad7fbd89d7e301e50"
+    },
+    "step": {
+      "path": "underfloor-bearing-post.step",
+      "sha256": "d3ab4c1c7659931145e3fcb4eb5157a34bb805bbae8680ae18c491244c1b16b0"
+    },
+    "blender": {
+      "path": "underfloor-bearing-post.blend",
+      "sha256": "c6cbbe2a4a4932952f31d7417a390c402f477cdcb2b82e78686744fda6e78b14"
+    },
+    "glb": {
+      "path": "underfloor-bearing-post.glb",
+      "sha256": "9b0be5357f7106e0cbf609e112c0ece575d4116e6db11744226b829c09d3eb98"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Pier_W",
+      "bounds_m": [
+        0,
+        0,
+        0,
+        0.22,
+        0.22,
+        2.82
+      ]
+    }
+  ]
+}
