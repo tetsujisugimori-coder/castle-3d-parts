@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-SHARED-SEAT-BEAM-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-joist-restraint/joist-two.FCStd",
+    "sha256": "9e7b0e2dd9e0e8b251866bce17ca3b2e3749d2d14a0d48ef3cf7feb48f9555c9",
+    "commit": "cf6df620650a4d24d0727f5f9d215f384b76a3c4",
+    "tree": "25c11b3685b91d7dd37eb486809341c839ae0e90"
+  },
+  "files": {
+    "cad": {
+      "path": "shared-seat-beam.FCStd",
+      "sha256": "74cddf0133d97b57d63a9f64465e879f7850fe73c924999a0a48c81325bdd069"
+    },
+    "step": {
+      "path": "shared-seat-beam.step",
+      "sha256": "2c5090a5a12e516099223fa14c69580947ef875c708c01975a9131d826968e7e"
+    },
+    "blender": {
+      "path": "shared-seat-beam.blend",
+      "sha256": "5de355169e92da304dd45db62f2d9e6b93d173362bb6c4550ea2d23762767eff"
+    },
+    "glb": {
+      "path": "shared-seat-beam.glb",
+      "sha256": "e5f5fbcadbc31a85a302ac930f335174468ff4038295fad1e74567a9c048adb1"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Beam_SharedSeat",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        2.4,
+        0.43,
+        0.24
+      ]
+    }
+  ]
+}

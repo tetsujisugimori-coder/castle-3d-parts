@@ -1,0 +1,56 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFile} from 'node:fs/promises';
+import {dirname,join} from 'node:path';
+import {test} from 'node:test';
+import {loadAssembly,saveAssembly} from '../assembly/stage4a/contract.mjs';
+import {createNormalWorkshopCatalog} from '../assembly/stage4a/normal-catalog.mjs';
+import {checkGlbNodes,inspectGlb,verifyGlbBytes} from '../assembly/stage4a/glb-scene.mjs';
+
+const text=p=>readFile(p,'utf8');
+const json=async p=>JSON.parse(await text(p));
+const sha=b=>createHash('sha256').update(b).digest('hex');
+const dir='assembly/stage4b-wave11/';
+const catalog=await json(dir+'catalog.json');
+const old=await Promise.all([6,7,8,9,10].map(i=>json('assembly/stage4b-wave'+i+'/catalog.json')));
+const expected=new Map([
+  ['TIMBER-RESTRAINED-BAY-D',20],
+  ['TIMBER-EDGE-BAY-D',20],
+  ['TIMBER-EDGE-TWO-BAY-D',36],
+  ['TIMBER-EDGE-STEP-D',20],
+  ['TIMBER-OUTER-SEAT-BEAM-D',1],
+  ['TIMBER-SHARED-SEAT-BEAM-D',1],
+]);
+test('Wave 11 reference and fixed asset formats, GLB identity and corruption refusal',async()=>{
+  assert.deepEqual(catalog.definitions[0],old.at(-1).definitions.find(d=>d.id==='TIMBER-RESTRAINED-BAY-D'));
+  assert.deepEqual(catalog.definitions.map(d=>d.id),[...expected.keys()]);
+  for(const d of catalog.definitions){
+    const m=await json(d.manifest);
+    assert.deepEqual(Object.keys(m.files).sort(),['blender','cad','glb','step']);
+    for(const {path,sha256} of Object.values(m.files))
+      assert.equal(sha(await readFile(join(dirname(d.manifest),path))),sha256);
+    const bytes=Uint8Array.from(await readFile(d.glb)).buffer;
+    await verifyGlbBytes(bytes,d.glb_sha256);
+    assert.equal(checkGlbNodes(d,m,inspectGlb(bytes)).length,expected.get(d.id));
+    assert.deepEqual(d.ports,{}); // visual column hints are not approved workshop ports
+    new Uint8Array(bytes)[bytes.byteLength-1]^=1;
+    await assert.rejects(verifyGlbBytes(bytes,d.glb_sha256),/SHA-256 mismatch/);
+  }
+});
+test('all Wave 11 samples and prior combined catalog import without shape or ID changes',async()=>{
+  const original=await json('assembly/stage4a/catalog.json');
+  const prior=await createNormalWorkshopCatalog(original,...old);
+  const live=await createNormalWorkshopCatalog(original,...old,catalog);
+  const predecessors=await Promise.all(
+    ['stage4a','stage4b-wave6','stage4b-wave9','stage4b-wave10'].map(k=>text('assembly/'+k+'/example.json')));
+  const combined=await prior.rebind(predecessors.at(-1));
+  const examples=await Promise.all(['example','example-two','example-slope'].map(k=>text(dir+k+'.json')));
+  for(const fixed of [...examples,...predecessors,combined]){
+    const converted=await live.rebind(fixed);
+    const restored=await loadAssembly(live.catalog,converted);
+    assert.deepEqual(restored.instances,JSON.parse(fixed).instances);
+    assert.deepEqual(JSON.parse(await saveAssembly(live.catalog,restored)),JSON.parse(converted));
+  }
+  const broken=JSON.parse(examples[0]);broken.instances[0].definition_id='TIMBER-FAKE';
+  await assert.rejects(live.rebind(JSON.stringify(broken)),/unknown definition/);
+});
