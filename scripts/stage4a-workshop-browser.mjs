@@ -13,9 +13,9 @@ mkdirSync(out,{recursive:true});
 const distribution=process.env.STAGE4A_DISTRIBUTION==='1';
 const prefix='/castle-3d-parts/';
 const root=resolve(distribution?'dist':'.');
-const allow=['previews/stage4a/','assembly/stage4a/','assembly/stage4b-wave2/','assembly/stage4b-wave6/','assembly/stage4b-wave7/',
+const allow=['previews/stage4a/','assembly/stage4a/','assembly/stage4b-wave2/','assembly/stage4b-wave6/','assembly/stage4b-wave7/','assembly/stage4b-wave3/','assembly/stage4b-wave8/',
   'cad/stage2c/generated/B0/','cad/stage3a/generated/B0/','cad/stage4b/timber-bay/',
-  'cad/stage4b/west-gate-left/','cad/stage4b/west-gate-wave2/','cad/stage4b/west-gate-wave3/','cad/stage4b/west-gate-wave7/'];
+  'cad/stage4b/west-gate-left/','cad/stage4b/west-gate-wave2/','cad/stage4b/west-gate-wave3/','cad/stage4b/west-gate-wave7/','cad/stage4b/west-gate-wave8/'];
 const mime={'.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.glb':'model/gltf-binary'};
 const server=createServer((req,res)=>{
   try{
@@ -46,7 +46,7 @@ const timberDefinition=timber.instances[0].definition_id;
 const legacyCatalog=readJson('assembly/stage4a/catalog.json');
 const timberCatalog=readJson('assembly/stage4b-wave6/catalog.json');
 const gateCatalog=readJson('assembly/stage4b-wave7/catalog.json');
-const {catalog:normalCatalog}=await createNormalWorkshopCatalog(legacyCatalog,timberCatalog,gateCatalog);
+const {catalog:normalCatalog}=await createNormalWorkshopCatalog(legacyCatalog,timberCatalog,gateCatalog,readJson('assembly/stage4b-wave8/catalog.json'));
 const original={...legacy,catalog_sha256:await catalogSha256(normalCatalog)};
 const key=(id,port)=>JSON.stringify({instance_id:id,port});
 const ready=p=>p.waitForSelector('#status[data-state=ready]',{timeout:30000});
@@ -154,6 +154,26 @@ async function timberBay(p,row){
   row.checks.push('Wave 6 add, display 17 meshes, move, rotate, download, reload',
     'strict rejection and exact legacy / standalone Wave 6 import');
 }
+async function westGateSiting(p,row) {
+  await p.selectOption('#siting-span','4600');
+  await p.selectOption('#siting-pose','both');
+  await click(p,'siting-load');
+  const model=await save(p);
+  assert.equal(model.instances.length,33);
+  assert.equal(model.connections.length,15);
+  assert.equal(model.instances.find(i=>i.id==='R-post').translation_m[0],2.3);
+  await p.selectOption('#siting-side','R');
+  await p.selectOption('#siting-height','100');
+  await click(p,'siting-exchange');
+  const swapped=await save(p);
+  assert.equal(swapped.instances.find(i=>i.id==='R-base').translation_m[2],-.1);
+  assert.equal(swapped.instances.find(i=>i.id==='R-foot').definition_id,'YAM-WEST-FOOT-100');
+  await click(p,'example');
+  await p.locator('#json').fill(JSON.stringify(swapped));
+  await click(p,'load');
+  assert.deepEqual(await save(p),swapped);
+  row.checks.push('Wave 8 span and installation preset, side support swap, v2 restoration');
+}
 async function normal(p,row){
   const input=row.motion==='reduce'?'keyboard':'mouse';
   await initial(p,input);
@@ -208,6 +228,7 @@ async function normal(p,row){
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'horizontal overflow');
   row.checks=['initial actual GLB load','connected edit rejection','add/move/rotate','align/reject/disconnect/remove','v2 JSON paste and file load','download byte equality','3D mouse selection','view buttons and exact keyboard selection','responsive width'];
   await timberBay(p,row);
+  await westGateSiting(p,row);
 }
 async function observeTouchInput(page){
   return page.evaluate(()=>{

@@ -1,0 +1,66 @@
+{
+  "revision": "D8",
+  "basis": "D",
+  "eligibility": "reference_only",
+  "frame": "right-handed-Z-up",
+  "cad_unit": "mm",
+  "catalog_unit": "m",
+  "parts": {
+    "YAM-WEST-FOOT-100": {
+      "stem": "west-gate-foot-100",
+      "node": "WestGateFoot100",
+      "label": "柱脚台（参考・高さ100 mm）",
+      "material": "石色の参考表示",
+      "color": [0.34, 0.30, 0.24, 1],
+      "bounds_mm": [-230, -230, -100, 230, 230, 0],
+      "solids_mm": [[-230, -230, -100, 230, 230, 0]],
+      "cutouts_mm": [],
+      "ports": {
+        "top": {"point_m": [0, 0, 0], "outward": [0, 0, 1], "type": "west-gate-d2-foot"},
+        "bottom": {"point_m": [0, 0, -0.1], "outward": [0, 0, -1], "type": "west-gate-d2-base"}
+      }
+    },
+    "YAM-WEST-FOOT-200": {
+      "stem": "west-gate-foot-200",
+      "node": "WestGateFoot200",
+      "label": "柱脚台（参考・高さ200 mm）",
+      "material": "石色の参考表示",
+      "color": [0.28, 0.26, 0.23, 1],
+      "bounds_mm": [-230, -230, -200, 230, 230, 0],
+      "solids_mm": [[-230, -230, -200, 230, 230, 0]],
+      "cutouts_mm": [],
+      "ports": {
+        "top": {"point_m": [0, 0, 0], "outward": [0, 0, 1], "type": "west-gate-d2-foot"},
+        "bottom": {"point_m": [0, 0, -0.2], "outward": [0, 0, -1], "type": "west-gate-d2-base"}
+      }
+    },
+    "YAM-WEST-LANDING": {
+      "stem": "west-gate-landing",
+      "node": "WestGateLanding",
+      "label": "開閉スペース（参考・整地面）",
+      "material": "土色の参考表示",
+      "color": [0.44, 0.36, 0.20, 1],
+      "bounds_mm": [-2800, -800, -150, 2800, 2400, 0],
+      "solids_mm": [[-2800, -800, -150, 2800, 2400, 0]],
+      "cutouts_mm": [[-2690, -170, -151, -1710, 570, 1], [1710, -170, -151, 2690, 570, 1]],
+      "ports": {
+        "near": {"point_m": [0, -0.8, 0], "outward": [0, -1, 0], "type": "west-gate-wave8-path"},
+        "far": {"point_m": [0, 2.4, 0], "outward": [0, 1, 0], "type": "west-gate-wave8-path"}
+      }
+    },
+    "YAM-WEST-STAIR": {
+      "stem": "west-gate-stair",
+      "node": "WestGateStair",
+      "label": "通路段差（参考・100 mm×3）",
+      "material": "石色の参考表示",
+      "color": [0.33, 0.31, 0.26, 1],
+      "bounds_mm": [-1200, -900, -400, 1200, 0, -100],
+      "solids_mm": [[-1200, -900, -400, 1200, -600, -300], [-1200, -600, -400, 1200, -300, -200], [-1200, -300, -400, 1200, 0, -100]],
+      "cutouts_mm": [],
+      "ports": {
+        "top": {"point_m": [0, 0, 0], "outward": [0, 1, 0], "type": "west-gate-wave8-path"},
+        "bottom": {"point_m": [0, -0.9, -0.3], "outward": [0, -1, 0], "type": "west-gate-wave8-path"}
+      }
+    }
+  }
+}

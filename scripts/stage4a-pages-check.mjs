@@ -116,3 +116,27 @@ test('Wave 7 offline D1 navigation only links to bundled local targets',t=>{
  }
  assert.equal(readFileSync('dist/'+d1,'utf8'),original);
 });
+
+test('Wave 8 layout, dimension drawing and offline entry ship under Pages',t=>{
+ const paths=['assembly/stage4b-wave8/catalog.json','assembly/stage4b-wave8/siting.mjs','cad/stage4b/west-gate-wave8/siting-drawing.svg'];
+ const home=readFileSync('dist/index.html','utf8');
+ assert.match(home,/id="west-gate-wave8" href="\.\/stage4b\/wave8\/exhibit\//);
+ const metadata=JSON.parse(readFileSync('dist/deployment-manifest.json','utf8')).stage4b_wave8_assets;
+ for(const path of paths){
+  const asset=readFileSync('dist/'+path);
+  assert.deepEqual(asset,readFileSync(path));
+  assert.equal(metadata[path],h(asset));
+ }
+ const root=mkdtempSync(join(tmpdir(),'wave8-offline-'));
+ t.after(()=>rmSync(root,{recursive:true,force:true}));
+ const three=join(root,'three'),output=join(root,'viewer');
+ mkdirSync(join(three,'build'),{recursive:true});
+ mkdirSync(join(three,'examples/jsm'),{recursive:true});
+ writeFileSync(join(three,'LICENSE'),'Test fixture');
+ writeFileSync(join(three,'package.json'),'{"name":"three","version":"0.180.0"}');
+ execFileSync(process.execPath,['scripts/stage4b/wave7/offline.mjs',three,output,'--wave8']);
+ const exhibit=readFileSync(join(output,'stage4b/wave8/exhibit/index.html'),'utf8');
+ assert.match(exhibit,/id="siting-explode"/);
+ assert.doesNotMatch(exhibit,/cdn\.jsdelivr/);
+ assert.match(readFileSync(join(output,'index.html'),'utf8'),/id="west-gate-wave8"/);
+});
