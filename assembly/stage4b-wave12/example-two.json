@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "56cc298aa228458c2fdb74bc6763eba816d84d2a",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-UPPER-TWO-BAY-D",
+      "id": "UpperFrame01",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "d4d7213fa7b10aa44a3e7eb066406cdcd45bdc5ec1acc6e9de72f890675ac85d"
+}

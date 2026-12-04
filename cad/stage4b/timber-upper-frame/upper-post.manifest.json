@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-UPPER-POST-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-edge-support/edge-one.FCStd",
+    "sha256": "cbc68613cf218e1c270f8c6878e1140fca34d43800ece9d61f6a63b0f4198bf0",
+    "commit": "56cc298aa228458c2fdb74bc6763eba816d84d2a",
+    "tree": "591239927be7f5f63acff489b4838bb2f883f344"
+  },
+  "files": {
+    "cad": {
+      "path": "upper-post.FCStd",
+      "sha256": "c004f47044d11909c0b2aa81a895b16dca9407ced3f20d293f0868bc2ea3450c"
+    },
+    "step": {
+      "path": "upper-post.step",
+      "sha256": "4449e388acccd8aa9a9bcb5d1f9c13f7ed0cf2b65ac748c3e45809cace7ea26d"
+    },
+    "blender": {
+      "path": "upper-post.blend",
+      "sha256": "53f9ab1d70f0339db5b29703dd9d6c38c4487091b035edcd6449fb46ae9bc374"
+    },
+    "glb": {
+      "path": "upper-post.glb",
+      "sha256": "5ff768c6651e9028b32f7ec76a662b6dd80478dfde6bd0bc512cdf31cd9e9bbf"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "UpperPost_Part",
+      "bounds_m": [
+        -0.09,
+        -0.09,
+        0.0,
+        0.09,
+        0.09,
+        2.16
+      ]
+    }
+  ]
+}
