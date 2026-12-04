@@ -163,3 +163,27 @@ test('Wave 11 exhibition uses the same Pages workshop and the fixed asset invent
    assert.equal(assets[path],h(bytes),path);
  }
 });
+
+test('Wave 12 exhibition uses the same Pages workshop and the fixed asset inventory',()=>{
+ const p='dist/stage4b/wave12/exhibit/index.html';
+ const html=readFileSync(p,'utf8');
+ assert.match(readFileSync('dist/index.html','utf8'),/id="timber-wave12" href="\.\/stage4b\/wave12\/exhibit\//);
+ assert.match(html,/data-model="timber-upper-wave12" data-view="exhibit"/);
+ assert.match(html,/id="underfloor-workshop" href="\.\.\/\.\.\/\.\.\/stage4a\/workshop\//);
+ assert.match(html,/id="upper-reference"/);
+ assert.match(html,/id="upper-only"/);
+ const dir='assembly/stage4b-wave12/';
+ const expected=new Set(['catalog','example','example-two','example-slope'].map(s=>dir+s+'.json'));
+ const assets=JSON.parse(readFileSync('dist/deployment-manifest.json','utf8')).stage4b_wave12_assets;
+ const {definitions}=JSON.parse(readFileSync(dir+'catalog.json','utf8'));
+ for(const d of definitions){
+   expected.add(d.glb);expected.add(d.manifest);
+   assert.equal(assets[d.glb],d.glb_sha256);
+ }
+ assert.deepEqual(Object.keys(assets).sort(),[...expected].sort());
+ for(const path of expected){
+   const bytes=readFileSync('dist/'+path);
+   assert.deepEqual(bytes,readFileSync(path),path);
+   assert.equal(assets[path],h(bytes),path);
+ }
+});
