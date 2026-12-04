@@ -47,8 +47,8 @@ YAM-009の参考組立。第6便の17部材に、下から根太を受ける梁�
 |---|---|
 |第11便|[#78](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/78)：外周支持・根太端、床組を一区切りとし上部柱の座標・荷重経路を引き継ぐ。|
 |第12便|[#83](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/83)：[上部柱・横梁・桁と開口床板](stage4b/timber-upper-frame-wave12.md)。|
-|第13便候補|小屋組・屋根架構。桁上面の支持候補を基準に比較。|
-|第14便候補|垂木・軒・屋根下地・屋根材。|
+|第13便|[#85](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/85)：[参考小屋組](stage4b/timber-roof-frame-wave13.md)。未受入の第12便固定版に積む隔離Draft。|
+|第14便候補|まず垂木、軒の出と軒先側の支持・取合い。屋根面・下地・葺材は同便か次の小分けで比較。|
 |第15便候補|壁・窓・開口部。|
 |第16便候補|建具・内部構成。|
 |第17便候補|西櫓全体の参考組立・接続と配置の整合性。|

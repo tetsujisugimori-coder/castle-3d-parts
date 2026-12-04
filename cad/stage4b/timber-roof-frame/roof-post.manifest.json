@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-ROOF-POST-D",
+  "revision": "R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-upper-frame/upper-one.FCStd",
+    "sha256": "12ee85fd3df60a47e277a5ff6e0241e3b82660fbe4b6507466892a8e25ceae2a",
+    "commit": "55bafd31420ccf3c20b266a43a3e92e8706705a0",
+    "tree": "d1f991e5c8a6dd8f6e9c391414d2977f168d51b0"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "glb": "(X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "XY centre, Z bottom"
+  },
+  "files": {
+    "cad": {
+      "path": "roof-post.FCStd",
+      "sha256": "ba1c8a608fd918ee11678e572cdc0855aa6cf7069a3092683212b90f8987ee31"
+    },
+    "step": {
+      "path": "roof-post.step",
+      "sha256": "f8d39e3c828c90d2b3439e8f26f33d8804f21bf7ddac358c5064a5a76f2fece1"
+    },
+    "blender": {
+      "path": "roof-post.blend",
+      "sha256": "cadcbebf25c218046b51f03505095b99feb9e8f65af8056330bc66291bd99b1f"
+    },
+    "glb": {
+      "path": "roof-post.glb",
+      "sha256": "5127ea22a9d023260c5c9c3e91f15f7c601d5ffa9162a68f33ee0f94a3eec67a"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "RoofPart",
+      "bounds_m": [
+        -0.06,
+        -0.06,
+        0.0,
+        0.06,
+        0.06,
+        0.22
+      ],
+      "unit_id": "roof"
+    }
+  ]
+}

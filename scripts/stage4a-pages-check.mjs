@@ -187,3 +187,35 @@ test('Wave 12 exhibition uses the same Pages workshop and the fixed asset invent
    assert.equal(assets[path],h(bytes),path);
  }
 });
+
+test('Wave 13 exhibition uses the same Pages workshop and the fixed asset inventory',()=>{
+ const p='dist/stage4b/wave13/exhibit/index.html';
+ const html=readFileSync(p,'utf8');
+ assert.match(readFileSync('dist/index.html','utf8'),/id="timber-wave13" href="\.\/stage4b\/wave13\/exhibit\//);
+ assert.match(html,/data-model="timber-roof-wave13" data-view="exhibit"/);
+ assert.match(html,/id="roof-workshop" href="\.\.\/\.\.\/\.\.\/stage4a\/workshop\//);
+ assert.match(html,/id="underfloor-detail"/);
+ assert.match(html,/id="roof-only"/);
+ const route=new URL('https://example.test/castle-3d-parts/stage4b/wave13/exhibit/');
+ for(const link of html.matchAll(/<a[^>]+href="([^"]+)"/g)){
+  const url=new URL(link[1],route);
+  if(url.origin===route.origin){
+   const path=url.pathname.replace('/castle-3d-parts/','');
+   assert.ok(existsSync('dist/'+path+(path.endsWith('/')||path===''?'index.html':'')),url.href);
+  }
+ }
+ const dir='assembly/stage4b-wave13/';
+ const expected=new Set(['catalog','example','example-two','example-slope','example-roof','example-roof-two','example-roof-slope'].map(s=>dir+s+'.json'));
+ const assets=JSON.parse(readFileSync('dist/deployment-manifest.json','utf8')).stage4b_wave13_assets;
+ const {definitions}=JSON.parse(readFileSync(dir+'catalog.json','utf8'));
+ for(const d of definitions){
+   expected.add(d.glb);expected.add(d.manifest);
+   assert.equal(assets[d.glb],d.glb_sha256);
+ }
+ assert.deepEqual(Object.keys(assets).sort(),[...expected].sort());
+ for(const path of expected){
+   const bytes=readFileSync('dist/'+path);
+   assert.deepEqual(bytes,readFileSync(path),path);
+   assert.equal(assets[path],h(bytes),path);
+ }
+});

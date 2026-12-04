@@ -296,6 +296,16 @@
         "handoff": "docs/stage4b/timber-upper-frame-wave12.md",
         "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/83",
         "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave13_candidate": {
+        "status": "ISOLATED_DRAFT_REFERENCE_ONLY",
+        "dependency_pull_request": 84,
+        "dependency_head": "55bafd31420ccf3c20b266a43a3e92e8706705a0",
+        "dependency_tree": "d1f991e5c8a6dd8f6e9c391414d2977f168d51b0",
+        "handoff": "docs/stage4b/timber-roof-frame-wave13.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/85",
+        "official_supply": "NOT_AUTHORIZED",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {
