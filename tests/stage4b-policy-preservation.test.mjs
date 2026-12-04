@@ -24,3 +24,17 @@ test('coordinated AGENTS + receipt hash edits and changes to the historical pref
   assert.throws(()=>priorPolicyBytes(path,bad,p=>p===receipt?Buffer.from(JSON.stringify(content)):read(p)),/unexpected approved replacement fingerprint/);
  }
 });
+
+test('completion policy requires the pinned follow-up receipt for both changed files',()=>{
+ const read=p=>readFileSync(p);
+ const path='evidence/stage4b/policy-migration/pr81-completion-policy.json';
+ const receipt=JSON.parse(read(path));
+ for(const file of Object.keys(receipt.files)){
+  const wrong=structuredClone(receipt);
+  wrong.files[file].before_sha256=wrong.files[file].after_sha256;
+  assert.throws(()=>priorPolicyBytes(file,read(file),p=>p===path?Buffer.from(JSON.stringify(wrong)):read(p)));
+  const changed=Buffer.concat([read(file),Buffer.from('\n')]);
+  wrong.files[file].after_sha256=createHash('sha256').update(changed).digest('hex');
+  assert.equal(priorPolicyBytes(file,changed,p=>p===path?Buffer.from(JSON.stringify(wrong)):read(p)),null);
+ }
+});

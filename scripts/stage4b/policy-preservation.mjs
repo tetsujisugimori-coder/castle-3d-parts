@@ -7,6 +7,11 @@ const records={
  "scripts/stage2d/preservation.mjs": { prior:"stage2d-preservation.mjs.txt", before:"efe2cc3fc367162c0f104f0d41756456f0a611378c5c207a24aef78b3cb4b37b", after:"d709e94e01771afa0ad777b38fb3e6480523691691619ab6373a9d9e30b5ef1c" },
  "cad/stage2c/check.py": { prior:"stage2c-check.py.txt", before:"de60923b7c47261ebab5a932d5c5a4451c65f57021910f6bde58ee4cec0642ef", after:"20a3b6498c822afb9398f0bf7446be834c7f5dac0f7350db0208672664efaff9" },
 };
+const completionReceipt=root+'pr81-completion-policy.json';
+const completionHashes={
+ 'AGENTS.md':'a7243eb26d42c92ca9f524ef2f18155b6478bb389b584b026951e92ee428ee3f',
+ 'cad/stage2c/check.py':'b7992699ea60f7d827e6d1d8a1bfc56bebbe9e35e753477767b58352c67f697e',
+};
 
 const exactAgentsAppend = Buffer.from("\n## 開発・提出の基本単位（2026-11-27 JST・所有者方針）\n\n- Stage 4-B 以降の原則は、単体部品1点ではなく、左門扉・柵ユニットなど建築上意味のある**組立単位**で開発・提出すること。単体試作と個別の作業・妥当性検証は引き続き可能。\n- 同形状部品は一つの原本・型式を参照し、配置・姿勢・個数は組立側で管理する。提供時は版、固定コミット、ハッシュ、座標系、根拠、未確定事項を明記する。\n- [開発ロードマップ](docs/development-roadmap.md)を参照。展示室の部品観察と設計工房を維持し、城別採用、歴史的確証、構造安全性、本番公開は組立の技術的受入と別判断とする。\n",'utf8');
 const h=b=>createHash('sha256').update(b).digest('hex');
@@ -23,9 +28,23 @@ export function priorPolicyBytes(path,current,read){
  assert.equal(e.previous,root+fixed.prior);
  assert.equal(e.before_sha256,fixed.before,'unexpected predecessor fingerprint');
  assert.equal(e.after_sha256,fixed.after,'unexpected approved replacement fingerprint');
- if(h(current)!==fixed.after)return null;
+ const currentHash=h(current);
+ const completion=Object.hasOwn(completionHashes,path)&&currentHash===completionHashes[path];
+ if(currentHash!==fixed.after&&!completion)return null;
+ if(completion){
+  const receipt=JSON.parse(read(completionReceipt));
+  assert.equal(receipt.policy_commit,'50750747fd30fb0884b38fa8492e94f89c86fd15');
+  assert.deepEqual(Object.keys(receipt.files),Object.keys(completionHashes));
+  assert.deepEqual(receipt.files[path],{before_sha256:fixed.after,after_sha256:completionHashes[path]});
+ }
  const prior=read(e.previous);
  assert.equal(h(prior),fixed.before);
- if(path==='AGENTS.md')assert(current.equals(Buffer.concat([prior,exactAgentsAppend])),'unapproved policy edit');
+ if(path==='AGENTS.md'){
+  const assemblyPolicy=Buffer.concat([prior,exactAgentsAppend]);
+  if(completion){
+   assert.equal(h(assemblyPolicy),fixed.after);
+   assert(current.length>assemblyPolicy.length&&current.subarray(0,assemblyPolicy.length).equals(assemblyPolicy),'unapproved policy edit');
+  }else assert(current.equals(assemblyPolicy),'unapproved policy edit');
+ }
  return prior;
 }
