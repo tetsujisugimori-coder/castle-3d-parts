@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-OPENING-SOUTH-TIE-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "opening-south-tie.FCStd",
+      "sha256": "4ae2046d0658ae4e4347ad302da678d81611923c9c529c854b6fc68e9f89b978",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "step": {
+      "path": "opening-south-tie.step",
+      "sha256": "85cc038337828a9bccd83e1c0a8d657078c377175c5f4eb3e39f2360b2bd474b",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "blender": {
+      "path": "opening-south-tie.blend",
+      "sha256": "ff43dbb59678ec06fd4d1b9e633111cd9bcde73b4d920e767f927fca57f4e1b2",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "opening-south-tie.glb",
+      "sha256": "2b4fa8a786d0ae2354b485dcdce3d4e1fd7eb3f0a4e322dc329e433a13446270",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "OpeningTieS",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.76,
+        0.065,
+        0.06
+      ],
+      "unit_id": "ladder"
+    }
+  ],
+  "placement_reference": {
+    "source_node": "OpeningTieS",
+    "assembly_translation_mm": [
+      70.0,
+      145.0,
+      3180.0
+    ]
+  },
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}
