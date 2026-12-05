@@ -315,6 +315,21 @@
         "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/87",
         "official_supply": "NOT_AUTHORIZED",
         "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave15_candidate": {
+        "status": "ISOLATED_DRAFT_REFERENCE_ONLY",
+        "dependency_pull_request": 88,
+        "dependency_head": "e82be41822e1de68649460d29c07ac511ff0c978",
+        "dependency_tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+        "assembly_ids": [
+          "TIMBER-COVER-BAY-D",
+          "TIMBER-COVER-TWO-BAY-D",
+          "TIMBER-COVER-SLOPE120-D"
+        ],
+        "handoff": "docs/stage4b/timber-roof-skin-wave15.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89",
+        "official_supply": "NOT_AUTHORIZED",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {

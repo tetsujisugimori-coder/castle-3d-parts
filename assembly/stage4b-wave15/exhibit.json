@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-COVER-BAY-D",
+      "id": "Roof01",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "b84cfa48d4efd2c813ceba398ee91a098101b2d9aa090235ff0d9c60d7d57119"
+}
