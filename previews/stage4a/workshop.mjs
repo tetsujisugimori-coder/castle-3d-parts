@@ -14,6 +14,7 @@ const wave3=document.body.dataset.model==='west-gate-wave3';
 const wave2=wave3||document.body.dataset.model==='west-gate-wave2';
 const wave7=document.body.dataset.model==='west-gate-wave7';
 const wave8=document.body.dataset.model==='west-gate-wave8';
+const wave16=document.body.dataset.model==='timber-wall-wave16';
 const wave15=document.body.dataset.model==='timber-cover-wave15';
 const wave14=document.body.dataset.model==='timber-rafter-wave14';
 const wave13=document.body.dataset.model==='timber-roof-wave13';
@@ -21,9 +22,9 @@ const wave12=document.body.dataset.model==='timber-upper-wave12';
 const wave11=document.body.dataset.model==='timber-edge-wave11';
 const wave10=document.body.dataset.model==='timber-restraint-wave10';
 const wave9=document.body.dataset.model==='timber-underfloor-wave9';
-const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8||wave9||wave10||wave11||wave12||wave13||wave14||wave15);
+const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8||wave9||wave10||wave11||wave12||wave13||wave14||wave15||wave16);
 const viewing=!regular&&document.body.dataset.view==='exhibit';
-const modelRoot=wave15?'assembly/stage4b-wave15/':wave14?'assembly/stage4b-wave14/':wave13?'assembly/stage4b-wave13/':wave12?'assembly/stage4b-wave12/':wave11?'assembly/stage4b-wave11/':wave10?'assembly/stage4b-wave10/':wave9?'assembly/stage4b-wave9/':wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const modelRoot=wave16?'assembly/stage4b-wave16/':wave15?'assembly/stage4b-wave15/':wave14?'assembly/stage4b-wave14/':wave13?'assembly/stage4b-wave13/':wave12?'assembly/stage4b-wave12/':wave11?'assembly/stage4b-wave11/':wave10?'assembly/stage4b-wave10/':wave9?'assembly/stage4b-wave9/':wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -32,16 +33,16 @@ let lost=false;
 try{
   const [THREE,{GLTFLoader},{OrbitControls},catalogText,sourceExample]=await Promise.all([
     import('three'),import('three/addons/loaders/GLTFLoader.js'),import('three/addons/controls/OrbitControls.js'),
-    fetchText(modelRoot+'catalog.json'),fetchText(modelRoot+(wave15?'exhibit.json':'example.json'))
+    fetchText(modelRoot+'catalog.json'),fetchText(modelRoot+(wave15||wave16?'exhibit.json':'example.json'))
   ]);
   let catalog=parseUniqueJson(catalogText),exampleText=sourceExample,normalCatalog=null;
   let gate4200Catalog=wave7?catalog:null;
   if(regular){
-    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText,underfloorCatalogText,restraintCatalogText,edgeCatalogText,upperCatalogText,roofCatalogText,rafterCatalogText,coverCatalogText]=await Promise.all([
-      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json'),fetchText('assembly/stage4b-wave9/catalog.json'),fetchText('assembly/stage4b-wave10/catalog.json'),fetchText('assembly/stage4b-wave11/catalog.json'),fetchText('assembly/stage4b-wave12/catalog.json'),fetchText('assembly/stage4b-wave13/catalog.json'),fetchText('assembly/stage4b-wave14/catalog.json'),fetchText('assembly/stage4b-wave15/workshop-catalog.json')
+    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText,underfloorCatalogText,restraintCatalogText,edgeCatalogText,upperCatalogText,roofCatalogText,rafterCatalogText,coverCatalogText,wallCatalogText]=await Promise.all([
+      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json'),fetchText('assembly/stage4b-wave9/catalog.json'),fetchText('assembly/stage4b-wave10/catalog.json'),fetchText('assembly/stage4b-wave11/catalog.json'),fetchText('assembly/stage4b-wave12/catalog.json'),fetchText('assembly/stage4b-wave13/catalog.json'),fetchText('assembly/stage4b-wave14/catalog.json'),fetchText('assembly/stage4b-wave15/workshop-catalog.json'),fetchText('assembly/stage4b-wave16/workshop-catalog.json')
     ]);
     gate4200Catalog=parseUniqueJson(gateCatalogText);
-    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText),parseUniqueJson(underfloorCatalogText),parseUniqueJson(restraintCatalogText),parseUniqueJson(edgeCatalogText),parseUniqueJson(upperCatalogText),parseUniqueJson(roofCatalogText),parseUniqueJson(rafterCatalogText),parseUniqueJson(coverCatalogText));
+    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText),parseUniqueJson(underfloorCatalogText),parseUniqueJson(restraintCatalogText),parseUniqueJson(edgeCatalogText),parseUniqueJson(upperCatalogText),parseUniqueJson(roofCatalogText),parseUniqueJson(rafterCatalogText),parseUniqueJson(coverCatalogText),parseUniqueJson(wallCatalogText));
     catalog=normalCatalog.catalog;
     exampleText=await normalCatalog.rebind(sourceExample);
   }
@@ -123,7 +124,7 @@ try{
   const grid=new THREE.GridHelper(24,24,0x9aa99a,0xaeb9a9);grid.position.y=-.015;scene.add(grid);
   const markerGeometry=new THREE.SphereGeometry(.045,12,8),markerMaterial=new THREE.MeshBasicMaterial({color:0x17834b});
   const assembler=createGlbAssembler({THREE,GLTFLoader,catalog,root});
-  let view=null,selected='',busy=false,selectionBox=null;
+  let view=null,selected='',busy=false,selectionBox=null,syncWall=null;
   const render=()=>{if(!lost)renderer.render(scene,camera)};
   const size=()=>{
     if(lost||!host.clientWidth||!host.clientHeight)return;
@@ -166,6 +167,7 @@ try{
       if(!old||viewing)fit(candidate);else render();
       if(lost||renderer.getContext().isContextLost())throw Error('WebGL context lost');
       view=candidate;
+      if(wave16)for(const key of ['hide-roof','hide-walls','explode'])$('wall-'+key).setAttribute('aria-pressed','false');
       if(wave15)for(const key of ['isolate','hide','frame','explode'])$('cover-'+key).setAttribute('aria-pressed','false');
       if(wave8)$('siting-explode').setAttribute('aria-pressed','false');
       if(wave13||wave14)$('roof-only').setAttribute('aria-pressed','false');
@@ -222,6 +224,7 @@ try{
     for(const el of document.querySelectorAll('[data-connect]'))el.disabled=!ready||!$('port-a').value||!$('port-b').value;
     $('disconnect').disabled=!ready||!$('connection').value;
     if(wave5)syncLock(a,ready);
+    if(syncWall)syncWall(ready);
     if(siting){
       const exchange=a?.instances.some(i=>i.id===$('siting-side').value+'-foot');
       $('siting-exchange').disabled=!ready||!exchange;
@@ -436,6 +439,112 @@ try{
         fit();
       };
     }
+  }
+  if(regular&&$('wall-add')){
+    const wallRoot='assembly/stage4b-wave16/';
+    let selectedPreset, counts;
+    $('wall-add').onclick=()=>run(async()=>{
+      const variant=$('wall-variant').value,layer=$('wall-layer').value;
+      counts??=parseUniqueJson(await fetchText(wallRoot+'subset-counts.json'));
+      if(!Object.hasOwn(counts,variant)||!Object.hasOwn(counts[variant],layer))throw Error('不明な壁の組立');
+      const {loadAssembly}=await import('../../assembly/stage4a/contract.mjs');
+      const path=wallRoot+layer+'-'+variant+'.json';
+      const example=await loadAssembly(catalog,await normalCatalog.rebind(await fetchText(path)));
+      if(example.connections.length||example.instances.length!==counts[variant][layer])throw Error('壁配置の契約が不正です');
+      const before=controller.snapshot(),used=new Set(before.instances.map(i=>i.id));
+      const dx=nextPlacement(before,example.instances[0].definition_id).translation_m[0];
+      let n=1;
+      const parts=example.instances.map(i=>{
+        while(used.has('P'+n))n++;
+        return {...i,id:'P'+n++,translation_m:[i.translation_m[0]+dx,i.translation_m[1],i.translation_m[2]]};
+      });
+      selectedPreset=parts[0].id;
+      await controller.load(await saveAssembly(catalog,{...before,instances:[...before.instances,...parts]}));
+      fit();
+    },'第16便の組立を追加しました。',()=>selectedPreset);
+  }
+  if(wave16){
+    const layers=parseUniqueJson(await fetchText(modelRoot+'layers.json'));
+    const buttons=Object.fromEntries(['hide-roof','hide-walls','explode'].map(k=>[k,$('wall-'+k)]));
+    const directions={front:[0,0,1],back:[0,0,-1],left:[-1,0,0],right:[1,0,0],oblique:[.85,.6,1]};
+    let facing=directions.oblique;
+    const pressed=k=>buttons[k].getAttribute('aria-pressed')==='true';
+    const meta=()=>layers[controller.snapshot()?.instances[0]?.definition_id];
+    const meshes=()=>[...view.instances.values()].flatMap(g=>g.children);
+    const kind=m=>meta()?.nodes[m.name]??'frame';
+    const matches={
+      door:m=>kind(m)==='opening'&&m.name.startsWith('WallOpening_S_'),
+      window:m=>kind(m)==='opening'&&m.name.startsWith('WallOpening_E_1_'),
+      gable:m=>kind(m)==='gable'&&m.name.endsWith('_S'),
+    };
+    syncWall=ready=>{
+      const m=ready?meshes():[];
+      buttons['hide-roof'].disabled=!ready||!m.some(o=>kind(o)==='roof');
+      buttons['hide-walls'].disabled=!ready||!meta()?.isAssembly||!m.some(o=>!['frame','roof','study'].includes(kind(o)));
+      buttons.explode.disabled=buttons['hide-walls'].disabled;
+      for(const [button,detail] of [['opening','door'],['window','window'],['gable','gable']])
+        $('wall-'+button+'-detail').disabled=!m.some(o=>o.visible&&matches[detail](o));
+    };
+    function report(){
+      host.dataset.visibleMeshes=String(meshes().filter(m=>m.visible).length);
+      host.dataset.exploded=String(pressed('explode'));
+      host.dataset.cameraPose=JSON.stringify([...camera.position.toArray(),...orbit.target.toArray()]);
+      host.dataset.drawCalls=String(renderer.info.render.calls);
+      host.dataset.triangles=String(renderer.info.render.triangles);
+    }
+    function aim(centre,radius,xyz){
+      const half=THREE.MathUtils.degToRad(camera.fov)/2;
+      const dist=1.18*Math.max(.12,radius)/Math.sin(Math.min(half,Math.atan(Math.tan(half)*camera.aspect)));
+      orbit.target.copy(centre);camera.position.copy(centre).add(new THREE.Vector3(...xyz).normalize().multiplyScalar(dist));
+      orbit.update();render();report();
+    }
+    function orient(xyz,detail=null){
+      if(!detail)facing=xyz;
+      if(!view||lost)return;
+      grid.visible=!detail;
+      if(!detail&&meta()?.sameCamera&&!Object.keys(buttons).some(pressed)){
+        aim(new THREE.Vector3(0,3.45,0),4.26,xyz);return;
+      }
+      view.group.updateMatrixWorld(true);
+      const bounds=new THREE.Box3();
+      for(const m of meshes())if(m.visible&&(!detail||matches[detail](m)))bounds.union(new THREE.Box3().setFromObject(m,true));
+      if(bounds.isEmpty()){if(!detail){fit(view,new THREE.Vector3(...xyz));report()}return}
+      const s=bounds.getBoundingSphere(new THREE.Sphere());
+      aim(s.center,s.radius,xyz);
+    }
+    function redraw(){
+      for(const m of meshes()){
+        const type=kind(m);
+        m.visible=!(pressed('hide-roof')&&type==='roof')&&!(pressed('hide-walls')&&!['frame','roof','study'].includes(type));
+        m.userData.wallOriginal??=m.matrix.clone();m.matrix.copy(m.userData.wallOriginal);
+        if(pressed('explode')){
+          const side=['substrate','finish','opening','gable'].includes(type);
+          if(side){
+            const b=new THREE.Box3().setFromObject(m,true),c=b.getCenter(new THREE.Vector3());
+            const offset=({substrate:.34,finish:.8,opening:.58,gable:.74})[type];
+            const zDominant=type==='gable'||Math.abs(c.z)>Math.abs(c.x);
+            m.matrix.elements[zDominant?14:12]+=Math.sign(c[zDominant?'z':'x']||1)*offset;
+          }
+        }
+        m.matrixWorldNeedsUpdate=true;
+      }
+      orient(facing);syncEnabled();
+    }
+    for(const [key,xyz] of Object.entries(directions))$('wall-'+key).onclick=()=>orient(xyz);
+    $('wall-opening-detail').onclick=()=>orient([.28,.13,1],'door');
+    $('wall-window-detail').onclick=()=>orient([1,.18,.26],'window');
+    $('wall-gable-detail').onclick=()=>orient([.4,.25,1],'gable');
+    for(const [key,b] of Object.entries(buttons))b.onclick=()=>{
+      if(!view||busy||lost||!meta()?.isAssembly)return;
+      b.setAttribute('aria-pressed',String(!pressed(key)));redraw();
+    };
+    $('wall-load').onclick=()=>run(async()=>{
+      const d=catalog.definitions.find(d=>d.id===$('wall-model').value);
+      if(!d)throw Error('不明な壁の模型');
+      await controller.load(await saveAssembly(catalog,{...controller.snapshot(),connections:[],instances:[
+        {id:'Wall001',definition_id:d.id,revision:d.revision,pose:null,translation_m:[0,0,0],yaw_quarters:0},
+      ]}));orient(facing);
+    },'壁の模型を表示しました。','Wall001');
   }
   if(regular&&$('cover-add')){
     let selectedPreset;
@@ -688,7 +797,7 @@ try{
       },message);
     }
   }
-  await run(async()=>{await controller.load(initialText);if(wave15)$('cover-oblique').onclick()},wave2?'西木戸口の組立を読み込みました。':gatePage?'左門扉を読み込みました。':'代表配置を読み込みました。',gatePage?'B01':'F01');
+  await run(async()=>{await controller.load(initialText);if(wave15)$('cover-oblique').onclick();if(wave16)$('wall-oblique').onclick()},wave2?'西木戸口の組立を読み込みました。':gatePage?'左門扉を読み込みました。':'代表配置を読み込みました。',gatePage?'B01':'F01');
   // Initial loading may fail; a reload is a deliberate fresh page request.
   if(!controller.snapshot()&&!lost)msg('error',status.textContent+' ページを再読み込みしてください。');
 }catch(e){msg('error','3D工房を開始できません：'+e.message)}

@@ -1,0 +1,171 @@
+{
+  "one": {
+    "standalone_placement_exact_rows": 29,
+    "E_1_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "W_1_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "S_1_L1": {
+      "width_mm": 840,
+      "height_mm": 1900,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 18980.0,
+        "right": 18980.0,
+        "head": 8400.0
+      }
+    },
+    "closure_probe": {
+      "mid_floor_side": {
+        "sampled_points": 216,
+        "uncovered": 0,
+        "negative_removed_member": "WallBandFloor_E_1",
+        "negative_sampled_uncovered": 106
+      },
+      "gable_tie": {
+        "sampled_points": 192,
+        "uncovered": 0,
+        "negative_removed_member": "WallBandGable_S",
+        "negative_sampled_uncovered": 96
+      }
+    }
+  },
+  "two": {
+    "standalone_placement_exact_rows": 41,
+    "E_1_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "W_1_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "E_2_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "W_2_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "S_1_L1": {
+      "width_mm": 840,
+      "height_mm": 1900,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 18980.0,
+        "right": 18980.0,
+        "head": 8400.0
+      }
+    },
+    "closure_probe": {
+      "mid_floor_side": {
+        "sampled_points": 432,
+        "uncovered": 0,
+        "negative_removed_member": "WallBandFloor_E_1",
+        "negative_sampled_uncovered": 106
+      },
+      "gable_tie": {
+        "sampled_points": 192,
+        "uncovered": 0,
+        "negative_removed_member": "WallBandGable_S",
+        "negative_sampled_uncovered": 96
+      }
+    }
+  },
+  "slope": {
+    "standalone_placement_exact_rows": 29,
+    "E_1_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "W_1_L2": {
+      "width_mm": 650,
+      "height_mm": 520,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 5179.999999999999,
+        "right": 5179.999999999999,
+        "head": 6500.000000000002,
+        "sill": 6500.000000000002
+      }
+    },
+    "S_1_L1": {
+      "width_mm": 840,
+      "height_mm": 1900,
+      "intrusion_mm3": 0,
+      "border_probe_intersections_mm3": {
+        "left": 18980.0,
+        "right": 18980.0,
+        "head": 8400.0
+      }
+    },
+    "closure_probe": {
+      "mid_floor_side": {
+        "sampled_points": 216,
+        "uncovered": 0,
+        "negative_removed_member": "WallBandFloor_E_1",
+        "negative_sampled_uncovered": 106
+      },
+      "gable_tie": {
+        "sampled_points": 192,
+        "uncovered": 0,
+        "negative_removed_member": "WallBandGable_S",
+        "negative_sampled_uncovered": 96
+      }
+    }
+  }
+}

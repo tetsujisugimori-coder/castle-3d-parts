@@ -1,0 +1,26 @@
+{
+  "one": {
+    "example": 1,
+    "substrate": 10,
+    "finish": 14,
+    "gable": 2,
+    "opening": 3,
+    "walls": 29
+  },
+  "two": {
+    "example": 1,
+    "substrate": 14,
+    "finish": 20,
+    "gable": 2,
+    "opening": 5,
+    "walls": 41
+  },
+  "slope": {
+    "example": 1,
+    "substrate": 10,
+    "finish": 14,
+    "gable": 2,
+    "opening": 3,
+    "walls": 29
+  }
+}

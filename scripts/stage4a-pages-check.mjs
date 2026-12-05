@@ -286,3 +286,27 @@ test('Wave 15 fixed model, separated layers, and project-relative routes',()=>{
   assert.deepEqual(bytes,readFileSync(path),path);assert.equal(assets[path],h(bytes),path);
  }
 });
+
+test('Wave 16 walls distribute the fixed GLB files and both exhibition/workshop routes',()=>{
+ const dir='assembly/stage4b-wave16/';
+ const base=new URL('https://example.test/castle-3d-parts/stage4b/wave16/exhibit/');
+ const html=readFileSync('dist/stage4b/wave16/exhibit/index.html','utf8');
+ assert.match(readFileSync('dist/index.html','utf8'),/id="timber-wave16" href="\.\/stage4b\/wave16\/exhibit\//);
+ assert.match(html,/data-model="timber-wall-wave16" data-view="exhibit"/);
+ assert.ok(html.indexOf('id="viewport"')<html.indexOf('id="wall-info"'));
+ assert.equal(new URL(html.match(/src="([^"]*workshop\.mjs)"/)[1],base).pathname,'/castle-3d-parts/stage4a/workshop/workshop.mjs');
+ assert.match(readFileSync('dist/stage4a/workshop/index.html','utf8'),/id="wall-add"/);
+ const d=JSON.parse(readFileSync('dist/deployment-manifest.json','utf8')).stage4b_wave16_assets;
+ for(const [name,hash] of Object.entries(d)){
+  assert.match(name,/\.(json|glb)$/);
+  assert.equal(createHash('sha256').update(readFileSync('dist/'+name)).digest('hex'),hash);
+ }
+ const all=JSON.parse(readFileSync('dist/'+dir+'catalog.json','utf8'));
+ for(const a of all.definitions){
+  assert.equal(d[a.glb],a.glb_sha256);assert.ok(Object.hasOwn(d,a.manifest));
+  const stem=a.glb.slice(0,-4);
+  for(const ext of ['FCStd','step','blend'])assert.equal(existsSync('dist/'+stem+'.'+ext),false);
+ }
+ for(const variant of ['one','two','slope'])for(const part of ['example','substrate','finish','opening','gable','walls'])
+  assert.ok(Object.hasOwn(d,dir+part+'-'+variant+'.json'));
+});
