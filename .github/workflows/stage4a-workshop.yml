@@ -37,6 +37,10 @@ on:
       - 'cad/stage4b/timber-wall/**'
       - 'scripts/stage4b/wave16-web/**'
       - 'tests/stage4b-wave16*.test.mjs'
+      - 'assembly/stage4b-wave17/**'
+      - 'cad/stage4b/timber-ladder/**'
+      - 'scripts/stage4b/wave17-web/**'
+      - 'tests/stage4b-wave17*.test.mjs'
       - 'previews/stage4a/**'
       - 'scripts/stage4a-workshop-browser.mjs'
       - 'scripts/stage4a-pages-check.mjs'
@@ -172,6 +176,14 @@ jobs:
           export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
           node --test tests/stage4b-wave16*.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave16-unit.log"
           node scripts/stage4b/wave16-web/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave16-browser.log"
+      - name: Check Wave 17 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave17*.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave17-unit.log"
+          node scripts/stage4b/wave17-web/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave17-browser.log"
+          node --input-type=module -e 'import fs from "node:fs"; const r=JSON.parse(fs.readFileSync(process.env.STAGE4A_OUT+"/wave17-browser.json","utf8")); if(r.head!==process.env.EXPECTED_HEAD || r.source_changes || r.rows.length!==2 || r.rows.some(x=>x.status!=="PASS" || x.engine!==process.env.STAGE4A_ENGINE || x.checks.length!==5) || r.rows.map(x=>x.width).join(",")!=="1280,390") process.exit(1);'
       - name: Record final evidence inventory
         if: always()
         shell: bash

@@ -310,3 +310,29 @@ test('Wave 16 walls distribute the fixed GLB files and both exhibition/workshop 
  for(const variant of ['one','two','slope'])for(const part of ['example','substrate','finish','opening','gable','walls'])
   assert.ok(Object.hasOwn(d,dir+part+'-'+variant+'.json'));
 });
+
+test('Wave 17 separates distributed geometry and both exhibition/workshop routes',()=>{
+ const dir='assembly/stage4b-wave17/';
+ const base=new URL('https://example.test/castle-3d-parts/stage4b/wave17/exhibit/');
+ const html=readFileSync('dist/stage4b/wave17/exhibit/index.html','utf8');
+ assert.match(readFileSync('dist/index.html','utf8'),/id="timber-wave17" href="\.\/stage4b\/wave17\/exhibit\//);
+ assert.match(html,/data-model="timber-ladder-wave17" data-view="exhibit"/);
+ assert.ok(html.indexOf('id="viewport"')<html.indexOf('id="ladder-info"'));
+ assert.equal(new URL(html.match(/src="([^"]*workshop\.mjs)"/)[1],base).pathname,'/castle-3d-parts/stage4a/workshop/workshop.mjs');
+ assert.match(readFileSync('dist/stage4a/workshop/index.html','utf8'),/id="ladder-add"/);
+ const d=JSON.parse(readFileSync('dist/deployment-manifest.json','utf8')).stage4b_wave17_assets;
+ for(const [name,hash] of Object.entries(d)){
+  assert.match(name,/\.(json|glb)$/);
+  assert.equal(createHash('sha256').update(readFileSync('dist/'+name)).digest('hex'),hash);
+ }
+ const all=JSON.parse(readFileSync('dist/'+dir+'catalog.json','utf8'));
+ const normal=JSON.parse(readFileSync('dist/'+dir+'workshop-catalog.json','utf8'));
+ assert.deepEqual(normal.definitions,all.definitions.filter(d=>!d.glb.includes('/study-')));
+ for(const a of all.definitions){
+  assert.equal(d[a.glb],a.glb_sha256);assert.ok(Object.hasOwn(d,a.manifest));
+  const stem=a.glb.slice(0,-4);
+  for(const ext of ['FCStd','step','blend'])assert.equal(existsSync('dist/'+stem+'.'+ext),false);
+ }
+ assert.ok(Object.hasOwn(d,dir+'path.json'));
+ for(const variant of ['one','two','slope'])assert.ok(Object.hasOwn(d,dir+'example-'+variant+'.json'));
+});
