@@ -13,9 +13,9 @@ mkdirSync(out,{recursive:true});
 const distribution=process.env.STAGE4A_DISTRIBUTION==='1';
 const prefix='/castle-3d-parts/';
 const root=resolve(distribution?'dist':'.');
-const allow=['previews/stage4a/','assembly/stage4a/','assembly/stage4b-wave2/','assembly/stage4b-wave6/','assembly/stage4b-wave7/','assembly/stage4b-wave3/','assembly/stage4b-wave8/','assembly/stage4b-wave9/','assembly/stage4b-wave10/','assembly/stage4b-wave11/','assembly/stage4b-wave12/','assembly/stage4b-wave13/',
+const allow=['previews/stage4a/','assembly/stage4a/','assembly/stage4b-wave2/','assembly/stage4b-wave6/','assembly/stage4b-wave7/','assembly/stage4b-wave3/','assembly/stage4b-wave8/','assembly/stage4b-wave9/','assembly/stage4b-wave10/','assembly/stage4b-wave11/','assembly/stage4b-wave12/','assembly/stage4b-wave13/','assembly/stage4b-wave14/',
   'cad/stage2c/generated/B0/','cad/stage3a/generated/B0/','cad/stage4b/timber-bay/',
-  'cad/stage4b/west-gate-left/','cad/stage4b/west-gate-wave2/','cad/stage4b/west-gate-wave3/','cad/stage4b/west-gate-wave7/','cad/stage4b/west-gate-wave8/','cad/stage4b/timber-underfloor/','cad/stage4b/timber-joist-restraint/','cad/stage4b/timber-edge-support/','cad/stage4b/timber-upper-frame/','cad/stage4b/timber-roof-frame/'];
+  'cad/stage4b/west-gate-left/','cad/stage4b/west-gate-wave2/','cad/stage4b/west-gate-wave3/','cad/stage4b/west-gate-wave7/','cad/stage4b/west-gate-wave8/','cad/stage4b/timber-underfloor/','cad/stage4b/timber-joist-restraint/','cad/stage4b/timber-edge-support/','cad/stage4b/timber-upper-frame/','cad/stage4b/timber-roof-frame/','cad/stage4b/timber-rafter-eave/'];
 const mime={'.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.glb':'model/gltf-binary'};
 const server=createServer((req,res)=>{
   try{
@@ -46,7 +46,7 @@ const timberDefinition=timber.instances[0].definition_id;
 const legacyCatalog=readJson('assembly/stage4a/catalog.json');
 const timberCatalog=readJson('assembly/stage4b-wave6/catalog.json');
 const gateCatalog=readJson('assembly/stage4b-wave7/catalog.json');
-const {catalog:normalCatalog}=await createNormalWorkshopCatalog(legacyCatalog,timberCatalog,gateCatalog,readJson('assembly/stage4b-wave8/catalog.json'),readJson('assembly/stage4b-wave9/catalog.json'),readJson('assembly/stage4b-wave10/catalog.json'),readJson('assembly/stage4b-wave11/catalog.json'),readJson('assembly/stage4b-wave12/catalog.json'),readJson('assembly/stage4b-wave13/catalog.json'));
+const {catalog:normalCatalog}=await createNormalWorkshopCatalog(legacyCatalog,timberCatalog,gateCatalog,readJson('assembly/stage4b-wave8/catalog.json'),readJson('assembly/stage4b-wave9/catalog.json'),readJson('assembly/stage4b-wave10/catalog.json'),readJson('assembly/stage4b-wave11/catalog.json'),readJson('assembly/stage4b-wave12/catalog.json'),readJson('assembly/stage4b-wave13/catalog.json'),readJson('assembly/stage4b-wave14/catalog.json'));
 const original={...legacy,catalog_sha256:await catalogSha256(normalCatalog)};
 const key=(id,port)=>JSON.stringify({instance_id:id,port});
 const ready=p=>p.waitForSelector('#status[data-state=ready]',{timeout:30000});

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-RAFTER-D",
+  "revision": "R2",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-roof-frame/roof-one.FCStd",
+    "sha256": "077c67e4ee6439886247fbd7d94acd2ed590f66f21c396d665eddd56e1f6fc15",
+    "commit": "878d1fe81cd2ddcbc668fe84e808a04a1f6d1b04",
+    "tree": "bb055e600261fa767dc55ab5d05602bd201c9359"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "Z-up metres",
+    "glb": "(X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "ridge X=0, Y centre, eave underside Z=0"
+  },
+  "files": {
+    "cad": {
+      "path": "rafter.FCStd",
+      "sha256": "72fda2bfdfa2594079f3b0ee43d6ecdf2abea5aff2a07564cb559c1f6812bc7b"
+    },
+    "step": {
+      "path": "rafter.step",
+      "sha256": "b8bb630f79dd00a706c5a80859d990a3d4145e4259e2a1deefc2be8ed0aaf7e0"
+    },
+    "blender": {
+      "path": "rafter.blend",
+      "sha256": "d3a96a367623d9187035eb9d5e5d6a1b589b1a02689bc017c42ed7a4af4ac2b9"
+    },
+    "glb": {
+      "path": "rafter.glb",
+      "sha256": "501ad2578fd5822739c3f9e7d946df98cab8e9e8f84fce1d9e8e9ac069584671"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Rafter_Part",
+      "bounds_m": [
+        0.0,
+        -0.0375,
+        0.0,
+        1.59,
+        0.0375,
+        0.895
+      ],
+      "unit_id": "rafter"
+    }
+  ]
+}
