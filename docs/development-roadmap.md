@@ -49,7 +49,7 @@ YAM-009の参考組立。第6便の17部材に、下から根太を受ける梁�
 |第12便|[#83](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/83)：[上部柱・横梁・桁と開口床板](stage4b/timber-upper-frame-wave12.md)。|
 |第13便|[#85](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/85)：[参考小屋組](stage4b/timber-roof-frame-wave13.md)。第12・13便とも公開・山中城へ正式供給済み。|
 |第14便|[#87](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/87)：[垂木・軒側支持](stage4b/timber-rafter-eave-wave14.md)。正式供給前の参考模型。|
-|第15便候補|野地板等の下地、屋根面、葺材・棟・軒先・けらば・破風板。|
+|第15便|[#89](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89)：[野地・交換用板葺・棟・けらば](stage4b/timber-roof-skin-wave15.md)。第14便固定版からの隔離試作。|
 |第16便候補|壁・窓・開口部。割付後に通し柱・筋交い・貫の比較を再開。|
 |第17便候補|建具・内部構成。|
 |第18便候補|西櫓全体の参考組立・接続と配置の整合性。|

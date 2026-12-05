@@ -1,0 +1,95 @@
+{
+  "basis": "D",
+  "catalog_commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-DECK-SLIDE-D",
+      "id": "Roof01",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        0,
+        6.72
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-DECK-SLIDE-D",
+      "id": "Roof02",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        0,
+        6.72
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "TIMBER-BOARDS-SLIDE-D",
+      "id": "Roof03",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        0,
+        6.72
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-BOARDS-SLIDE-D",
+      "id": "Roof04",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        0,
+        6.72
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "TIMBER-RIDGE-CAP-D",
+      "id": "Roof05",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        0,
+        6.72
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-RAKE-TRIM-D",
+      "id": "Roof06",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        -1.2235,
+        6.72
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-RAKE-TRIM-D",
+      "id": "Roof07",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        1.2235,
+        6.72
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "5e4b1571181e89119229d998b486ff487173d680918106da73fffc369a5aed50"
+}
