@@ -306,6 +306,15 @@
         "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/85",
         "official_supply": "NOT_AUTHORIZED",
         "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave14_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_ids": ["TIMBER-RAFTER-BAY-D", "TIMBER-RAFTER-TWO-BAY-D", "TIMBER-RAFTER-SLOPE120-D"],
+        "baseline_commit": "878d1fe81cd2ddcbc668fe84e808a04a1f6d1b04",
+        "handoff": "docs/stage4b/timber-rafter-eave-wave14.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/87",
+        "official_supply": "NOT_AUTHORIZED",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {

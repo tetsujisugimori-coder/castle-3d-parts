@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-EAVE-SEAT-D",
+  "revision": "R2",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-roof-frame/roof-one.FCStd",
+    "sha256": "077c67e4ee6439886247fbd7d94acd2ed590f66f21c396d665eddd56e1f6fc15",
+    "commit": "878d1fe81cd2ddcbc668fe84e808a04a1f6d1b04",
+    "tree": "bb055e600261fa767dc55ab5d05602bd201c9359"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "Z-up metres",
+    "glb": "(X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "seat centre XY, girder bearing Z=0"
+  },
+  "files": {
+    "cad": {
+      "path": "eave-seat.FCStd",
+      "sha256": "933d6d692b87b22f8148ee4ff627e7f24d70c4a4afa8d5dd9f9272d865714a44"
+    },
+    "step": {
+      "path": "eave-seat.step",
+      "sha256": "a71f64c9e1a3987d4cc03c75b2bb2f90032029a6c100cf6f8c8d8bf3d623892c"
+    },
+    "blender": {
+      "path": "eave-seat.blend",
+      "sha256": "189f397e4b17f8b6ce4484924752176a1d2d0fd261da65704bc3cccd4291da10"
+    },
+    "glb": {
+      "path": "eave-seat.glb",
+      "sha256": "bc18f18b1be974895fa1daa92daf0cba46a774ffbe2bfe2c181d8189dfd4ecfe"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "EaveSeat_Part",
+      "bounds_m": [
+        -0.06,
+        -1.14,
+        0.0,
+        0.06,
+        1.14,
+        0.345
+      ],
+      "unit_id": "rafter"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "878d1fe81cd2ddcbc668fe84e808a04a1f6d1b04",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-RAFTER-ONLY-TWO-BAY-D",
+      "id": "RafterFrame01",
+      "pose": null,
+      "revision": "R2",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "b99af83feba6ff4f0b5d6cc7a5ea830a915e5771c91c38bb495bcb9f1790bb9e"
+}
