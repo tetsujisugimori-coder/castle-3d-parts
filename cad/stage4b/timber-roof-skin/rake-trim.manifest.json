@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-RAKE-TRIM-D",
+  "revision": "W15-U2-T1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+    "tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+    "acceptance": "must_check_linked_PR"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "centerline X=0, package center Y=0, rafter crest datum Z=0. Assembly absolute Z as Wave14."
+  },
+  "files": {
+    "cad": {
+      "path": "rake-trim.FCStd",
+      "sha256": "1f10e42489937cdbc5ef99a94006a897af1cf22d8fef80b94649293935c45051"
+    },
+    "step": {
+      "path": "rake-trim.step",
+      "sha256": "915b22e877b6ddbecfd1aca66c382804141ce6471b8708e42bb07c45e2f1cdaa"
+    },
+    "blender": {
+      "path": "rake-trim.blend",
+      "sha256": "ebe0871279d9c0d858a58a00ef0aa91bd85b1502e85d67c03f4d89c569a46616"
+    },
+    "glb": {
+      "path": "rake-trim.glb",
+      "sha256": "611550cb73533a62f073b7a9e6da46bc21d6f0d938beb27e1342ef4edbd0ea8b"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Verge_Part",
+      "bounds_m": [
+        -1.59,
+        -0.014,
+        -0.91,
+        1.59,
+        0.014,
+        0.0
+      ],
+      "unit_id": "roof-trim"
+    }
+  ],
+  "comparison_only": false,
+  "validation": "see cover-native-report.json and per-asset mesh reports"
+}

@@ -253,3 +253,36 @@ test('Wave 14 exhibition uses the same Pages workshop and the fixed asset invent
    assert.equal(assets[path],h(bytes),path);
  }
 });
+
+test('Wave 15 fixed model, separated layers, and project-relative routes',()=>{
+ const dir='assembly/stage4b-wave15/';
+ const html=readFileSync('dist/stage4b/wave15/exhibit/index.html','utf8');
+ assert.match(readFileSync('dist/index.html','utf8'),/id="timber-wave15" href="\.\/stage4b\/wave15\/exhibit\//);
+ assert.match(html,/data-model="timber-cover-wave15" data-view="exhibit"/);
+ for(const id of ['cover-oblique','cover-gable','cover-ridge','cover-eave','cover-verge','cover-hide','cover-frame','cover-explode'])
+  assert.match(html,new RegExp('id="'+id+'"'));
+ const r=new URL('https://example.test/castle-3d-parts/stage4b/wave15/exhibit/');
+ for(const [,path] of html.matchAll(/<a[^>]+href="([^"]+)"/g)){
+  const u=new URL(path,r);
+  if(u.origin===r.origin){
+   const rel=u.pathname.replace('/castle-3d-parts/','');
+   assert.ok(existsSync('dist/'+rel+(rel.endsWith('/')||rel===''?'index.html':'')),u.href);
+  }
+ }
+ const workshop=readFileSync('dist/stage4a/workshop/index.html','utf8');
+ for(const id of ['cover-frame-exhibit','cover-variant','cover-layer','cover-add'])assert.match(workshop,new RegExp('id="'+id+'"'));
+ const all=JSON.parse(readFileSync(dir+'catalog.json','utf8'));
+ const allowed=JSON.parse(readFileSync(dir+'workshop-catalog.json','utf8'));
+ assert.equal(all.definitions.length,14);
+ assert.equal(allowed.definitions.length,10);
+ assert.ok(allowed.definitions.every(d=>!d.glb.includes('/study-')));
+ const expected=new Set(['catalog','workshop-catalog','layers','exhibit',
+   ...['one','two','slope'].flatMap(v=>['example','deck','finish','roof'].map(p=>p+'-'+v))].map(p=>dir+p+'.json'));
+ const assets=JSON.parse(readFileSync('dist/deployment-manifest.json','utf8')).stage4b_wave15_assets;
+ for(const d of all.definitions){expected.add(d.glb);expected.add(d.manifest);assert.equal(assets[d.glb],d.glb_sha256)}
+ assert.deepEqual(Object.keys(assets).sort(),[...expected].sort());
+ for(const path of expected){
+  const bytes=readFileSync('dist/'+path);
+  assert.deepEqual(bytes,readFileSync(path),path);assert.equal(assets[path],h(bytes),path);
+ }
+});
