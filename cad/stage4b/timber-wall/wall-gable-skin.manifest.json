@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-WALL-GABLE-SKIN-D",
+  "revision": "W16-W1-B1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+    "tree": "1083fca313c022a44be1774faff0ae3fd6754a31",
+    "acceptance": "Wave15 integrated, user site adoption separate"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "local strip centre, exterior plane Y=0, lower datum Z=0; world coordinates for reference assemblies"
+  },
+  "files": {
+    "cad": {
+      "path": "wall-gable-skin.FCStd",
+      "sha256": "15c01cbbca6c09a705f1ecba76a50e8921ef9c288a54273854fedea2c24f0594"
+    },
+    "step": {
+      "path": "wall-gable-skin.step",
+      "sha256": "c34f695c91f956c9bbae45c32f97b0371273ebd3ab27e9d0a698de761ae337ff"
+    },
+    "blender": {
+      "path": "wall-gable-skin.blend",
+      "sha256": "d3bd7fcfdeb76343bada603f997fd39611d2051d892e76a83df796bebd9a57a3"
+    },
+    "glb": {
+      "path": "wall-gable-skin.glb",
+      "sha256": "3d576a7286de03b30aa5977ee5774e72a34bfcb85cf6deb83bd6b9ee70186089"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Part_001",
+      "bounds_m": [
+        -1.116,
+        0.0,
+        0.0,
+        1.116,
+        0.024,
+        0.74
+      ],
+      "unit_id": "wall-gable"
+    }
+  ],
+  "validation": "wall-native-report.json and per-file mesh report",
+  "interface": "wall-interface.json; placements.json",
+  "display": {
+    "color_factors_linear_rgba": {
+      "gable": [
+        0.41499999165534973,
+        0.21899999678134918,
+        0.10499999672174454,
+        1
+      ]
+    },
+    "roughness_nominal": 0.82,
+    "no_external_texture": true
+  },
+  "support": {
+    "reference_only": true,
+    "description": "outer face Y=0, rear Y=24; sill Z=0 / global 5980, head follows 5:10 as fitted",
+    "points": "see placements.json and wall-interface.json"
+  },
+  "dimensions_mm": {
+    "Part_001": [
+      2232.0,
+      24.0,
+      740.0
+    ]
+  }
+}

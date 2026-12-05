@@ -1,0 +1,20 @@
+{
+  "wall-panel-solid-3000-1800": "wall-finish",
+  "wall-substrate-1800-3000": "wall-substrate",
+  "wall-panel-window-2300-1920": "wall-finish",
+  "wall-substrate-1920-2300": "wall-substrate",
+  "wall-frame-win": "wall-opening",
+  "wall-band-floor-single": "wall-finish",
+  "wall-panel-entry-3000-1800": "wall-finish",
+  "wall-substrate-1800-3000-entry": "wall-substrate",
+  "wall-frame-door": "wall-opening",
+  "wall-panel-solid-2100-1920": "wall-finish",
+  "wall-substrate-1920-2100": "wall-substrate",
+  "wall-band-gable": "wall-finish",
+  "wall-gable-rail": "wall-substrate",
+  "wall-gable-skin": "wall-gable",
+  "wall-eave-short": "wall-finish",
+  "wall-band-floor-mid-right": "wall-finish",
+  "wall-band-floor-mid-left": "wall-finish",
+  "wall-eave-long": "wall-finish"
+}

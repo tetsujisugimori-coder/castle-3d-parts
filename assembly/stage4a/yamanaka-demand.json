@@ -330,6 +330,15 @@
         "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89",
         "official_supply": "NOT_AUTHORIZED",
         "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave16_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "baseline_commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+        "baseline_tree": "1083fca313c022a44be1774faff0ae3fd6754a31",
+        "design_basis": "docs/stage4b/timber-wall-opening-wave16-sources.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/91",
+        "official_supply": "NOT_AUTHORIZED",
+        "adoption": "NOT_AUTHORIZED"
       }
     },
     {

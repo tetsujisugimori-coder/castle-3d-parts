@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-WALL-PANEL-SOLID-3000-1800-D",
+  "revision": "W16-W1-B1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+    "tree": "1083fca313c022a44be1774faff0ae3fd6754a31",
+    "acceptance": "Wave15 integrated, user site adoption separate"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "local strip centre, exterior plane Y=0, lower datum Z=0; world coordinates for reference assemblies"
+  },
+  "files": {
+    "cad": {
+      "path": "wall-panel-solid-3000-1800.FCStd",
+      "sha256": "dcbd96edc02339807c2635d0f10d21131a974977c34a60fd3351aa00d27a186a"
+    },
+    "step": {
+      "path": "wall-panel-solid-3000-1800.step",
+      "sha256": "9399090a399ad275d4d73f16e47661ba21e734e9317a670bdd049a1802b88c17"
+    },
+    "blender": {
+      "path": "wall-panel-solid-3000-1800.blend",
+      "sha256": "4b6c8089b705575014bbe677832b540b8c31d29c280c2bc61ad66de0d063e767"
+    },
+    "glb": {
+      "path": "wall-panel-solid-3000-1800.glb",
+      "sha256": "4211bccb7343c19ec521980a5c4411987e25701bbdb33e5773f327c59dd295c8"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Part_001",
+      "bounds_m": [
+        -0.9,
+        0.0,
+        0.0,
+        0.9,
+        0.024,
+        3.0
+      ],
+      "unit_id": "wall-finish"
+    }
+  ],
+  "validation": "wall-native-report.json and per-file mesh report",
+  "interface": "wall-interface.json; placements.json",
+  "display": {
+    "color_factors_linear_rgba": {
+      "board": [
+        0.3799999952316284,
+        0.20000000298023224,
+        0.10400000214576721,
+        1
+      ]
+    },
+    "roughness_nominal": 0.82,
+    "no_external_texture": true
+  },
+  "support": {
+    "reference_only": true,
+    "description": "exterior Y=0, mating substrate nominal Y=24; closure bands use measured beams at their sides/supports",
+    "points": "see placements.json and wall-interface.json"
+  },
+  "dimensions_mm": {
+    "Part_001": [
+      1800.0,
+      24.0,
+      3000.0
+    ]
+  }
+}

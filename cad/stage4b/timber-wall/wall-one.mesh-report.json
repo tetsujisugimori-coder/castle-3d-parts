@@ -1,0 +1,16 @@
+{
+  "blender": "4.3.2",
+  "blend_members": 91,
+  "glb_members": 91,
+  "triangles": 4212,
+  "glb_bytes": 251456,
+  "negative_checks": [
+    "white_factor",
+    "missing_binding",
+    "offset_5mm",
+    "scale_1000x",
+    "size_110pct",
+    "missing_mesh"
+  ],
+  "explicit_glb_color_checked": true
+}

@@ -48,10 +48,10 @@ YAM-009の参考組立。第6便の17部材に、下から根太を受ける梁�
 |第11便|[#78](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/78)：外周支持・根太端、床組を一区切りとし上部柱の座標・荷重経路を引き継ぐ。|
 |第12便|[#83](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/83)：[上部柱・横梁・桁と開口床板](stage4b/timber-upper-frame-wave12.md)。|
 |第13便|[#85](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/85)：[参考小屋組](stage4b/timber-roof-frame-wave13.md)。第12・13便とも公開・山中城へ正式供給済み。|
-|第14便|[#87](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/87)：[垂木・軒側支持](stage4b/timber-rafter-eave-wave14.md)。正式供給前の参考模型。|
-|第15便|[#89](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89)：[野地・交換用板葺・棟・けらば](stage4b/timber-roof-skin-wave15.md)。第14便固定版からの隔離試作。|
-|第16便候補|壁・窓・開口部。割付後に通し柱・筋交い・貫の比較を再開。|
-|第17便候補|建具・内部構成。|
+|第14便|[#87](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/87)：[垂木・軒側支持](stage4b/timber-rafter-eave-wave14.md)。[正式供給票](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/72#issuecomment-7435907492)。|
+|第15便|[#89](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89)：[野地・交換用板葺・棟・けらば](stage4b/timber-roof-skin-wave15.md)。[正式供給票](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/72#issuecomment-7438785238)。|
+|第16便|[#91](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/91)：壁・妻・出入口・採光窓の参考模型。割付と通し柱・筋交い・貫を比較。正式供給・採用は未承認。|
+|第17便候補|出入口と窓の建具、床と根太を避ける昇降口・梯子の比較。未承認。|
 |第18便候補|西櫓全体の参考組立・接続と配置の整合性。|
 |完成後|詳細仕口、内部空間、施工技術と新資料に基づく派生型の研究・改良。|
 
