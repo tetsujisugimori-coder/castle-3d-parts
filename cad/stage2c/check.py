@@ -33,6 +33,10 @@ def validate_policy_append(prior,current,baseline_hash):
  assembly_policy='9e369db30e5ec846a046be5ffbe3905b0bf8d860a0cb3d439bb0aa1c4d8285fe'
  completion_policy='a7243eb26d42c92ca9f524ef2f18155b6478bb389b584b026951e92ee428ee3f'
  actual=hashlib.sha256(current).hexdigest()
+ if actual=='7dfef3c32d4919c3ef2b2ed7d8f43b48c19c5f77d04903ce2b789968da559695':
+  same(hashlib.sha256(current[:8806]).hexdigest(),completion_policy)
+  validate_policy_append(prior,current[:8806],baseline_hash)
+  return
  if actual==completion_policy:
   same(hashlib.sha256(current[:7717]).hexdigest(),assembly_policy)
  else:
