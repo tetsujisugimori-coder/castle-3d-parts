@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-R-PLINTH",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "r-plinth.glb",
+      "sha256": "6bcb19374a72456f98890725ecf4801abf3f6dde16015a5f0de9f2ea0eccb2d4",
+      "size_bytes": 53712
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "R-plinth",
+      "unit_id": "plinth",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.12,
+        0.14,
+        0.548
+      ]
+    }
+  ]
+}

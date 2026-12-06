@@ -1,0 +1,228 @@
+{
+  "4200": {
+    "release": {
+      "L": {
+        "guide-peg-1": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "guide-peg-2": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-front": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-lock-pin": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-stop": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "rigid_leaf_only": {
+          "samples": 118,
+          "count": 0,
+          "intersections": [],
+          "temporary_handling_device_modeled": false
+        }
+      },
+      "R": {
+        "guide-peg-1": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "guide-peg-2": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-front": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-lock-pin": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-stop": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "rigid_leaf_only": {
+          "samples": 118,
+          "count": 0,
+          "intersections": [],
+          "temporary_handling_device_modeled": false
+        }
+      }
+    },
+    "selected_nominal_both_leaf_angles": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        90,
+        0
+      ],
+      [
+        90,
+        0,
+        0
+      ],
+      [
+        90,
+        90,
+        0
+      ],
+      [
+        20,
+        65,
+        0
+      ],
+      [
+        64,
+        25,
+        0
+      ],
+      [
+        44,
+        70,
+        0
+      ],
+      [
+        80,
+        40,
+        0
+      ]
+    ],
+    "collisions": []
+  },
+  "4600": {
+    "release": {
+      "L": {
+        "guide-peg-1": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "guide-peg-2": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-front": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-lock-pin": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-stop": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "rigid_leaf_only": {
+          "samples": 118,
+          "count": 0,
+          "intersections": [],
+          "temporary_handling_device_modeled": false
+        }
+      },
+      "R": {
+        "guide-peg-1": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "guide-peg-2": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-front": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-lock-pin": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "upper-stop": {
+          "samples": 21,
+          "intersections": [],
+          "count": 0
+        },
+        "rigid_leaf_only": {
+          "samples": 118,
+          "count": 0,
+          "intersections": [],
+          "temporary_handling_device_modeled": false
+        }
+      }
+    },
+    "selected_nominal_both_leaf_angles": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        90,
+        0
+      ],
+      [
+        90,
+        0,
+        0
+      ],
+      [
+        90,
+        90,
+        0
+      ],
+      [
+        20,
+        65,
+        0
+      ],
+      [
+        64,
+        25,
+        0
+      ],
+      [
+        44,
+        70,
+        0
+      ],
+      [
+        80,
+        40,
+        0
+      ]
+    ],
+    "collisions": []
+  }
+}

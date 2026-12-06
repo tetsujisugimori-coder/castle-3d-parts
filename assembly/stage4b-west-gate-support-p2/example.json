@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "fa4782474d191e92139b144d4708a2eb14b695b3",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "WG-P2-4200-ASSEMBLY",
+      "id": "Gate01",
+      "pose": null,
+      "revision": "WG-SUPPORT-P2-R1",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "d5c59b884c6acc14fe5a1de7261078ef172a10ec33f42992b6e7a4a76cb6a101"
+}

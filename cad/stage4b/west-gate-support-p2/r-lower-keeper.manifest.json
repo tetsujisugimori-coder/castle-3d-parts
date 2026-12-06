@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-R-LOWER-KEEPER",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "r-lower-keeper.glb",
+      "sha256": "d68ab587933ffa57d8f8164b45ac6f99734a1932cf99accbcd8724423efa03f3",
+      "size_bytes": 26024
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "R-lower-keeper",
+      "unit_id": "lower-keeper",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.068,
+        0.02775,
+        0.025
+      ]
+    }
+  ]
+}

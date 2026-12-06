@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-L-SEAT",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "l-seat.glb",
+      "sha256": "4d501ae8b25d3eb2cdd22ec71244459026b6170fd2d879915f2a021c460ec28e",
+      "size_bytes": 2520
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "L-seat",
+      "unit_id": "seat",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.07,
+        0.08,
+        0.02
+      ]
+    }
+  ]
+}

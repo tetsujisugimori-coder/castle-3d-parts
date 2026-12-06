@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-UPPER-SOLID",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "upper-solid.glb",
+      "sha256": "8d4e19db9a1634e2a4e481e5000086e8a0654df60fa637fcb18db05896d68382",
+      "size_bytes": 310412
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "upper-back",
+      "unit_id": "upper-back",
+      "bounds_m": [
+        -1.95,
+        0.1500139,
+        2.1,
+        -1.75,
+        0.2499861,
+        2.146
+      ]
+    },
+    {
+      "glb_node": "upper-pivot",
+      "unit_id": "upper-pivot",
+      "bounds_m": [
+        -1.825,
+        0.175,
+        2.1,
+        -1.67,
+        0.225,
+        2.21
+      ]
+    },
+    {
+      "glb_node": "upper-stop",
+      "unit_id": "upper-stop",
+      "bounds_m": [
+        -1.832,
+        0.1680099,
+        2.091,
+        -1.768,
+        0.2319901,
+        2.109
+      ]
+    },
+    {
+      "glb_node": "upper-lock-pin",
+      "unit_id": "upper-lock-pin",
+      "bounds_m": [
+        -1.8029991,
+        0.176,
+        2.102,
+        -1.7970009,
+        0.224,
+        2.108
+      ]
+    }
+  ]
+}

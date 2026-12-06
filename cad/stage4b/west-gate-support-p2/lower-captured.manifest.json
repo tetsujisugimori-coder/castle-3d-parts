@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-LOWER-CAPTURED",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "lower-captured.glb",
+      "sha256": "c64e754e2ce6e302dbeddd4af90f948813c5eda4930c94fa6fff65a97c1b8dc5",
+      "size_bytes": 131012
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "plinth",
+      "unit_id": "plinth",
+      "bounds_m": [
+        -1.87,
+        0.13,
+        -0.15,
+        -1.75,
+        0.27,
+        0.398
+      ]
+    },
+    {
+      "glb_node": "seat",
+      "unit_id": "seat",
+      "bounds_m": [
+        -1.835,
+        0.16,
+        0.38,
+        -1.765,
+        0.24,
+        0.4
+      ]
+    },
+    {
+      "glb_node": "lower-keeper",
+      "unit_id": "lower-keeper",
+      "bounds_m": [
+        -1.834,
+        0.132,
+        0.365,
+        -1.766,
+        0.15975,
+        0.39
+      ]
+    },
+    {
+      "glb_node": "keeper-peg",
+      "unit_id": "keeper-peg",
+      "bounds_m": [
+        -1.86975,
+        0.1370019,
+        0.367,
+        -1.74575,
+        0.1489981,
+        0.379
+      ]
+    }
+  ]
+}

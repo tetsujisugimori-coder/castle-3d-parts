@@ -21,9 +21,10 @@ const wave12=document.body.dataset.model==='timber-upper-wave12';
 const wave11=document.body.dataset.model==='timber-edge-wave11';
 const wave10=document.body.dataset.model==='timber-restraint-wave10';
 const wave9=document.body.dataset.model==='timber-underfloor-wave9';
-const regular=!(gatePage||wave2||wave4||wave5||wave7||wave8||wave9||wave10||wave11||wave12||wave13||wave14||wave15);
+const gateSupport=document.body.dataset.model==='west-gate-support-p2';
+const regular=!(gateSupport||gatePage||wave2||wave4||wave5||wave7||wave8||wave9||wave10||wave11||wave12||wave13||wave14||wave15);
 const viewing=!regular&&document.body.dataset.view==='exhibit';
-const modelRoot=wave15?'assembly/stage4b-wave15/':wave14?'assembly/stage4b-wave14/':wave13?'assembly/stage4b-wave13/':wave12?'assembly/stage4b-wave12/':wave11?'assembly/stage4b-wave11/':wave10?'assembly/stage4b-wave10/':wave9?'assembly/stage4b-wave9/':wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
+const modelRoot=gateSupport?'assembly/stage4b-west-gate-support-p2/':wave15?'assembly/stage4b-wave15/':wave14?'assembly/stage4b-wave14/':wave13?'assembly/stage4b-wave13/':wave12?'assembly/stage4b-wave12/':wave11?'assembly/stage4b-wave11/':wave10?'assembly/stage4b-wave10/':wave9?'assembly/stage4b-wave9/':wave8?'assembly/stage4b-wave8/':wave7?'assembly/stage4b-wave7/':wave5?'assembly/stage4b-wave5/':wave4?'assembly/stage4b-wave4/':wave3?'assembly/stage4b-wave3/':wave2?'assembly/stage4b-wave2/':gatePage?'assembly/stage4b/':'assembly/stage4a/';
 const label=d=>d.label??(d.id==='PAL-U01'?'木柵 U01（B0）':'簡易木戸（固定B0）');
 const opt=(text,value)=>new Option(text,value);
 const endLabel=e=>e.instance_id+' / '+e.port;
@@ -37,11 +38,11 @@ try{
   let catalog=parseUniqueJson(catalogText),exampleText=sourceExample,normalCatalog=null;
   let gate4200Catalog=wave7?catalog:null;
   if(regular){
-    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText,underfloorCatalogText,restraintCatalogText,edgeCatalogText,upperCatalogText,roofCatalogText,rafterCatalogText,coverCatalogText]=await Promise.all([
-      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json'),fetchText('assembly/stage4b-wave9/catalog.json'),fetchText('assembly/stage4b-wave10/catalog.json'),fetchText('assembly/stage4b-wave11/catalog.json'),fetchText('assembly/stage4b-wave12/catalog.json'),fetchText('assembly/stage4b-wave13/catalog.json'),fetchText('assembly/stage4b-wave14/catalog.json'),fetchText('assembly/stage4b-wave15/workshop-catalog.json')
+    const [{createNormalWorkshopCatalog},timberCatalogText,gateCatalogText,sitingCatalogText,underfloorCatalogText,restraintCatalogText,edgeCatalogText,upperCatalogText,roofCatalogText,rafterCatalogText,coverCatalogText,supportP2CatalogText]=await Promise.all([
+      import('../../assembly/stage4a/normal-catalog.mjs'),fetchText('assembly/stage4b-wave6/catalog.json'),fetchText('assembly/stage4b-wave7/catalog.json'),fetchText('assembly/stage4b-wave8/catalog.json'),fetchText('assembly/stage4b-wave9/catalog.json'),fetchText('assembly/stage4b-wave10/catalog.json'),fetchText('assembly/stage4b-wave11/catalog.json'),fetchText('assembly/stage4b-wave12/catalog.json'),fetchText('assembly/stage4b-wave13/catalog.json'),fetchText('assembly/stage4b-wave14/catalog.json'),fetchText('assembly/stage4b-wave15/workshop-catalog.json'),fetchText('assembly/stage4b-west-gate-support-p2/workshop-catalog.json')
     ]);
     gate4200Catalog=parseUniqueJson(gateCatalogText);
-    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText),parseUniqueJson(underfloorCatalogText),parseUniqueJson(restraintCatalogText),parseUniqueJson(edgeCatalogText),parseUniqueJson(upperCatalogText),parseUniqueJson(roofCatalogText),parseUniqueJson(rafterCatalogText),parseUniqueJson(coverCatalogText));
+    normalCatalog=await createNormalWorkshopCatalog(catalog,parseUniqueJson(timberCatalogText),gate4200Catalog,parseUniqueJson(sitingCatalogText),parseUniqueJson(underfloorCatalogText),parseUniqueJson(restraintCatalogText),parseUniqueJson(edgeCatalogText),parseUniqueJson(upperCatalogText),parseUniqueJson(roofCatalogText),parseUniqueJson(rafterCatalogText),parseUniqueJson(coverCatalogText),parseUniqueJson(supportP2CatalogText));
     catalog=normalCatalog.catalog;
     exampleText=await normalCatalog.rebind(sourceExample);
   }
@@ -458,6 +459,76 @@ try{
       fit();
     },'第15便の組立を追加しました。',()=>selectedPreset);
   }
+  if(gateSupport){
+    const control=k=>$('wg-p2-'+k);
+    const active=()=>controller.snapshot()?.instances[0]?.definition_id;
+    const assembly=()=>/^WG-P2-(4200|4600)-ASSEMBLY$/.test(active()??'');
+    const width=()=>active()?.includes('-4200-')?1.8:2.0;
+    const toggle=k=>control(k).getAttribute('aria-pressed')==='true';
+    const set=(k,value)=>control(k).setAttribute('aria-pressed',String(value));
+    const whichSide=name=>name?.charAt(0)==='L'?'l':'r';
+    const role=name=>name?.replace(/^[LR]-/,'')??'';
+    const setAngles=(l,r)=>{control('angle-l').value=l;control('angle-r').value=r;};
+    const full=()=>fit(view,new THREE.Vector3(.45,.35,1),false);
+    function show(){
+      if(!view||busy||lost)return;
+      const angles=Object.fromEntries(['l','r'].map(k=>[k,Number(control('angle-'+k).value)]));
+      for(const [side,angle] of Object.entries(angles)){
+        control('angle-'+side).disabled=!assembly()||toggle('explode');
+        control('value-'+side).textContent=angle+'°';
+      }
+      for(const group of view.instances.values())for(const mesh of group.children){
+        mesh.userData.supportMatrix??=mesh.matrix.clone();
+        mesh.matrix.copy(mesh.userData.supportMatrix);
+        if(assembly()&&/^([LR])-(B\d+|R\d+|pin-0|upper-pivot|upper-stop|upper-lock-pin)$/.test(mesh.name)){
+          const side=whichSide(mesh.name),x=(side==='l'?-1:1)*width();
+          const theta=THREE.MathUtils.degToRad(angles[side]*(side==='l'?1:-1));
+          const matrix=new THREE.Matrix4().makeTranslation(x,0,-.2).multiply(new THREE.Matrix4().makeRotationY(theta))
+            .multiply(new THREE.Matrix4().makeTranslation(-x,0,.2));
+          mesh.matrix.premultiply(matrix);
+        }
+        if(toggle('explode')){
+          const part=role(mesh.name), side=whichSide(mesh.name)==='l'?-1:1;
+          // Diagram only; not an extraction trajectory.
+          if(/^(lower-keeper|keeper-peg|upper-front|upper-stop|upper-lock-pin|guide-peg)/.test(part))mesh.matrix.elements[14]+=.18;
+          if(/^(seat|upper-(front|back|stop)|guide-peg|upper-pivot)/.test(part))mesh.matrix.elements[12]+=side*.13;
+          if(/^guide-peg/.test(part))mesh.matrix.elements[13]+=.15;
+        }
+        mesh.matrixWorldNeedsUpdate=true;
+      }
+      renderer.clippingPlanes=toggle('section')?[new THREE.Plane(new THREE.Vector3(0,0,1),.2)]:[];
+      host.dataset.supportAngles=[angles.l,angles.r].join(',');
+      host.dataset.supportSection=String(toggle('section'));
+      host.dataset.supportExplode=String(toggle('explode'));
+      render();
+    }
+    for(const side of ['l','r'])control('angle-'+side).oninput=show;
+    control('wide').onclick=()=>full();
+    function detail(z){
+      if(!view||lost||!active()?.match(/^WG-P2-(4200|4600)-/))return full();
+      orbit.target.set(-width(),z,-.2);camera.position.set(-width()-.38,z+.29,.42);orbit.update();render();
+    }
+    control('lower').onclick=()=>detail(.41);control('upper').onclick=()=>detail(2.13);
+    for (const k of ['section','explode'])control(k).onclick=()=>{
+      set(k,!toggle(k));if(k==='explode'&&toggle(k))setAngles(0,0);show();
+    };
+    control('load').onclick=async()=>{
+      const d=catalog.definitions.find(d=>d.id===control('model').value);
+      if(!d)return;
+      await run(async()=>{
+       await controller.load(await saveAssembly(catalog,{...controller.snapshot(),connections:[],
+         instances:[{id:'Gate01',definition_id:d.id,revision:d.revision,pose:null,translation_m:[0,0,0],yaw_quarters:0}]}));
+       setAngles(0,0);for(const k of ['section','explode'])set(k,false);
+      },'門扉の参考形状を表示しました。','Gate01');
+      show();full();
+    };
+    const beforeRun=$('status');
+    const stateWatch=new MutationObserver(()=>{
+      if(beforeRun.dataset.state==='ready')show();
+    });
+    stateWatch.observe(beforeRun,{attributes:true,attributeFilter:['data-state']});
+  }
+
   if(wave15){
     const buttons=Object.fromEntries(['isolate','hide','frame','explode'].map(k=>[k,$('cover-'+k)]));
     const direction={oblique:[.85,.65,1],front:[1,0,0],gable:[0,0,1],top:[.55,1.7,.60]};

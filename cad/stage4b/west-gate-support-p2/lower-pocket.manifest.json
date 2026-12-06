@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-LOWER-POCKET",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "lower-pocket.glb",
+      "sha256": "a54a2eb3fa4d533582edca2c77ad2a9a3dfdab52b201b72077060733d471f5ce",
+      "size_bytes": 4828
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "plinth",
+      "unit_id": "plinth",
+      "bounds_m": [
+        -1.87,
+        0.13,
+        -0.15,
+        -1.75,
+        0.27,
+        0.391
+      ]
+    },
+    {
+      "glb_node": "seat",
+      "unit_id": "seat",
+      "bounds_m": [
+        -1.835,
+        0.16,
+        0.38,
+        -1.765,
+        0.24,
+        0.4
+      ]
+    }
+  ]
+}
