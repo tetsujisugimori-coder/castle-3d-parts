@@ -31,7 +31,8 @@ export function priorPolicyBytes(path,current,read){
  const currentHash=h(current);
  const structural=Object.hasOwn(approvedStructural.files,path)&&approvedStructural.files[path];
  if(structural && currentHash===structural.after_sha256){
-  assert.deepEqual(JSON.parse(read("evidence/stage4b/policy-migration/pr96-structural-policy.json")),approvedStructural,'structure-policy receipt not pinned');
+  const receipt=read("evidence/stage4b/policy-migration/pr96-structural-policy.json");
+  assert.deepEqual(receipt,Buffer.from(JSON.stringify(approvedStructural,null,2)+"\n"),'structure-policy receipt bytes not pinned');
   assert.equal(h(read("docs/structural-design-principles.md")),approvedStructural.policy_document_sha256,'structure-policy document not pinned');
   const preceding=read(structural.previous);
   assert.equal(h(preceding),structural.before_sha256,'structure-policy predecessor not pinned');
@@ -73,7 +74,7 @@ const approvedStructural={
     "cad/stage2c/check.py": {
       "previous": "evidence/stage4b/policy-migration/stage2c-check-pr81.py.txt",
       "before_sha256": "b7992699ea60f7d827e6d1d8a1bfc56bebbe9e35e753477767b58352c67f697e",
-      "after_sha256": "e87cd5f25936ab902dd624b2370d5649aece3e4c0dad8e476070b00f8211cddc"
+      "after_sha256": "07e95ba8d225dccd42df60bef221e0619225974d5f7f0d9f783bb65c47311612"
     }
   }
 };
