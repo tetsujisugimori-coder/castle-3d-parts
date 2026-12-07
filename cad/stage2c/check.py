@@ -1,6 +1,8 @@
 """Portable artifact verification, NOT a substitute for real CAD execution."""
 import json,hashlib,math,sys,zipfile,xml.etree.ElementTree as E
 from pathlib import Path
+if not __debug__:
+ raise RuntimeError("preservation checks require Python assertions enabled")
 ROOT=Path(__file__).resolve().parents[2]
 h=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 def same(a,b):assert a==b,(a,b)
@@ -27,12 +29,49 @@ def validate_xml(xml,rows):
   pts=[float(prop(w,k).find('Float').attrib['value']) for k in ['X1','Y1','Z1','X2','Y2','Z2']];assert abs(math.dist(pts[:3],pts[3:])-d['value_mm'])<1e-6
  return True
 
-def validate_policy_append(prior,current,baseline_hash):
+def strict_object(pairs):
+ out={}
+ for k,v in pairs:
+  assert k not in out,('duplicate approval field',k)
+  out[k]=v
+ return out
+
+def validate_structural_receipt(root,current,actual,completion_policy):
+ migration='evidence/stage4b/policy-migration/'
+ archive_agents=migration+'AGENTS-pr81.md.txt'
+ archive_checker=migration+'stage2c-check-pr81.py.txt'
+ checker_before='b7992699ea60f7d827e6d1d8a1bfc56bebbe9e35e753477767b58352c67f697e'
+ document_hash='81d343cf70fcc2c9a8d3d4179871e203c5dbb5dcb715cf8335cd3806d1e0a3b1'
+ expected={
+  'approved_policy_head':'baa870d908381d52d697b2a0b6132165ecc6cde0',
+  'approved_policy_issue':95,
+  'policy_document_sha256':document_hash,
+  'files':{
+   'AGENTS.md':{'previous':archive_agents,'before_sha256':completion_policy,'after_sha256':actual},
+   'cad/stage2c/check.py':{'previous':archive_checker,'before_sha256':checker_before,'after_sha256':h(Path(__file__))},
+  },
+ }
+ received=(root/(migration+'pr96-structural-policy.json')).read_bytes()
+ same(json.loads(received,object_pairs_hook=strict_object),expected)
+ same(received,(json.dumps(expected,ensure_ascii=False,indent=2)+'\n').encode('utf8'))
+ same(h(root/'docs/structural-design-principles.md'),document_hash)
+ same(h(root/archive_checker),checker_before)
+ same(h(root/'cad/stage2c/check.py'),expected['files']['cad/stage2c/check.py']['after_sha256'])
+ preceding=(root/archive_agents).read_bytes()
+ same(hashlib.sha256(preceding).hexdigest(),completion_policy)
+ assert len(current)>len(preceding) and current.startswith(preceding),'not the approved structural append'
+ return preceding
+
+def validate_policy_append(prior,current,baseline_hash,root=ROOT):
  # Both approved policy revisions and the historical prefix have fixed hashes.
  same(hashlib.sha256(prior).hexdigest(),baseline_hash)
  assembly_policy='9e369db30e5ec846a046be5ffbe3905b0bf8d860a0cb3d439bb0aa1c4d8285fe'
  completion_policy='a7243eb26d42c92ca9f524ef2f18155b6478bb389b584b026951e92ee428ee3f'
  actual=hashlib.sha256(current).hexdigest()
+ if actual=='7dfef3c32d4919c3ef2b2ed7d8f43b48c19c5f77d04903ce2b789968da559695':
+  preceding=validate_structural_receipt(root,current,actual,completion_policy)
+  validate_policy_append(prior,preceding,baseline_hash,root)
+  return
  if actual==completion_policy:
   same(hashlib.sha256(current[:7717]).hexdigest(),assembly_policy)
  else:
@@ -44,7 +83,7 @@ def check(root=ROOT,outputs=None):
  for p,hash in base['hashes'].items():
   if h(root/p)==hash:continue
   if p=='AGENTS.md':
-   validate_policy_append((root/'evidence/stage4b/policy-migration/AGENTS.md.txt').read_bytes(),(root/p).read_bytes(),hash)
+   validate_policy_append((root/'evidence/stage4b/policy-migration/AGENTS.md.txt').read_bytes(),(root/p).read_bytes(),hash,root)
    continue
   allowed={'.github/workflows/pages.yml','scripts/research-cad.mjs','scripts/stage2b.mjs','tests/hypothesis-preservation.test.mjs','scripts/cad-prototype.mjs','scripts/design-register.mjs','scripts/verification-register.mjs','scripts/hypothesis-evidence.mjs','cad/stage2c/check.py'}
   assert p in allowed,('ORIGINAL_CHANGED',p)
