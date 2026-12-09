@@ -1,0 +1,37 @@
+<!doctype html><html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>西櫓・一間版 | 参考模型</title>
+<style>
+:root{font-family:system-ui,sans-serif;background:#102329;color:#eef0e1}body{margin:0;padding:clamp(14px,3vw,47px)}main{max-width:1000px;margin:auto}h1{margin:.18em 0}p{line-height:1.55}.eyebrow{color:#f6c986;font-size:.8rem;letter-spacing:.1em}.panel{border:1px solid #476269;background:#1c3239;border-radius:14px;padding:12px}canvas{width:100%;height:min(64vh,600px);border-radius:10px;background:#e0e7e3;touch-action:none;display:block}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}button,select{min-height:44px;padding:0 12px;background:#284850;color:#f0f2e8;border:1px solid #89a09c;border-radius:7px}button[aria-pressed=true]{color:#102329;background:#f2ca83}button:focus-visible,select:focus-visible{outline:3px solid #ffe89a}.badge{padding:4px 8px;border-radius:4px;background:#f2ca83;color:#243238}#status{margin:10px 0 2px}</style>
+<main><p class="eyebrow">CASTLE PARTS STAGE 4-B • 参考設計</p><h1>西櫓・一間版</h1><p>柱芯 2,100 mmの比較基準。黄は梯子の押さえ・屋根端の受け、青は足元の支持。現地・耐力・史実は未確定。山中城への正式供給品ではありません。</p>
+<div class="panel"><div class="controls"><button data-view="tower-full" aria-pressed="true">全体</button><button data-view="tower-section" aria-pressed="false">内部</button><button data-view="tower-detail" aria-pressed="false">接続部</button><button id="reset">視点を戻す</button><button id="out">−</button><button id="in">＋</button><select id="part" aria-label="部材名"></select></div>
+<canvas aria-label="CAD形状から表示した模型"></canvas><p id="status" aria-live="polite"><span class="badge">隔離閲覧版</span>　ドラッグで回転、＋／−で拡大縮小。</p></div>
+<p>試験：①全体→内部→接続部 ②ドラッグで回転 ③＋／− ④部材を選び輪郭を確認 ⑤横向き表示または5分連続表示。製品工房の部材配置・保存はこの閲覧版の試験対象外。</p></main>
+<script type="application/json" id="mesh">__DATA__</script>
+<script>
+'use strict';
+const models=JSON.parse(document.querySelector('#mesh').textContent), cv=document.querySelector('canvas'), ctx=cv.getContext('2d'), part=document.querySelector('#part'),status=document.querySelector('#status');
+let key='tower-full',theta=.78,phi=.46,zoom=1,ptr=null;
+const palette={'new-wood':[238,160,46],'new-stone':[58,132,164],sill:[150,96,47],wall:[235,215,174],roof:[105,77,59],ladder:[212,137,68],floor:[155,106,62],frame:[117,79,55]};
+function reset(){theta=.78;phi=.46;zoom=1;draw()}
+function zoomTo(delta){zoom=Math.max(.55,Math.min(3,zoom*delta));draw()}
+function draw(){
+const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;
+const d=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(w*d);cv.height=Math.round(h*d);ctx.scale(d,d);
+const c=Math.cos(theta),s=Math.sin(theta),a=Math.cos(phi),b=Math.sin(phi);
+const r=models[key].map(m=>({m, v:m.vertices.map(([x,y,z])=>[c*x-s*y,a*z-b*(s*x+c*y),b*z+a*(s*x+c*y)])}));
+let lx=Infinity,hx=-Infinity,ly=Infinity,hy=-Infinity;for(const item of r)for(const [x,y] of item.v){lx=Math.min(lx,x);hx=Math.max(hx,x);ly=Math.min(ly,y);hy=Math.max(hy,y)}
+const k=Math.min((w-24)/(hx-lx),(h-28)/(hy-ly))*zoom,cx=(lx+hx)/2,cy=(ly+hy)/2, triangles=[];
+for(const {m,v} of r)for(const f of m.faces){const vs=f.map(i=>v[i]);triangles.push({vs,z:vs.reduce((n,p)=>n+p[2],0),m})}
+triangles.sort((a,b)=>a.z-b.z);for(const {vs,m} of triangles){const [p,q,t]=vs;const ax=q[0]-p[0],ay=q[1]-p[1],az=q[2]-p[2],bx=t[0]-p[0],by=t[1]-p[1],bz=t[2]-p[2];
+const nx=ay*bz-az*by,ny=az*bx-ax*bz,nz=ax*by-ay*bx,n=Math.hypot(nx,ny,nz)||1,shade=.70+.26*Math.abs((nx*.25+ny*.38+nz*.8)/n);
+ctx.fillStyle='rgb('+palette[m.role].map(x=>Math.round(x*shade)).join(',')+')';ctx.beginPath();vs.forEach(([x,y],i)=>{const p=[w/2+(x-cx)*k,h/2-(y-cy)*k];i?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.closePath(); ctx.fill(); if(part.value===m.name){ctx.strokeStyle='#1b659e';ctx.lineWidth=1.4;ctx.stroke()}}
+cv.dataset.drawn=String(triangles.length);
+}
+function selectView(id){key=id;part.replaceChildren(new Option('部材を選択',''),...models[key].map(m=>new Option(m.name,m.name)));for(const el of document.querySelectorAll('[data-view]'))el.setAttribute('aria-pressed',String(el.dataset.view===key));reset()}
+part.addEventListener('change',()=>{status.textContent=part.value?'選択：'+part.value:'部材を選ぶと輪郭を強調';draw()});
+for(const v of document.querySelectorAll('[data-view]'))v.onclick=()=>selectView(v.dataset.view);
+document.querySelector('#reset').onclick=reset;document.querySelector('#in').onclick=()=>zoomTo(1.22);document.querySelector('#out').onclick=()=>zoomTo(1/1.22);
+cv.onpointerdown=e=>{ptr=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(ptr){theta+=(e.clientX-ptr[0])*.012;phi=Math.max(-1.4,Math.min(1.4,phi+(e.clientY-ptr[1])*.012));ptr=[e.clientX,e.clientY];draw()}};
+cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=()=>{ptr=null};
+window.addEventListener('resize',draw);selectView(key);
+</script></html>

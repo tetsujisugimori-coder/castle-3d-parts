@@ -1,0 +1,96 @@
+{
+  "foundation_top_contact_mm2": {
+    "W20FootStone": 158399.99999999997,
+    "W20SillStoneW": 31500.0,
+    "W20SillStoneE": 31500.0,
+    "W20Base_Post_SW": 121104.0,
+    "W20Base_Post_SE": 121104.0,
+    "W20Base_Post_NW": 121104.0,
+    "W20Base_Post_NE": 121104.0,
+    "W20Base_Pier_W": 71824.0,
+    "W20Base_Pier_E": 71824.0
+  },
+  "ladder_underseat_mm2": 61480.0,
+  "ladder_keep_up_mm2": {
+    "W21Keeper_L": 487.5,
+    "W21Keeper_R": 487.5
+  },
+  "ladder_lift_1mm_collision_mm3": {
+    "W21Keeper_L": 487.4999999999978,
+    "W21Keeper_R": 487.5000000000015
+  },
+  "ladder_side_1mm_collision_mm3": {
+    "-1": 1624.0000000000002,
+    "1": 1624.0000000000002
+  },
+  "ladder_pin_axial_note": "pins are nominal interfaces, fastening/pull-out capacity not tested",
+  "W21VergeLedger_NE_old_cladding_control_mm3": 95999.99999999988,
+  "W21VergeLedger_NE": {
+    "verge_bearing_mm2": 626.0990336999457,
+    "beam_seat_mm2": 1599.9999999999998,
+    "gap_1mm_bearing": 0.0
+  },
+  "W21VergeLedger_NW_old_cladding_control_mm3": 95999.99999999962,
+  "W21VergeLedger_NW": {
+    "verge_bearing_mm2": 626.0990336999394,
+    "beam_seat_mm2": 1599.9999999999998,
+    "gap_1mm_bearing": 0.0
+  },
+  "W21VergeLedger_SE_old_cladding_control_mm3": 95999.99999999978,
+  "W21VergeLedger_SE": {
+    "verge_bearing_mm2": 626.0990336999457,
+    "beam_seat_mm2": 1599.9999999999998,
+    "gap_1mm_bearing": 0.0
+  },
+  "W21VergeLedger_SW_old_cladding_control_mm3": 95999.99999999988,
+  "W21VergeLedger_SW": {
+    "verge_bearing_mm2": 626.0990336999394,
+    "beam_seat_mm2": 1599.9999999999998,
+    "gap_1mm_bearing": 0.0
+  },
+  "collisions": [],
+  "counts": {
+    "original": 123,
+    "edited": 3,
+    "added": 17,
+    "current": 140,
+    "pairs": 9730
+  },
+  "reference_plane_mm": -385.0,
+  "ground_pad_gap_1mm_mm2": 0.0,
+  "rung_seats_mm2": [
+    1176.8609688415606,
+    1176.8609688415595,
+    1176.8609688415584,
+    1176.8609688415595,
+    1176.8609688415584,
+    1176.8609688415595,
+    1176.8609688415595,
+    1176.8609688415595,
+    1176.8609688415609,
+    1176.8609688415609,
+    1176.8609688415606,
+    1176.8609688415606,
+    1176.8609688415609,
+    1176.8609688415609,
+    1176.8609688415609,
+    1176.8609688415609,
+    1176.8609688415606,
+    1176.8609688415606,
+    1176.8609688415606,
+    1176.8609688415606,
+    1176.8609688415606,
+    1176.8609688415606,
+    1176.8609688415631,
+    1176.8609688415631,
+    1176.8609688415606,
+    1176.8609688415606
+  ],
+  "normal_floor_opening_envelope_mm3": 0.0,
+  "warnings": [
+    "Bench plane, not site or strength.",
+    "Dry supports do not establish lateral anchorage.",
+    "Existing lower-level full flooring and continuous access envelope are unverified.",
+    "Four new seats require local notches in two reference eave linings; not retained as a field/rain design. Fastening/removal/continuous motion are untested."
+  ]
+}

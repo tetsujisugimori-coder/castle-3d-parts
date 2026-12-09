@@ -1,0 +1,23 @@
+{
+  "classification": "reference model; not formal supply",
+  "input": {
+    "w20_zip_sha256": "e6d36688365f095007583f32d2e56d887bef05355f251c5894b3f9ae992bab80"
+  },
+  "outputs": [
+    {
+      "name": "Castle-W20-First-Completion-Candidate.zip",
+      "bytes": 3868615,
+      "sha256": "d307922e84a95e5eae1510b96da839eed352c7ec367eca1da160acdf02059de3"
+    },
+    {
+      "name": "tower-full.FCStd",
+      "bytes": 357879,
+      "sha256": "d1bcb6e15ca080a7ffc4c82d065ce5a8e982da45ce608f3147983283b64b4d8d"
+    },
+    {
+      "name": "tower-full.glb",
+      "bytes": 509508,
+      "sha256": "83ec646437458e564340b18c36d79ebf3a243e7a9fc097711289d224663c5fb1"
+    }
+  ]
+}
