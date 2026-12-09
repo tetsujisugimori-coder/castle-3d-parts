@@ -198,10 +198,15 @@
       "placement": "NOT_AUTHORIZED",
       "note": "PAL-ASSEMBLY B0 U01。B1/B2を混同せず、採用版は城側で固定。",
       "stage4b_wave4_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY",
+        "status": "RELEASED_TRIAL_CANDIDATE",
         "assembly_id": "PAL-GATE-REFERENCE-D",
         "handoff": "docs/stage4b/wooden-defence-wave4.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "619cfa2f5eda8ce98cb2deb089bed504326882cc",
+        "library_release_commit": "347137de2a9c844e27c412d1476cb881a643a828",
+        "release_pull_request": 62,
+        "pages_run": 46448081176,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/69"
       }
     },
     {
@@ -220,10 +225,15 @@
       "placement": "NOT_AUTHORIZED",
       "note": "GATE-SIMPLE-01 B0姿勢と既存監査の接続を再利用。西木戸口模型への自動置換禁止。",
       "stage4b_wave4_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY",
+        "status": "RELEASED_TRIAL_CANDIDATE",
         "assembly_id": "PAL-GATE-REFERENCE-D",
         "handoff": "docs/stage4b/wooden-defence-wave4.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "619cfa2f5eda8ce98cb2deb089bed504326882cc",
+        "library_release_commit": "347137de2a9c844e27c412d1476cb881a643a828",
+        "release_pull_request": 62,
+        "pages_run": 46448081176,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/69"
       }
     },
     {
