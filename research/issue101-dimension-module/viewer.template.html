@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一間の寸法比較 | 城郭部品研究</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#202a27;font:16px/1.6 system-ui,sans-serif}header,main,footer{max-width:1120px;margin:auto;padding:1rem 1.2rem}
+header{padding-top:2rem}h1{font:700 clamp(1.6rem,4vw,2.5rem)/1.2 Georgia,serif;margin:.4rem 0}h2{font-size:1.1rem;margin:0 0 .5rem}.eyebrow{letter-spacing:.16em;font-weight:700;font-size:.76rem;color:#49715d}
+.notice{border-left:4px solid #975f2a;padding:.4rem .8rem;background:#fff8e8}.controls{display:flex;flex-wrap:wrap;gap:1rem;background:#253d33;color:#fff;padding:1rem;border-radius:.6rem}
+label{display:grid;gap:.2rem}select{padding:.45rem;min-width:min(16rem,80vw);font:inherit}.panels{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}
+section{padding:1rem;background:#fff;border:1px solid #d1dbd3;border-radius:.6rem;min-width:0}svg{width:100%;background:#f6faf5;border:1px solid #e1eadf}.defs{display:grid;grid-template-columns:minmax(9rem,1fr) 1fr;gap:.4rem .7rem;margin:.4rem 0}dt,dd{margin:0}dd{font-weight:700}.pill{display:inline-block;background:#d8ede2;padding:.1rem .6rem;border-radius:1rem}.read{color:#406050;font-size:.93rem}a{color:#1f583d}a:focus-visible,select:focus-visible{outline:3px solid #cc852f;outline-offset:4px}
+@media(max-width:720px){.panels{grid-template-columns:1fr}header,main,footer{padding-inline:.8rem}}
+</style>
+<header><div class="eyebrow">参考模型 ・ 寸法比較</div><h1>一間を決めると、何が変わるか</h1><p>柱芯間隔を変え、柱の内側、建具、床の納まりを並べて読みます。</p><p class="notice"><b>史料確定ではありません。</b> 戦国期の共通規格や西櫓の復元寸法を示すものではなく、2,100 mmも現行比較基準です。この工房試験片は柱幅150 mm、2,100 mm版の内法1,950 mm。実物ではないW20参考模型の下階柱300 mm／内法1,800 mmとは別の模型です。畳床は開口付き板敷とは別条件です。六尺三寸の換算例は約1,909 mm、W20の内法1,800 mmより約109 mm長くなります。これは尺換算上の対照で、畳・建具の史実値でも、工房比較用900×1,800 mm畳でもありません。</p></header>
+<main>
+<div class="controls"><label>基本モジュール<select id="module"></select></label><label>床の比較条件<select id="floor"><option value="board">板敷＋床開口</option><option value="tatami">畳割付（床開口なし）</option></select></label></div>
+<div class="panels">
+<section><h2>平面図 <span id="plane-tag" class="pill"></span></h2><svg id="plan" aria-label="柱芯・床面・開口または畳の上面図" role="img" viewBox="0 0 430 430"></svg><p class="read">緑：柱芯線。濃緑：柱。青：床開口（板敷時）。琥珀：畳（畳時）。</p></section>
+<section><h2>正面図 <span class="pill">建具</span></h2><svg id="front" aria-label="柱間に納まる二枚の引戸と敷居鴨居の正面図" role="img" viewBox="0 0 430 430"></svg><p class="read">引戸は別溝。図では奥行を省略するため、重なりは正面から見た投影です。</p></section>
+<section><h2>この条件の寸法 <span class="pill">mm</span></h2><dl class="defs" id="dims" aria-live="polite"></dl><p id="note" class="notice"></p></section>
+<section><h2>CAD正本と計測原票</h2><p>図はCADの計測値に基づく説明用模式図。部材や軸の実測は下記データで確認できます。板敷と畳敷は別ファイルなので、同時施工と読み替えないでください。</p><ul><li><a id="fc">FreeCAD FCStd</a></li><li><a id="standard">板敷モデルのSTEP</a></li><li><a id="tatami-fc">畳割付だけのFCStd</a></li><li><a id="tatami">畳割付だけのSTEP</a></li><li><a href="results.json">測定結果・負対照 JSON</a></li></ul><p>荷重能力、実地安全、戸の実施工、人体通行、既存部品互換は未評価。</p></section>
+</div>
+</main>
+<footer>隔離試作 AV ／ FreeCAD 1.0・OpenCASCADEのBRepモデル</footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+const rows=JSON.parse(document.querySelector('#data').textContent), $=s=>document.querySelector(s);
+const names=['六尺相当','六尺三寸相当','六尺五寸相当','現行参考','七尺相当','畳割起点の計算例'];
+rows.forEach((r,i)=>$('#module').append(new Option(names[i]+' '+r.span_mm+' mm',i)));
+$('#module').value='3';
+const svg=(a,b)=>'<text x="'+a+'" y="'+b.y+'" fill="#253d33" font-size="14">'+b.t+'</text>';
+const box=(x,y,w,h,c,s='#405b4b')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" stroke="'+s+'"/>';
+function draw(){const r=rows[Number($('#module').value)], m=$('#floor').value==='tatami',sc=.142,L=r.span_mm*sc,P=r.column_mm*sc,x=(430-L)/2,y=(414-L)/2,cv=r.inside_mm*sc;
+$('#plane-tag').textContent=m?'畳割付':'板敷＋開口';
+let p=box(x+P/2,y+P/2,cv,cv,m?'#fff3d0':'#e3d6b6');
+if(m){const w=r.mat_w_mm*sc,d=r.mat_l_mm*sc;for(let i=0;i<2;i++)p+=box(x+P/2+12*sc+i*w,y+P/2+12*sc,w,d,i?'#e6c889':'#eacf95');}
+else{const w=cv/r.board_count;for(let i=1;i<r.board_count;i++)p+='<path d="M'+(x+P/2+i*w)+' '+(y+P/2)+'v'+cv+'" stroke="#b5a686"/>';p+=box(x+L/2-r.opening_w_mm*sc/2,y+L/2-r.opening_y_mm*sc/2,r.opening_w_mm*sc,r.opening_y_mm*sc,'#acdce4');}
+for(const [dx,dy] of [[0,0],[L,0],[0,L],[L,L]])p+=box(x+dx-P/2,y+dy-P/2,P,P,'#315b46');
+p+='<path d="M'+x+' '+(y-20)+'h'+L+'" stroke="#72927d"/>'+svg(x,{y:y-26,t:'柱芯 '+r.span_mm+' mm'});
+$('#plan').innerHTML=p;
+const zz=403,z=zz-2500*.123,fy=zz-r.door_panel_h_mm*.123, px=x+P/2+5*sc, panel=r.door_panel_w_mm*sc;
+let f=box(x-P/2,z,P,2500*.123,'#315b46')+box(x+L-P/2,z,P,2500*.123,'#315b46');
+f+=box(x+P/2,z,cv,42,'#b7c8a4')+box(x+P/2,zz-(1740+55)*.123,cv,7,'#966e43')+box(x+P/2,zz-6,cv,6,'#966e43');
+f+=box(px,fy-6,panel,r.door_panel_h_mm*.123,'#ddbf93')+box(x+L-P/2-5*sc-panel,fy-6,panel,r.door_panel_h_mm*.123,'#b3c7a6');
+f+=svg(x+P/2+6,{y:z+28,t:'柱内法 '+r.inside_mm+' mm'});
+$('#front').innerHTML=f;
+$('#dims').innerHTML=[['柱芯間隔',r.span_mm],['柱断面（固定）',r.column_mm+' × '+r.column_mm],['柱内法',r.inside_mm],['建具一枚の幅',r.door_panel_w_mm],['建具一枚の高さ（固定）',r.door_panel_h_mm],['開放時の有効幅（設計値）',r.door_passage_open_mm],['梯子外幅・開口（固定）',r.ladder_outer_mm+' ／ '+r.opening_w_mm+' × '+r.opening_y_mm],['半分割の畳一枚',r.mat_w_mm+' × '+r.mat_l_mm],['板幅（均等割）',r.board_width_mm+' × '+r.board_count+'枚']].map(([k,v])=>'<dt>'+k+'</dt><dd>'+v+'</dd>').join('');
+const g=r.fixed_reference_mat_residual_mm;
+$('#note').textContent=g<0?'900 × 1,800 mmの仮定畳を2枚使うと、必要な寸法が各方向で '+(-g)+' mm 不足します。':g===0?'900 × 1,800 mmの仮定畳2枚が、片側12 mmの設計余裕込みで納まります。':'900 × 1,800 mmの仮定畳2枚を切らずに敷く場合、設計余裕を除いて各方向に '+g+' mm の端部調整が残ります。';
+$('#fc').href='cad/'+r.id+'.FCStd'; $('#standard').href='cad/'+r.id+'.step'; $('#tatami').href='cad/'+r.id+'-tatami-only.step'; $('#tatami-fc').href='cad/'+r.id+'-tatami-only.FCStd';
+}
+$('#module').addEventListener('change',draw);$('#floor').addEventListener('change',draw);draw();
+</script>
