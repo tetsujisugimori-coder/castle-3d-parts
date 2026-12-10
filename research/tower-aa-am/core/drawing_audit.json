@@ -1,0 +1,28 @@
+[
+  {
+    "cad_sha256": "3e61a32343b38489131d6f271cfc3d8fea144479ac76cde793c7033e92c7cc79",
+    "parts": 172,
+    "sheets_xml_valid": 18,
+    "quantity_groups": 7,
+    "pdfs": [
+      [
+        "drawings-A3.pdf",
+        "Pages:           18",
+        "Page size:       1190.55 x 841.89 pts (A3)"
+      ]
+    ]
+  },
+  {
+    "cad_sha256": "280935ed0ad47b3ef74f1db59c3c4913e1fa0f9d95166b0b86377344e4860ba0",
+    "parts": 174,
+    "sheets_xml_valid": 18,
+    "quantity_groups": 7,
+    "pdfs": [
+      [
+        "drawings-A3.pdf",
+        "Pages:           18",
+        "Page size:       1190.55 x 841.89 pts (A3)"
+      ]
+    ]
+  }
+]

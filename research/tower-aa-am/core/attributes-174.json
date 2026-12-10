@@ -1,0 +1,1540 @@
+{
+  "Post_SW": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Post_SE": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Post_NW": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W20Base_Post_NW"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Post_NE": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W20Base_Post_NE"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Beam_S": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Beam_N": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "Post_NE",
+      "Post_NW"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Joist_W": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Joist_C": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Joist_E": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Floor_01": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Floor_02": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Floor_03": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Floor_04": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "OpeningFloor_05_1": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "OpeningFloor_06_1": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "OpeningFloor_06_2": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "OpeningFloor_07_1": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Floor_08": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Girder_C": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Pier_W": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Pier_E": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperPost_SW": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperPost_SE": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperPost_NW": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperPost_NE": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperBeam_S": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperBeam_N": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperGirder_W": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "UpperGirder_E": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofBeam_S": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofPost_W_S": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofPost_E_S": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RidgePost_S": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofBeam_N": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofPost_W_N": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofPost_E_N": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RidgePost_N": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofPurlin_W": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofPurlin_E": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofRidge": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "EaveSeat_E": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_E_01": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_E_02": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_E_03": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_E_04": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_E_05": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_E_06": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_E_07": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "EaveSeat_W": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_W_01": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_W_02": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_W_03": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_W_04": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_W_05": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_W_06": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Rafter_W_07": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Deck_E": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "CoverBoards_E": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Deck_W": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "CoverBoards_W": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "RoofCap": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Verge_Lo": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Verge_Hi": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_E_1_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_E_1_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_E_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_E_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallOpening_E_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallBandFloor_E_1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_W_1_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_W_1_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_W_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_W_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallOpening_W_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallBandFloor_W_1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_S_1_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_S_1_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallOpening_S_1_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_S_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_S_1_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallBandGable_S": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_Gable_S": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallGable_S": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_N_2_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_N_2_L1": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSkin_N_2_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_N_2_L2": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallBandGable_N": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallSubstrate_Gable_N": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallGable_N": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallEave_E": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "WallEave_W": {
+    "role": "wall",
+    "use": "壁・開口・下地など",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderStileA": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "LadderFoot",
+      "LadderTopBracket"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderStileB": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "LadderFoot",
+      "LadderTopBracket"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_01": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_02": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_03": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_04": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_05": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_06": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_07": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_08": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_09": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_10": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_11": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_12": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderRung_13": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderFoot": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W20FootCradle"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "OpeningTieS": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "LadderTopBracket": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "BReceiver_L",
+      "BReceiver_R"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "Sill": {
+    "role": "superstructure",
+    "use": "柱・梁・敷居等",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "SeatW": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "SeatE": {
+    "role": "floor_upper",
+    "use": "上階床・開口部架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20FootCradle": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W20FootStone"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20FootStone": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [
+      "W21Pad_FootStone"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20SillStoneW": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20SillStoneE": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20Base_Post_SW": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20Base_Post_SE": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20Base_Post_NW": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [
+      "W21Pad_Base_Post_NW"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20Base_Post_NE": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [
+      "W21Pad_Base_Post_NE"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20Base_Pier_W": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W20Base_Pier_E": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_FootStone": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_SillStoneW": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_SillStoneE": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_Base_Post_SW": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_Base_Post_SE": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_Base_Post_NW": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_Base_Post_NE": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_Base_Pier_W": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pad_Base_Pier_E": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Keeper_L": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pin_L": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Keeper_R": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21Pin_R": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21VergeLedger_NE": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21VergeLedger_NW": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21VergeLedger_SE": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W21VergeLedger_SW": {
+    "role": "roof",
+    "use": "屋根・小屋組",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W22Lock_L": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W22Lock_R": {
+    "role": "ladder",
+    "use": "梯子・受け・拘束部材",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_01": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_02": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_03": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_04": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_05": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_06": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_07": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_08": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_09_1": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_09_2": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_10_1": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_10_2": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_11": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerFloor_12": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerJoist_01",
+      "W23LowerJoist_02",
+      "W23LowerJoist_03",
+      "W23LowerJoist_04",
+      "W23LowerJoist_05",
+      "W23LowerJoist_06"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerJoist_01": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerGirder_E",
+      "W23LowerGirder_W"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerJoist_02": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerGirder_E",
+      "W23LowerGirder_W"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerJoist_03": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerGirder_E",
+      "W23LowerGirder_W"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerJoist_04": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerGirder_E",
+      "W23LowerGirder_W"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerJoist_05": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerGirder_E",
+      "W23LowerGirder_W"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerJoist_06": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerGirder_E",
+      "W23LowerGirder_W"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerGirder_W": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerStone_W1",
+      "W23LowerStone_W2",
+      "W23LowerStone_W3"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerStone_W1": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerStone_W2": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerStone_W3": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerGirder_E": {
+    "role": "floor_lower",
+    "use": "下階歩行面／架構",
+    "material_candidate": "木質系の可能性・部位別確認未了",
+    "support_ids": [
+      "W23LowerStone_E1",
+      "W23LowerStone_E2",
+      "W23LowerStone_E3"
+    ],
+    "connection_status": "名目鉛直接触のみ",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerStone_E1": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerStone_E2": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "W23LowerStone_E3": {
+    "role": "foundation",
+    "use": "名目支持（礎石・受け・束の確定なし）",
+    "material_candidate": "未確認",
+    "support_ids": [],
+    "connection_status": "未確認",
+    "evidence": "城郭パーツ #104 / 仮設計。史資料による材・寸法の確定なし。"
+  },
+  "BReceiver_L": {
+    "role": "ladder",
+    "use": "追加受け材",
+    "material_candidate": "未確定",
+    "support_ids": [
+      "Beam_N"
+    ],
+    "connection_status": "CAD上下接触。受け側の名目拘束のみ",
+    "evidence": "AA候補 B形状。史実・実物性能は未確認。"
+  },
+  "BKeeper_L": {
+    "role": "ladder",
+    "use": "上受け抜止め",
+    "material_candidate": "未確定",
+    "support_ids": [
+      "Floor_08"
+    ],
+    "connection_status": "CAD上端止め。荷重下の取外しは未成立",
+    "evidence": "AA候補 B形状。史実・実物性能は未確認。"
+  },
+  "BReceiver_R": {
+    "role": "ladder",
+    "use": "追加受け材",
+    "material_candidate": "未確定",
+    "support_ids": [
+      "Beam_N"
+    ],
+    "connection_status": "CAD上下接触。受け側の名目拘束のみ",
+    "evidence": "AA候補 B形状。史実・実物性能は未確認。"
+  },
+  "BKeeper_R": {
+    "role": "ladder",
+    "use": "上受け抜止め",
+    "material_candidate": "未確定",
+    "support_ids": [
+      "Floor_08"
+    ],
+    "connection_status": "CAD上端止め。荷重下の取外しは未成立",
+    "evidence": "AA候補 B形状。史実・実物性能は未確認。"
+  }
+}
