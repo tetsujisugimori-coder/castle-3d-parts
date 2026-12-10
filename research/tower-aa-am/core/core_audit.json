@@ -1,0 +1,107 @@
+{
+  "base_sha": "3e61a32343b38489131d6f271cfc3d8fea144479ac76cde793c7033e92c7cc79",
+  "new_sha": "280935ed0ad47b3ef74f1db59c3c4913e1fa0f9d95166b0b86377344e4860ba0",
+  "parts": [
+    172,
+    174
+  ],
+  "unchanged": 169,
+  "modified": [
+    "Beam_N"
+  ],
+  "removed": [
+    "W23UpperSeat_L",
+    "W23UpperSeat_R"
+  ],
+  "added": [
+    "BKeeper_L",
+    "BKeeper_R",
+    "BReceiver_L",
+    "BReceiver_R"
+  ],
+  "step_same_signatures": true,
+  "pair_num": 15051,
+  "volume_conflicts": [],
+  "compression_at_nominal_centers_only": {
+    "L": {
+      "front_lower_approx_mm": 23.499298095703125,
+      "rear_upper_approx_mm": 23.499298095703125
+    },
+    "R": {
+      "front_lower_approx_mm": 23.499298095703125,
+      "rear_upper_approx_mm": 23.499298095703125
+    }
+  },
+  "bracket_single_object_shift_mm2_contacts": {
+    "x-": [
+      [
+        "Joist_C",
+        14850.0
+      ],
+      [
+        "LadderStileA",
+        6904.275796795018
+      ],
+      [
+        "LadderStileB",
+        6904.275796795018
+      ]
+    ],
+    "x+": [
+      [
+        "Joist_E",
+        14850.0
+      ],
+      [
+        "LadderStileA",
+        6904.275796795019
+      ],
+      [
+        "LadderStileB",
+        6904.275796795018
+      ]
+    ],
+    "y-": [
+      [
+        "LadderStileA",
+        8250.000000000005
+      ],
+      [
+        "LadderStileB",
+        8250.000000000004
+      ],
+      [
+        "BReceiver_L",
+        2326.5
+      ],
+      [
+        "BReceiver_R",
+        2326.5
+      ]
+    ],
+    "y+": [
+      [
+        "BReceiver_L",
+        2326.5
+      ],
+      [
+        "BReceiver_R",
+        2326.5
+      ]
+    ],
+    "z+": [
+      [
+        "OpeningFloor_07_1",
+        71120.0
+      ],
+      [
+        "LadderStileA",
+        1012.9726274489719
+      ],
+      [
+        "LadderStileB",
+        1012.9726274489719
+      ]
+    ]
+  }
+}
