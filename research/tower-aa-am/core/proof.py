@@ -75,10 +75,12 @@ def check_path(route,size):
   r.append({'segment':j,'sweeps':count,'hits_mm3':hits,'minimum_separation_lower_bound_mm':minD,'closest':closest})
  return r
 paths={n:check_path(route,size) for n,size in [('mandatory',baseline),('reference',reference)]}
+routeC=[(-180,-1250,1),(-180,-625,1),(225,-625,1),(225,40,1),(225,40,52),(225,75,52),(225,460,3260),(225,260,3301),(225,-130,3301)]
+pathsC={n:check_path(routeC,size) for n,size in [('mandatory',baseline),('reference',reference)]}
 A8=M['Floor_08']
 faces=[f for f in A8.Faces if tuple(f.normalAt(0,0))[2]<-.999 and abs(B(f)[2]-3240)<E]
-lift=Part.makeCompound([f.extrude(V(0,0,260)) for f in faces])
-board={n:u for n,s in M.items() if n!='Floor_08' and (u:=vol(lift,s))>1e-4}
+lift=[f.extrude(V(0,0,260)) for f in faces]
+board={n:u for n,s in M.items() if n!='Floor_08' and (u:=max([vol(q,s) for q in lift],default=0))>1e-4}
 # Explicit equilibrium faults. Reduced oracle, scope not full structure or contacts under wear.
 C=audit['equilibrium']['cases']
 faults={'rear_cap_removed':{'expected':'all fail reduced pitch balance','observed':sum(c['unresisted_without_rear_moment_Nmm']>.01 for c in C)},
@@ -88,11 +90,11 @@ faults={'rear_cap_removed':{'expected':'all fail reduced pitch balance','observe
                                         'observed_positive_Y_reaction_cases':sum(any(e['y']>1e-6 for e in c['reactions']) for c in C)},
         'artificial_geometry_injection':{'expected':'axis sweep definite volume when fixture placed inside certified B path','measured_mm3':vol(box(105,712,3110,12,20,12),box(100,408,3100,47,606.5,65))}}
 out={'candidate_sha256':hashlib.sha256(P.read_bytes()).hexdigest(),'bearing_by_CAD_disk':detail,'original_route_failures_preserved':{n:p['detected_stage_failures'] for n,p in audit['AC'].items()},
-     'revised_same_envelopes_route':route,'paths':paths,'protocol':'Axis-aligned full-size envelope. Subsegment boxes contain entire continuous translation. Separation is a conservative lower bound; no articulated limbs or assurance of weight transfer/climb; 51 mm lift needs an explicit contact model. PASS geometry does not certify human use.',
+     'revised_same_envelopes_route':route,'paths':paths,'alternate_route_c':routeC,'paths_c':pathsC,'protocol':'Axis-aligned full-size envelope. Subsegment boxes contain entire continuous translation. Separation is a conservative lower bound; no articulated limbs or assurance of weight transfer/climb; 51 mm lift needs an explicit contact model. PASS geometry does not certify human use.',
      'Floor_08_upward_sweep_200mm_hits':board,'full_maintenance_route':'HOLD; direct floor lift under wall is blocked, loaded support transfer unverified, geometry alone is not authorization.',
      'faults':faults}
 Path(sys.argv[3]).write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 print('bearing',[(k,v['lower']['full_disk_inside'],v['upper']['full_disk_inside']) for k,v in detail.items()])
-for name,r in paths.items():
+for name,r in list(paths.items())+[('C-'+k,v) for k,v in pathsC.items()]:
  print(name,'collision segments',[(j['segment'],list(j['hits_mm3'])) for j in r if j['hits_mm3']],'minimum',min(j['minimum_separation_lower_bound_mm'] for j in r))
 print('AD',{s:(d['receiver_unloaded_sweep_hits'],d['keeper_sweep_after_Floor_08_removal_hits']) for s,d in detail.items()},'floor 08',board)
