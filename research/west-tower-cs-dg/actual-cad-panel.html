@@ -1,0 +1,31 @@
+<section id="actual-cad"><h2>実CAD｜B基礎と据付階段Dの検討模型</h2><p><strong>参考模型・通行不成立。</strong> 自己干渉の幾何検査と人体外形の検査は別です。地盤、支持、施工、人が実際に通れることを認定しません。</p>
+<p>柱芯2,100 mmの旧上部架構を維持し、4本の柱に模型根入れ450 mmを組み込みました（発掘寸法ではありません）。据付階段と床開口を追加。テストでは3体すべてが梁・開口縁などに干渉しました。</p>
+<label for="cad-view">表示の切替</label> <select id="cad-view"><option value="whole">全景</option><option value="inside">架構・内部</option><option value="stairs">昇降設備と開口</option></select>
+<label for="cad-angle">回転</label> <input type="range" id="cad-angle" min="-180" max="180" value="32">
+<label for="cad-zoom">倍率</label> <input type="range" id="cad-zoom" min="1" max="1.7" step=".1" value="1">
+<button type="button" id="cad-home">初期視点に戻す</button>
+<canvas id="cad-canvas" width="720" height="610" style="width:100%;height:auto;background:#f3eee2;border:1px solid #c5bcab" role="img" aria-label="B基礎を含む実CAD由来の西櫓立体表示">CAD全体図はWindows確認ZIPにも収録されています。</canvas>
+<p>STEP再読込み198ソリッド。現段階の支持ブロックは連続側桁ではありません。北梁の旧キーの改善と柱ほぞの荷重時接触は、別に検証を継続します。</p>
+<label for="cad-pose">人体外形と周辺架構の比較（階段・受け・踊り場を除く。支持や重心は別判定）</label> <select id="cad-pose"><option value="0">身長1500の外形</option><option value="1">身長1700の外形</option><option value="2">身長1850の外形</option></select>
+<p id="cad-pose-count" role="status"></p></section>
+<script type="application/json" id="cad-mesh">__CAD_MESH__</script>
+<script>
+(function(){
+const get=id=>document.getElementById(id), data=JSON.parse(get('cad-mesh').textContent),c=get('cad-canvas'), canvas=c.getContext('2d');
+function draw(){
+ if(!canvas)return;
+ const v=get('cad-view').value,a=+get('cad-angle').value*Math.PI/180,zoom=+get('cad-zoom').value,s=Math.sin(a),co=Math.cos(a);
+ let parts=data.mesh.filter(o=>v==='whole'||(v==='inside'?!/wall|roofboard|roofslat|roofpanel|gable/i.test(o.name):/^(?:CS_|Joist_|Girder_|Beam_|OpeningFloor_|Floor_)/i.test(o.name)));
+ let targetZ=v==='stairs'?1840:3000,k=(v==='stairs'?.105:.073)*zoom;
+ const fn=([x,y,z])=>{const lat=x*co-y*s, dep=x*s+y*co;return [360+lat*k,308-(z-targetZ)*k+dep*k*.27,dep+z*.28]};
+ const faces=[];
+ for(const o of parts){const vs=o.vertices.map(fn);for(const [u,v,w] of o.faces){const p=vs[u],q=vs[v],r=vs[w];faces.push([(p[2]+q[2]+r[2])/3,p,q,r,o.role]);}}
+ faces.sort((a,b)=>a[0]-b[0]);canvas.fillStyle='#f3eee2';canvas.fillRect(0,0,c.width,c.height);
+ for(const [_,p,q,r,role] of faces){canvas.beginPath();canvas.moveTo(...p.slice(0,2));canvas.lineTo(...q.slice(0,2));canvas.lineTo(...r.slice(0,2));canvas.closePath();canvas.fillStyle=({'new-wood':'#c48a52','new-stone':'#8a999e',floor:'#bb986f',frame:'#9c764f'})[role]??'#976e45';canvas.fill();canvas.strokeStyle='#402e2124';canvas.lineWidth=.55;canvas.stroke();}
+}
+for(const id of ['cad-angle','cad-zoom','cad-view'])get(id).addEventListener('input',draw);
+get('cad-home').onclick=()=>{get('cad-angle').value=32;get('cad-zoom').value=1;get('cad-view').value='whole';draw()};
+function pose(){const p=data.poses[+get('cad-pose').value];get('cad-pose-count').textContent=p.h+' mm：'+p.n+' sampled poses / 干渉 '+p.hit+'。通行PASSではありません。'}
+get('cad-pose').onchange=pose;pose();draw();
+})();
+</script>

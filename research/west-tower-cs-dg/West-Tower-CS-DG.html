@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>西櫓｜統合設計室 CS–DG</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#e9ece4;color:#21362d;font:16px/1.65 system-ui,sans-serif}header{background:#28483a;color:#fff9e8;padding:1.3em}header div,main{width:min(100% - 24px,960px);margin:auto}h1,h2{line-height:1.2}section{padding:1em;margin:1em 0;background:#fffdf4;border:1px solid #a4af9e;border-radius:.7em}a{color:inherit}label,output{display:block}select,input,button{max-width:100%;min-height:44px;font:inherit}svg{width:100%;height:auto;max-height:320px;background:#edf1e7}output{background:#ebefe4;border-left:4px solid #4b725a;padding:.6em;overflow-wrap:anywhere}.bad{font-weight:700;color:#783819}</style>
+<header><div><p>城郭パーツ・西櫓 CS–DG</p><h1>穴を通ることと、<br>安全に上り下りできることは別。</h1><nav><a href="#record">判定</a>　<a href="#opening">据付昇降</a>　<a href="#maintenance">保守</a>　<a href="#pin">梁・ピン</a></nav></div></header>
+<main><noscript><p>説明は読めますが、模型を操作するには通常のブラウザーでJavaScriptを有効にしてください。</p></noscript>
+<section id="record"><h2>史料・図形・工学を分ける</h2><ul><li><b>史料の位置づけ：</b>西櫓の掘立柱建物を根拠とするB案と、比較用のA案を分ける。史料から復元寸法や現実の耐力は確定しない。</li><li><b>模型：</b>このHTMLの入力値は操作説明用。固定CADの測定値ではありません。</li><li><b>安全：</b>全体荷重、地盤、支持、転落防護、避難、施工性と現地使用はすべて別途審査。この画面で合格にしない。</li></ul></section>
+<section id="opening"><h2>開口と据付型の昇降</h2><p>横幅と水平占有の二軸だけを矩形で比較。高さ、着床、頭上、動作中の体の包絡、搬入経路を扱いません。仮の入力を変更して違いを確認できます。</p>
+<label>方式 <select id="kind"><option>据付階段</option><option>急階段</option><option>船梯子型</option><option>固定梯子</option></select></label>
+<label>開口幅（教材 mm） <input id="openWidth" type="number" min="1" max="4000" value="850"></label>
+<label>開口の奥行（教材 mm） <input id="openDepth" type="number" min="1" max="4000" value="1500"></label>
+<label>昇降設備の幅（教材 mm） <input id="eqWidth" type="number" min="1" max="4000" value="700"></label>
+<label>昇降設備の水平占有（教材 mm） <input id="eqDepth" type="number" min="1" max="4000" value="1800"></label>
+<output id="openingOut" aria-live="polite"></output>
+<svg viewBox="0 0 550 290" role="img" aria-label="開口と昇降設備の水平占有を比較する二つの矩形"><rect id="openingBox" x="34" y="34" fill="#c9dfd3" stroke="#254f41" stroke-width="3"/><rect id="equipmentBox" x="34" y="34" fill="#cc9959" fill-opacity=".35" stroke="#925116" stroke-width="3" stroke-dasharray="6 4"/></svg><p>緑枠：開口。茶の破線：設備。</p></section>
+<section id="maintenance"><h2>保守・交換の順</h2><p>安全が確認されていない実物で作業する手引きではありません。工程の条件を整理する展示です。</p><button id="prev">前へ</button> <button id="next">次へ</button><output id="stage" aria-live="polite"></output></section>
+<section id="pin"><h2>梁とピン｜寸法変更の教材</h2><p>別部材のピン径を固定したまま、梁幅・穴径だけを編集します。円形の名目径の差を示すだけで、嵌合公差、木材の割裂、荷重、抜け止めを判定しません。</p>
+<label>梁幅（教材 mm） <input id="beam" type="number" min="1" max="2000" value="150"></label>
+<label>穴径（教材 mm） <input id="hole" type="number" min="1" max="500" value="22"></label>
+<label>編集対象ピン径（教材 mm） <input id="pinSize" type="number" min="1" max="500" value="20"></label>
+<output id="pinOut" aria-live="polite"></output>
+<p class="bad">CAD再生成、荷重評価、接合部の安全性はここでは未評価です。</p></section></main>
+<script>
+const q=id=>document.getElementById(id), value=id=>q(id).valueAsNumber, write=(id,text)=>q(id).textContent=text;
+const valid=(ids)=>ids.every(id=>q(id).validity.valid&&Number.isFinite(value(id))&&value(id)>0);
+const variants=[[700,1800],[650,1350],[560,900],[450,550]];
+const opening=['openWidth','openDepth','eqWidth','eqDepth'];
+function draw(){
+ if(!valid(opening)){write('openingOut','入力不正：正の指定範囲にしてください。');for(const k of ['openingBox','equipmentBox'])q(k).setAttribute('width',0);return;}
+ const [w,d,ew,ed]=opening.map(value), sc=Math.min(480/Math.max(w,ew),210/Math.max(d,ed));
+ [[w,d,'openingBox'],[ew,ed,'equipmentBox']].forEach(([x,y,k])=>{q(k).setAttribute('width',x*sc);q(k).setAttribute('height',y*sc)});
+ write('openingOut','教材の名目差：幅 '+(w-ew)+' mm ／ 奥行 '+(d-ed)+' mm。'+(w<ew||d<ed?'矩形上の競合あり。':'矩形上の競合なし。使用可とは判定しない。'));
+}
+q('kind').onchange=()=>{const [w,d]=variants[q('kind').selectedIndex];q('eqWidth').value=w;q('eqDepth').value=d;draw()};
+opening.forEach(i=>q(i).oninput=draw);draw();
+const steps=['交換対象と固定すべき隣接部材を識別','荷重伝達と取り外しの前提を確認','操作域・搬出経路・周辺の干渉を比較','交換後に取合い・別部材不変を再確認','記録と再点検の要否を整理'];
+let i=0;function step(){write('stage',(i+1)+'/'+steps.length+' '+steps[i]);q('prev').disabled=i===0;q('next').disabled=i===steps.length-1}
+q('prev').onclick=()=>{i--;step()};q('next').onclick=()=>{i++;step()};step();
+const parts=['beam','hole','pinSize'];function part(){if(!valid(parts)){write('pinOut','入力不正');return}const [w,h,p]=parts.map(value);write('pinOut','梁幅 '+w+' mm、名目直径差 '+(h-p)+' mm、中央穴と仮定した片側残り '+((w-h)/2)+' mm。比較用の別ピン径 18 mm は不変。'+(h<p||w<h?' 寸法干渉あり。':' 寸法判定のみ。'))}
+parts.forEach(id=>q(id).oninput=part);part();
+</script></html>

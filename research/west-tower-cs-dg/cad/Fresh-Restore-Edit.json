@@ -1,0 +1,44 @@
+{
+  "scope": "New read/save cycle, not historical regenerated FCStd",
+  "source": "ebdea8278d9c31428e219e776191765d761ccd3032ab96796135870dcbff646e",
+  "byteCopyHash": "ebdea8278d9c31428e219e776191765d761ccd3032ab96796135870dcbff646e",
+  "resaveHash": "be3c8a24e31921596e08bc48b416d609fdbf1df457b09f51b8968a70a6bd2e6f",
+  "container": {
+    "originalMembers": 355,
+    "resavedMembers": 355,
+    "memberNamesEqual": true,
+    "different": [
+      "BBPin_NE.Shape.brp",
+      "BBPin_NW.Shape.brp",
+      "Beam_N.Shape.brp",
+      "Document.xml",
+      "Post_NE.Shape.brp",
+      "Post_NW.Shape.brp"
+    ],
+    "memberOrderEqual": true
+  },
+  "results": {
+    "byte-copy.FCStd": {
+      "parts": 178,
+      "beamDeps": [],
+      "pinDeps": [],
+      "beamExp": [],
+      "pinExp": [],
+      "beamDeltaMm": 1.25,
+      "pinDeltaMm": 0.0,
+      "reopenBeamDeltaMm": 1.25,
+      "reopenPinDeltaMm": 0.0
+    },
+    "fresh-resave.FCStd": {
+      "parts": 178,
+      "beamDeps": [],
+      "pinDeps": [],
+      "beamExp": [],
+      "pinExp": [],
+      "beamDeltaMm": 1.25,
+      "pinDeltaMm": 0.0,
+      "reopenBeamDeltaMm": 1.25,
+      "reopenPinDeltaMm": 0.0
+    }
+  }
+}
