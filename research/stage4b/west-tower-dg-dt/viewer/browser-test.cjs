@@ -38,7 +38,7 @@ const dir=process.argv[2],runs=[];
  const q=await b.newPage({viewport:{width,height:950},javaScriptEnabled:false});
  await q.goto(pathToFileURL(dir+'/West-Tower-DG-DT-Static.html').href);
  assert.match(await q.locator('main').innerText(),/82・100・138/);
- assert.equal(await q.locator('.cards').first().locator('h3').count(),5);passes++;
+ assert.deepEqual((await q.locator('.cards').first().locator('h3').allTextContents()).map(s=>s.split(' ')[0]),['D1','D2','D3','D4','D5','D5R']);passes++;
  await q.close();
  }catch(e){errors.push({width,error:e.stack,issues})}finally{await p.close()}
  }
