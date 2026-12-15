@@ -1,12 +1,13 @@
 'use strict';
 const D=JSON.parse(document.querySelector('#data').textContent), $=id=>document.getElementById(id);
 const cv=$('cad'), c=cv.getContext('2d'), state={yaw:-.63,pitch:.34,zoom:1,hit:[]};
+let timer=null;
 const sel=$('variant'), layer=$('layer'), selected=$('member'), slider=$('pose'), label=$('result');
 for (const m of D.models) sel.add(new Option(m.label,m.id));
 function model(){return D.models.find(m=>m.id===sel.value)}
 function route(m){return m.route||[]}
 function refresh(){
- const m=model();state.zoom=1;state.yaw=-.63;state.pitch=.34;slider.max=Math.max(0,route(m).length-1);slider.value=0;slider.disabled=route(m).length===0;
+ stop();const m=model();state.zoom=1;state.yaw=-.63;state.pitch=.34;slider.max=Math.max(0,route(m).length-1);slider.value=0;slider.disabled=route(m).length===0;$('play').disabled=slider.disabled;$('next-hit').disabled=!route(m).some(q=>q.hits.length);
  selected.replaceChildren(new Option('部材を選ぶ',''));for(const o of m.mesh)selected.add(new Option(o.name,o.name));
  $('kind').textContent=m.kind;draw()
 }
@@ -48,4 +49,7 @@ function draw(){
 function inside(t,x,y){const p=t.points,k=p.map((a,i)=>{const b=p[(i+1)%3];return (b[0]-a[0])*(y-a[1])-(b[1]-a[1])*(x-a[0])});return k.every(v=>v>=0)||k.every(v=>v<=0)}
 cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect();const t=[...state.hit].reverse().find(z=>inside(z,e.clientX-r.left,e.clientY-r.top));if(t){selected.value=t.name;draw()}});
 for(const [id,fn] of [['left',()=>state.yaw-=.3],['right',()=>state.yaw+=.3],['up',()=>state.pitch=Math.min(1.55,state.pitch+.23)],['zoom-in',()=>state.zoom=Math.min(3,state.zoom*1.23)],['zoom-out',()=>state.zoom=Math.max(.45,state.zoom/1.23)],['reset',()=>Object.assign(state,{yaw:-.63,pitch:.34,zoom:1})]])$(id).onclick=()=>{fn();draw()};
-sel.onchange=refresh;layer.onchange=draw;selected.onchange=draw;slider.oninput=draw;new ResizeObserver(draw).observe(cv);refresh();
+function stop(){if(timer!==null)clearInterval(timer);timer=null;$('play').textContent='再生';$('play').setAttribute('aria-pressed','false')}
+$('next-hit').onclick=()=>{stop();const r=route(model());let j=r.findIndex((q,i)=>i>Number(slider.value)&&q.hits.length);if(j<0)j=r.findIndex(q=>q.hits.length);if(j>=0){slider.value=j;draw()}};
+$('play').onclick=()=>{if(timer!==null){stop();return}if(+slider.value>=+slider.max)slider.value=0;$('play').textContent='停止';$('play').setAttribute('aria-pressed','true');timer=setInterval(()=>{if(+slider.value>=+slider.max){stop();return}slider.value=+slider.value+1;draw()},80)};
+sel.onchange=refresh;layer.onchange=draw;selected.onchange=draw;slider.oninput=()=>{stop();draw()};new ResizeObserver(draw).observe(cv);refresh();
