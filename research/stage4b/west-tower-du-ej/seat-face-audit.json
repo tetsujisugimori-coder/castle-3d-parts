@@ -1,0 +1,122 @@
+[
+  {
+    "model": "WestTower-D5R-A.FCStd",
+    "sha256": "4f57083979680337dae0ea92cf7f35a9e7f697f3cc254f272373425279c81a8e",
+    "seatFaceAudit": [
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_W",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_W",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      },
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_E",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_E",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      }
+    ]
+  },
+  {
+    "model": "WestTower-D5R-B.FCStd",
+    "sha256": "1ca8b97ca74f04bed3eeb16d65a63e6bc3a03c8c1ea392df761f7965e44d48d4",
+    "seatFaceAudit": [
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_W",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_W",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      },
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_E",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_E",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      }
+    ]
+  },
+  {
+    "model": "WestTower-D5R-C.FCStd",
+    "sha256": "089f1236e5508dcf1bb17c762190d2e2b7c353d6e33143777d1591b985a030ca",
+    "seatFaceAudit": [
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_W",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_W",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      },
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_E",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_E",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      }
+    ]
+  },
+  {
+    "model": "WestTower-D5R-D.FCStd",
+    "sha256": "1d2902bdbb437820635bfc2064309d4d34fb759eade6969be82aa918fbd1a3a7",
+    "seatFaceAudit": [
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_W",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_W",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      },
+      {
+        "upper": "DG_StepUpper",
+        "lower": "EJ_Seat_E",
+        "planeZMm": 3240,
+        "areaMm2": 1425.0
+      },
+      {
+        "upper": "EJ_Seat_E",
+        "lower": "DG_HD_S",
+        "planeZMm": 3210,
+        "areaMm2": 950.0
+      }
+    ]
+  }
+]

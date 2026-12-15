@@ -1,0 +1,33 @@
+{
+  "id": "fixed D5R",
+  "sha256": "908e123d280a07744955e16515f3ff3a47b6a0939bc6f0306fe9bee2804381b8",
+  "static": [],
+  "continuous": {
+    "1500": {
+      "7": {
+        "DG_LandingLeg_W_Near": 278156.25
+      }
+    },
+    "1700": {
+      "6": {
+        "DG_LandingLeg_W_Near": 73602.344
+      },
+      "7": {
+        "DG_LandingLeg_W_Near": 591746.652
+      }
+    },
+    "1850": {
+      "6": {
+        "DG_LandingLeg_W_Near": 274113.281
+      },
+      "7": {
+        "DG_LandingLeg_W_Near": 735820.312
+      }
+    }
+  },
+  "discrete": [
+    9,
+    11,
+    12
+  ]
+}
