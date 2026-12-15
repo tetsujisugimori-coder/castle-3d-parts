@@ -23,6 +23,8 @@ const dir=process.argv[2],runs=[];
  assert.notEqual(before,await pixels());passes++;
  await p.locator('#member').selectOption('Girder_C');
  assert.match(await p.locator('#result').innerText(),/選択：Girder_C/);passes++;
+ await p.locator('#next-hit').click();assert.doesNotMatch(await p.locator('#result').innerText(),/この観測点ではなし/);passes++;
+ await p.locator('#play').click();assert.equal(await p.locator('#play').getAttribute('aria-pressed'),'true');await p.locator('#play').click();assert.equal(await p.locator('#play').getAttribute('aria-pressed'),'false');passes++;
  await p.locator('#pose').focus();await p.keyboard.press('End');
  assert.match(await p.locator('#result').innerText(),/干渉：/);passes++;
  for(const v of await p.locator('#variant option').evaluateAll(l=>l.map(o=>o.value).filter(v=>v!=='old'))){
