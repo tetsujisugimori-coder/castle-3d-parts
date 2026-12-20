@@ -28,10 +28,15 @@ def validate_xml(xml,rows):
  return True
 
 def validate_policy_append(prior,current,baseline_hash):
- # Stage 4-B's policy-only exception. The old prefix and exact current bytes
- # are independently fixed; receipt text cannot bless another file.
+ # Both approved policy revisions and the historical prefix have fixed hashes.
  same(hashlib.sha256(prior).hexdigest(),baseline_hash)
- same(hashlib.sha256(current).hexdigest(),'9e369db30e5ec846a046be5ffbe3905b0bf8d860a0cb3d439bb0aa1c4d8285fe')
+ assembly_policy='9e369db30e5ec846a046be5ffbe3905b0bf8d860a0cb3d439bb0aa1c4d8285fe'
+ completion_policy='a7243eb26d42c92ca9f524ef2f18155b6478bb389b584b026951e92ee428ee3f'
+ actual=hashlib.sha256(current).hexdigest()
+ if actual==completion_policy:
+  same(hashlib.sha256(current[:7717]).hexdigest(),assembly_policy)
+ else:
+  same(actual,assembly_policy)
  assert current.startswith(prior) and len(current)>len(prior),'not the approved append'
 
 def check(root=ROOT,outputs=None):

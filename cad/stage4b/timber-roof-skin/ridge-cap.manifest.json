@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-RIDGE-CAP-D",
+  "revision": "W15-U2-T1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+    "tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+    "acceptance": "must_check_linked_PR"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "centerline X=0, package center Y=0, rafter crest datum Z=0. Assembly absolute Z as Wave14."
+  },
+  "files": {
+    "cad": {
+      "path": "ridge-cap.FCStd",
+      "sha256": "0dc2b0c889a78bcca7747513caacefad0f773e1400afd33ecbd90846894fbc69"
+    },
+    "step": {
+      "path": "ridge-cap.step",
+      "sha256": "8bd6aa387e151e35e02b0d70ee69498a131f463e19a1c38d3d570e1bc1c698e7"
+    },
+    "blender": {
+      "path": "ridge-cap.blend",
+      "sha256": "decb1fb25ebf424acfe3c6ad0f2a1b927e7f8e8aa386ed061151abe0cac80fcd"
+    },
+    "glb": {
+      "path": "ridge-cap.glb",
+      "sha256": "5a6d2dc834409358e2e661689ece3d917a3fbd048a1f1b8e31c3076caf09ab7b"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "RoofCap_Part",
+      "bounds_m": [
+        -0.1,
+        -1.2375,
+        -0.006,
+        0.1,
+        1.2375,
+        0.088
+      ],
+      "unit_id": "roof-trim"
+    }
+  ],
+  "comparison_only": false,
+  "validation": "see cover-native-report.json and per-asset mesh reports"
+}

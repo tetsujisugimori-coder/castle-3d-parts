@@ -1,0 +1,26 @@
+{
+  "revision": "D4200",
+  "basis": "D",
+  "unit": "mm",
+  "frame": "right-handed-Z-up",
+  "parts": {
+    "YAM-WEST-BOARD-4200": {
+      "stem":"west-gate-board-4200","node":"WestGateBoard4200","label":"閉じ側の調整板材（4,200 mm比較用・左右共通）",
+      "material":"木色（展示上の仮定）","bounds_mm":[0,0,0,70,130,2850],"color":[0.61,0.37,0.18,1],
+      "ports":{}
+    },
+    "YAM-WEST-RAIL-4200": {
+      "stem":"west-gate-rail-4200","node":"WestGateRail4200","label":"短縮横桟（4,200 mm比較用・上下左右共通）",
+      "material":"木色（展示上の仮定）","bounds_mm":[0,0,0,1650,170,150],"color":[0.49,0.28,0.13,1],
+      "ports":{}
+    },
+    "YAM-WEST-LINTEL-4200": {
+      "stem":"west-gate-lintel-4200","node":"WestGateLintel4200","label":"上部横架材（4,200 mm比較用）",
+      "material":"木色（展示上の仮定）","bounds_mm":[-2550,-195,0,2550,195,390],"color":[0.46,0.25,0.13,1],
+      "ports":{
+        "L-seat":{"point_m":[-2.1,0,0],"outward":[0,0,-1],"type":"west-gate-d2-lintel"},
+        "R-seat":{"point_m":[2.1,0,0],"outward":[0,0,-1],"type":"west-gate-d2-lintel"}
+      }
+    }
+  }
+}

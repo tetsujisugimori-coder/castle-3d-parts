@@ -1,0 +1,13 @@
+{
+  "policy_commit": "50750747fd30fb0884b38fa8492e94f89c86fd15",
+  "files": {
+    "AGENTS.md": {
+      "before_sha256": "9e369db30e5ec846a046be5ffbe3905b0bf8d860a0cb3d439bb0aa1c4d8285fe",
+      "after_sha256": "a7243eb26d42c92ca9f524ef2f18155b6478bb389b584b026951e92ee428ee3f"
+    },
+    "cad/stage2c/check.py": {
+      "before_sha256": "20a3b6498c822afb9398f0bf7446be834c7f5dac0f7350db0208672664efaff9",
+      "after_sha256": "b7992699ea60f7d827e6d1d8a1bfc56bebbe9e35e753477767b58352c67f697e"
+    }
+  }
+}

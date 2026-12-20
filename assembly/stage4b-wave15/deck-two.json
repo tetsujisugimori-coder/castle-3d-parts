@@ -1,0 +1,35 @@
+{
+  "basis": "D",
+  "catalog_commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-DECK-SLIDE-TWO-D",
+      "id": "Roof01",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        1.05,
+        6.72
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-DECK-SLIDE-TWO-D",
+      "id": "Roof02",
+      "pose": null,
+      "revision": "W15-U2-T1",
+      "translation_m": [
+        0,
+        1.05,
+        6.72
+      ],
+      "yaw_quarters": 2
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "5e4b1571181e89119229d998b486ff487173d680918106da73fffc369a5aed50"
+}

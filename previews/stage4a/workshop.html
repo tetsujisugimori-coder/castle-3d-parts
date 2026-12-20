@@ -11,6 +11,54 @@
 <body><main>
 <header><p class="eyebrow">CASTLE 3D PARTS · STAGE 4-A / 開発用</p><h1>城郭組立工房</h1><p>部品を選び、配置し、接続する。</p></header>
 <p class="note">試作D・参照模型。接続点の一致のみを検査します。史実、実物強度、全体干渉、連続運動、安全性、山中城への配置は未確認です。</p>
+<p id="free-placement-note">自由配置した組立の構造安全性は自動判定しません。</p>
+<section id="west-gate-compare" class="note" aria-labelledby="west-gate-compare-title" hidden>
+<h2 id="west-gate-compare-title">西木戸口：柱芯4,600 mm／4,200 mmの比較</h2>
+<p>4,200 mmは推定Cと比較するための設計値です。模型の固定姿勢であり、実物の強度や連続動作、現地適合を示すものではありません。</p>
+<p>工房では固定姿勢を読み込むと作業中の配置を置き換えます。必要な編集内容は先にv2 JSONとして保存してください。</p>
+<label for="west-gate-pose">模型・姿勢を選ぶ</label>
+<select id="west-gate-pose" data-edit disabled>
+  <optgroup label="比較模型（4,200 mm）">
+    <option value="closed">4,200 mm・閉鎖</option><option value="left">4,200 mm・左開放90°</option>
+    <option value="right">4,200 mm・右開放90°</option><option value="both">4,200 mm・両開放90°</option>
+  </optgroup>
+  <optgroup label="基準模型D1（4,600 mm）">
+    <option value="d1-closed">D1・閉鎖</option><option value="d1-left">D1・左開放90°</option>
+    <option value="d1-right">D1・右開放90°</option><option value="d1-both">D1・両開放90°</option>
+  </optgroup>
+  <optgroup label="新規部品">
+    <option value="board">4,200 mm用板材</option><option value="rail">4,200 mm用横桟</option>
+    <option value="lintel">4,200 mm用上部横架材</option>
+  </optgroup>
+</select>
+<button type="button" id="west-gate-load" data-edit disabled>比較模型を読み込む</button>
+<div class="buttons" aria-label="比較模型の視点">
+  <button type="button" data-view data-gate-camera="front" disabled>正面</button>
+  <button type="button" data-view data-gate-camera="side" disabled>側面</button>
+  <button type="button" data-view data-gate-camera="top" disabled>上面</button>
+  <button type="button" data-view data-gate-camera="oblique" disabled>斜視</button>
+</div>
+<p>表示：<strong id="west-gate-selection" aria-live="polite">比較模型は未選択</strong></p>
+</section>
+<section id="west-gate-siting" class="note" aria-labelledby="siting-title" hidden>
+<h2 id="siting-title">西木戸口：柱脚・整地・通路の設置比較</h2>
+<p>第8便の試作D。柱芯4,200 mmは推定Cとの比較寸法、4,600 mmは既存試作の寸法です。歴史的な設置高・構法は未確認です。</p>
+<div class="buttons">
+<label>柱芯 <select id="siting-span" data-edit disabled><option value="4200">4,200 mm</option><option value="4600">4,600 mm</option></select></label>
+<label>設置条件 <select id="siting-condition" data-edit disabled>
+<option value="A">平坦地への標準設置</option><option value="B">左右の支持高さを変更</option>
+<option value="C">局所整地</option><option value="D">局所整地＋階段</option><option value="E" selected>支持調整＋整地＋階段</option>
+</select></label>
+<label>扉の姿勢 <select id="siting-pose" data-edit disabled><option value="closed">閉鎖</option><option value="left">左だけ90°</option><option value="right">右だけ90°</option><option value="both">両側90°</option></select></label>
+<label>設置高さ <select id="siting-lift" data-edit disabled><option value="0">基準面</option><option value="100">+100 mm</option><option value="200">+200 mm</option></select></label>
+<button id="siting-load" type="button" data-edit disabled>設置比較を読み込む</button>
+</div>
+<div class="buttons" data-siting-edit>
+<label>交換側 <select id="siting-side" data-edit disabled><option value="L">左柱脚</option><option value="R">右柱脚</option></select></label>
+<label>支持高さ <select id="siting-height" data-edit disabled><option value="100">100 mm</option><option value="150" selected>150 mm</option><option value="200">200 mm</option></select></label>
+<button id="siting-exchange" type="button" disabled>柱脚支持を交換</button>
+</div>
+</section>
 <p id="status" role="status" aria-live="polite" data-state="loading">3Dモデルを準備中…</p>
 <div class="workspace">
 <section class="panel library" aria-labelledby="library-title">

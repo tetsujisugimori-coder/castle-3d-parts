@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "basis": "D",
+  "catalog_commit": "347137de2a9c844e27c412d1476cb881a643a828",
+  "instances": [
+    {
+      "id": "F01",
+      "definition_id": "PAL-U01",
+      "revision": "B0",
+      "pose": null,
+      "translation_m": [
+        -3.525,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "id": "G01",
+      "definition_id": "GATE-LOCK-01-UNLOCKED",
+      "revision": "stage3c-D-unlocked",
+      "pose": null,
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "id": "F02",
+      "definition_id": "PAL-U01",
+      "revision": "B0",
+      "pose": null,
+      "translation_m": [
+        3.525,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "connections": [
+    {
+      "a": {
+        "instance_id": "F01",
+        "port": "right"
+      },
+      "b": {
+        "instance_id": "G01",
+        "port": "left"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "G01",
+        "port": "right"
+      },
+      "b": {
+        "instance_id": "F02",
+        "port": "left"
+      }
+    }
+  ]
+}

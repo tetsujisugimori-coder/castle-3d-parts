@@ -105,10 +105,31 @@
         "pages_run": 46078977673
       },
       "stage4b_wave3_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "status": "RELEASED_TRIAL_CANDIDATE_D2",
         "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "4fc6e431457d5610b1cd256cdf8f8eee8596ff46",
+        "library_release_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+        "release_pull_request": 59,
+        "pages_run": 46254686085,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67"
+      },
+      "stage4b_wave8_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "YAM-WEST-GATE-SITING-D8",
+        "post_centres_options_mm": [4200, 4600],
+        "handoff": "docs/stage4b/west-gate-wave8.md",
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave7_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "YAM-WEST-GATE-COMPARISON-D4200",
+        "post_centres_mm": 4200,
+        "handoff": "docs/stage4b/west-gate-wave7.md",
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67",
         "adoption": "NOT_AUTHORIZED"
       }
     },
@@ -143,10 +164,31 @@
         "pages_run": 46078977673
       },
       "stage4b_wave3_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "status": "RELEASED_TRIAL_CANDIDATE_D2",
         "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "4fc6e431457d5610b1cd256cdf8f8eee8596ff46",
+        "library_release_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+        "release_pull_request": 59,
+        "pages_run": 46254686085,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67"
+      },
+      "stage4b_wave8_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "YAM-WEST-GATE-SITING-D8",
+        "post_centres_options_mm": [4200, 4600],
+        "handoff": "docs/stage4b/west-gate-wave8.md",
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave7_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "YAM-WEST-GATE-COMPARISON-D4200",
+        "post_centres_mm": 4200,
+        "handoff": "docs/stage4b/west-gate-wave7.md",
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67",
         "adoption": "NOT_AUTHORIZED"
       }
     },
@@ -219,7 +261,18 @@
       "historical_form": "UNKNOWN",
       "historical_dimensions": "UNKNOWN",
       "placement": "NOT_AUTHORIZED",
-      "note": "GATE-LOCK-01は試作D。実Solid安全性UNKNOWN。山中城での存在未確認。"
+      "note": "GATE-LOCK-01は試作D。実Solid安全性UNKNOWN。山中城での存在未確認。",
+      "stage4b_wave5_candidate": {
+        "status": "RELEASED_TRIAL_CANDIDATE_D",
+        "assembly_id": "PAL-GATE-LOCK-REFERENCE-D",
+        "handoff": "docs/stage4b/gate-lock-wave5.md",
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "533fcdde20d6e278c36cc78f86513c1daa062a74",
+        "library_release_commit": "25468a570f24f2bc0f11119332524d31e22f068c",
+        "release_pull_request": 65,
+        "pages_run": 46854500197,
+        "supply_issue": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/71"
+      }
     },
     {
       "id": "YAM-009",
@@ -235,7 +288,69 @@
       "historical_form": "UNKNOWN",
       "historical_dimensions": "UNKNOWN",
       "placement": "NOT_AUTHORIZED",
-      "note": "西櫓geometry=null、placementAllowed=false。建物形式・部材構成の調査候補に限る。"
+      "note": "西櫓geometry=null、placementAllowed=false。建物形式・部材構成の調査候補に限る。",
+      "stage4b_wave9_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "TIMBER-UNDERFLOOR-REFERENCE-D",
+        "handoff": "docs/stage4b/timber-underfloor-wave9.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/74",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave10_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "TIMBER-RESTRAINED-BAY-D",
+        "handoff": "docs/stage4b/timber-joist-restraint-wave10.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/76",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave11_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_id": "TIMBER-EDGE-BAY-D",
+        "handoff": "docs/stage4b/timber-edge-support-wave11.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/78",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave12_candidate": {
+        "status": "PREPARED_DRAFT_D0",
+        "assembly_ids": ["TIMBER-UPPER-BAY-D", "TIMBER-UPPER-TWO-BAY-D", "TIMBER-UPPER-STEP-D"],
+        "handoff": "docs/stage4b/timber-upper-frame-wave12.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/83",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave13_candidate": {
+        "status": "ISOLATED_DRAFT_REFERENCE_ONLY",
+        "dependency_pull_request": 84,
+        "dependency_head": "55bafd31420ccf3c20b266a43a3e92e8706705a0",
+        "dependency_tree": "d1f991e5c8a6dd8f6e9c391414d2977f168d51b0",
+        "handoff": "docs/stage4b/timber-roof-frame-wave13.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/85",
+        "official_supply": "NOT_AUTHORIZED",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave14_candidate": {
+        "status": "DRAFT_REFERENCE_ONLY",
+        "assembly_ids": ["TIMBER-RAFTER-BAY-D", "TIMBER-RAFTER-TWO-BAY-D", "TIMBER-RAFTER-SLOPE120-D"],
+        "baseline_commit": "878d1fe81cd2ddcbc668fe84e808a04a1f6d1b04",
+        "handoff": "docs/stage4b/timber-rafter-eave-wave14.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/87",
+        "official_supply": "NOT_AUTHORIZED",
+        "adoption": "NOT_AUTHORIZED"
+      },
+      "stage4b_wave15_candidate": {
+        "status": "ISOLATED_DRAFT_REFERENCE_ONLY",
+        "dependency_pull_request": 88,
+        "dependency_head": "e82be41822e1de68649460d29c07ac511ff0c978",
+        "dependency_tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+        "assembly_ids": [
+          "TIMBER-COVER-BAY-D",
+          "TIMBER-COVER-TWO-BAY-D",
+          "TIMBER-COVER-SLOPE120-D"
+        ],
+        "handoff": "docs/stage4b/timber-roof-skin-wave15.md",
+        "development_issue": "https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89",
+        "official_supply": "NOT_AUTHORIZED",
+        "adoption": "NOT_AUTHORIZED"
+      }
     },
     {
       "id": "YAM-010",

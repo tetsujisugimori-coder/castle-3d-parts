@@ -1,0 +1,179 @@
+{
+  "frame": "X,Y,Z, mm, Z up",
+  "pitch_z_per_x": 0.5,
+  "reference_boundary": "from rafter tops and their outer faces; gable overhang is not designed",
+  "trial_thickness_vertical_mm": 60,
+  "status": "reference_only",
+  "variants": {
+    "rafter-one": {
+      "E": {
+        "corners_mm": [
+          [
+            0,
+            -1087.5,
+            6720.0
+          ],
+          [
+            1590.0,
+            -1087.5,
+            5925.0
+          ],
+          [
+            1590.0,
+            1087.5,
+            5925.0
+          ],
+          [
+            0,
+            1087.5,
+            6720.0
+          ]
+        ],
+        "reference_skin_trial_contact_mm2": 933278.872,
+        "trial_volume_overlap_mm3": 0.0,
+        "actual_cover_supplied": false,
+        "yamanaka_pr83_old_proxy_overlap_mm3": 50085000.0
+      },
+      "W": {
+        "corners_mm": [
+          [
+            0,
+            -1087.5,
+            6720.0
+          ],
+          [
+            -1590.0,
+            -1087.5,
+            5925.0
+          ],
+          [
+            -1590.0,
+            1087.5,
+            5925.0
+          ],
+          [
+            0,
+            1087.5,
+            6720.0
+          ]
+        ],
+        "reference_skin_trial_contact_mm2": 933278.872,
+        "trial_volume_overlap_mm3": 0.0,
+        "actual_cover_supplied": false,
+        "yamanaka_pr83_old_proxy_overlap_mm3": 50085000.0
+      }
+    },
+    "rafter-two": {
+      "E": {
+        "corners_mm": [
+          [
+            0,
+            -1087.5,
+            6720.0
+          ],
+          [
+            1590.0,
+            -1087.5,
+            5925.0
+          ],
+          [
+            1590.0,
+            3187.5,
+            5925.0
+          ],
+          [
+            0,
+            3187.5,
+            6720.0
+          ]
+        ],
+        "reference_skin_trial_contact_mm2": 1733232.191,
+        "trial_volume_overlap_mm3": 0.0,
+        "actual_cover_supplied": false
+      },
+      "W": {
+        "corners_mm": [
+          [
+            0,
+            -1087.5,
+            6720.0
+          ],
+          [
+            -1590.0,
+            -1087.5,
+            5925.0
+          ],
+          [
+            -1590.0,
+            3187.5,
+            5925.0
+          ],
+          [
+            0,
+            3187.5,
+            6720.0
+          ]
+        ],
+        "reference_skin_trial_contact_mm2": 1733232.191,
+        "trial_volume_overlap_mm3": 0.0,
+        "actual_cover_supplied": false
+      }
+    },
+    "rafter-slope": {
+      "E": {
+        "corners_mm": [
+          [
+            0,
+            -1087.5,
+            6720.0
+          ],
+          [
+            1590.0,
+            -1087.5,
+            5925.0
+          ],
+          [
+            1590.0,
+            1087.5,
+            5925.0
+          ],
+          [
+            0,
+            1087.5,
+            6720.0
+          ]
+        ],
+        "reference_skin_trial_contact_mm2": 933278.872,
+        "trial_volume_overlap_mm3": 0.0,
+        "actual_cover_supplied": false
+      },
+      "W": {
+        "corners_mm": [
+          [
+            0,
+            -1087.5,
+            6720.0
+          ],
+          [
+            -1590.0,
+            -1087.5,
+            5925.0
+          ],
+          [
+            -1590.0,
+            1087.5,
+            5925.0
+          ],
+          [
+            0,
+            1087.5,
+            6720.0
+          ]
+        ],
+        "reference_skin_trial_contact_mm2": 933278.872,
+        "trial_volume_overlap_mm3": 0.0,
+        "actual_cover_supplied": false
+      }
+    }
+  }
+}

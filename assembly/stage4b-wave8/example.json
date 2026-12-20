@@ -1,0 +1,558 @@
+{
+  "basis": "D",
+  "catalog_commit": "0779dbe3e3658d9c6899c43957f01ef4f8a538f8",
+  "connections": [
+    {
+      "a": {
+        "instance_id": "L-post",
+        "port": "mount-0"
+      },
+      "b": {
+        "instance_id": "L-bearing-0",
+        "port": "post"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "L-bearing-0",
+        "port": "axis"
+      },
+      "b": {
+        "instance_id": "L-pin-0",
+        "port": "axis"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "L-post",
+        "port": "mount-1"
+      },
+      "b": {
+        "instance_id": "L-bearing-1",
+        "port": "post"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "L-bearing-1",
+        "port": "axis"
+      },
+      "b": {
+        "instance_id": "L-pin-1",
+        "port": "axis"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "R-post",
+        "port": "mount-0"
+      },
+      "b": {
+        "instance_id": "R-bearing-0",
+        "port": "post"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "R-bearing-0",
+        "port": "axis"
+      },
+      "b": {
+        "instance_id": "R-pin-0",
+        "port": "axis"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "R-post",
+        "port": "mount-1"
+      },
+      "b": {
+        "instance_id": "R-bearing-1",
+        "port": "post"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "R-bearing-1",
+        "port": "axis"
+      },
+      "b": {
+        "instance_id": "R-pin-1",
+        "port": "axis"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "L-base",
+        "port": "top"
+      },
+      "b": {
+        "instance_id": "L-foot",
+        "port": "bottom"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "L-foot",
+        "port": "top"
+      },
+      "b": {
+        "instance_id": "L-post",
+        "port": "d2-bottom"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "L-post",
+        "port": "d2-top"
+      },
+      "b": {
+        "instance_id": "lintel",
+        "port": "L-seat"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "R-base",
+        "port": "top"
+      },
+      "b": {
+        "instance_id": "R-foot",
+        "port": "bottom"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "R-foot",
+        "port": "top"
+      },
+      "b": {
+        "instance_id": "R-post",
+        "port": "d2-bottom"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "R-post",
+        "port": "d2-top"
+      },
+      "b": {
+        "instance_id": "lintel",
+        "port": "R-seat"
+      }
+    },
+    {
+      "a": {
+        "instance_id": "landing",
+        "port": "near"
+      },
+      "b": {
+        "instance_id": "stairs",
+        "port": "top"
+      }
+    }
+  ],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "YAM-WEST-POST",
+      "id": "L-post",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        -2.1,
+        0.2,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "L-B01",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        -1.605,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "L-B02",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        -1.315,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "L-B03",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        -1.025,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "L-B04",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        -0.735,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "L-B05",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        -0.445,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-BOARD-4200",
+      "id": "L-B06",
+      "pose": null,
+      "revision": "D4200",
+      "translation_m": [
+        -0.155,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-RAIL-4200",
+      "id": "L-R01",
+      "pose": null,
+      "revision": "D4200",
+      "translation_m": [
+        -1.67,
+        0.13,
+        0.42
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-RAIL-4200",
+      "id": "L-R02",
+      "pose": null,
+      "revision": "D4200",
+      "translation_m": [
+        -1.67,
+        0.13,
+        2.12
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-BEARING",
+      "id": "L-bearing-0",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        -1.8,
+        0.2,
+        0.4
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-PIVOT",
+      "id": "L-pin-0",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        -1.8,
+        0.2,
+        0.4
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-BEARING",
+      "id": "L-bearing-1",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        -1.8,
+        0.2,
+        2.1
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-PIVOT",
+      "id": "L-pin-1",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        -1.8,
+        0.2,
+        2.1
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-FOOT-100",
+      "id": "L-foot",
+      "pose": null,
+      "revision": "D8",
+      "translation_m": [
+        -2.1,
+        0.2,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-BASE",
+      "id": "L-base",
+      "pose": null,
+      "revision": "D2",
+      "translation_m": [
+        -2.1,
+        0.2,
+        -0.1
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-POST",
+      "id": "R-post",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        2.1,
+        0.2,
+        0
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "R-B01",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        1.335,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "R-B02",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        1.045,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "R-B03",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0.755,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "R-B04",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0.465,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LEFT-BOARD",
+      "id": "R-B05",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0.175,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-BOARD-4200",
+      "id": "R-B06",
+      "pose": null,
+      "revision": "D4200",
+      "translation_m": [
+        0.085,
+        0,
+        0.02
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-RAIL-4200",
+      "id": "R-R01",
+      "pose": null,
+      "revision": "D4200",
+      "translation_m": [
+        0.02,
+        0.13,
+        0.42
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-RAIL-4200",
+      "id": "R-R02",
+      "pose": null,
+      "revision": "D4200",
+      "translation_m": [
+        0.02,
+        0.13,
+        2.12
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-BEARING",
+      "id": "R-bearing-0",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        1.8,
+        0.2,
+        0.4
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "YAM-WEST-PIVOT",
+      "id": "R-pin-0",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        1.8,
+        0.2,
+        0.4
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "YAM-WEST-BEARING",
+      "id": "R-bearing-1",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        1.8,
+        0.2,
+        2.1
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "YAM-WEST-PIVOT",
+      "id": "R-pin-1",
+      "pose": null,
+      "revision": "D1",
+      "translation_m": [
+        1.8,
+        0.2,
+        2.1
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "YAM-WEST-FOOT-200",
+      "id": "R-foot",
+      "pose": null,
+      "revision": "D8",
+      "translation_m": [
+        2.1,
+        0.2,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-BASE",
+      "id": "R-base",
+      "pose": null,
+      "revision": "D2",
+      "translation_m": [
+        2.1,
+        0.2,
+        -0.2
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LINTEL-4200",
+      "id": "lintel",
+      "pose": null,
+      "revision": "D4200",
+      "translation_m": [
+        0,
+        0.2,
+        3
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-LANDING",
+      "id": "landing",
+      "pose": null,
+      "revision": "D8",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "YAM-WEST-STAIR",
+      "id": "stairs",
+      "pose": null,
+      "revision": "D8",
+      "translation_m": [
+        0,
+        -0.8,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "0f1bfdb958b46d44487a0c0bcfd68a045d8e09094e01d5203b1d755f8064d18d"
+}

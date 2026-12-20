@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-BOARDS-SLIDE-TWO-D",
+  "revision": "W15-U2-T1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+    "tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+    "acceptance": "must_check_linked_PR"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "centerline X=0, package center Y=0, rafter crest datum Z=0. Assembly absolute Z as Wave14."
+  },
+  "files": {
+    "cad": {
+      "path": "boards-slide-two.FCStd",
+      "sha256": "1203ba664a361486eedbc63f796158c61923b5fcb60d1d5276bc726b39d874c7"
+    },
+    "step": {
+      "path": "boards-slide-two.step",
+      "sha256": "fd433ab5c5b80caed74f349f3abe6b72f4076c14becf5339a35abe12e4b26310"
+    },
+    "blender": {
+      "path": "boards-slide-two.blend",
+      "sha256": "d9b1a14e621d11dea4f532691d0cbe0c59faf37b014882d9d9eb8218766fca1e"
+    },
+    "glb": {
+      "path": "boards-slide-two.glb",
+      "sha256": "eaa302f2ea772b130aa850015096ecba9fdbb2465d07bb54872dad503a66e834"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "CoverBoards_Part",
+      "bounds_m": [
+        0.0,
+        -2.2875,
+        -0.771,
+        1.59,
+        2.2875,
+        0.044
+      ],
+      "unit_id": "roof-cover"
+    }
+  ],
+  "comparison_only": false,
+  "validation": "see cover-native-report.json and per-asset mesh reports"
+}

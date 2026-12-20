@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-ROOF-PURLIN-TWO-D",
+  "revision": "R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-upper-frame/upper-one.FCStd",
+    "sha256": "12ee85fd3df60a47e277a5ff6e0241e3b82660fbe4b6507466892a8e25ceae2a",
+    "commit": "55bafd31420ccf3c20b266a43a3e92e8706705a0",
+    "tree": "d1f991e5c8a6dd8f6e9c391414d2977f168d51b0"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "glb": "(X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "XY centre, Z bottom"
+  },
+  "files": {
+    "cad": {
+      "path": "roof-purlin-two.FCStd",
+      "sha256": "13c617fabf6ac27b24d4ca4bd70421098144491a046fbd623843358a8c3a2a7b"
+    },
+    "step": {
+      "path": "roof-purlin-two.step",
+      "sha256": "c5b493a3d77f9b05c83fb357269308569396053d074ff97c85ff0872b329b9af"
+    },
+    "blender": {
+      "path": "roof-purlin-two.blend",
+      "sha256": "b0ed105dcb9323344a1c7b8fc41c2510b1d8db42dea7ee4d01c142b3ecb50ccc"
+    },
+    "glb": {
+      "path": "roof-purlin-two.glb",
+      "sha256": "77c9d390318c6fa3a6f7524b1da223bf69a772a4645c2f50ca57161d1c25982f"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "RoofPart",
+      "bounds_m": [
+        -0.06,
+        -2.19,
+        0.0,
+        0.06,
+        2.19,
+        0.15
+      ],
+      "unit_id": "roof"
+    }
+  ]
+}

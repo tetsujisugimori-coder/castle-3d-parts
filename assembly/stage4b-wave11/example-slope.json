@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "cf6df620650a4d24d0727f5f9d215f384b76a3c4",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-EDGE-STEP-D",
+      "id": "Underfloor01",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "499cae79d0911cce5bcdea076ce9ec8bc725a9d44610fe65bdbec7ca5f3c0bae"
+}

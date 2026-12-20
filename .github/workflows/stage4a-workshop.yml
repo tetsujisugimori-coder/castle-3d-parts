@@ -4,6 +4,35 @@ on:
     paths:
       - '.github/workflows/stage4a-workshop.yml'
       - 'assembly/stage4a/**'
+      - 'assembly/stage4b-wave9/**'
+      - 'cad/stage4b/timber-underfloor/**'
+      - 'scripts/stage4b/wave9/**'
+      - 'tests/stage4b-wave9.test.mjs'
+      - 'assembly/stage4b-wave10/**'
+      - 'cad/stage4b/timber-joist-restraint/**'
+      - 'scripts/stage4b/wave10/**'
+      - 'tests/stage4b-wave10.test.mjs'
+      - 'assembly/stage4b-wave11/**'
+      - 'cad/stage4b/timber-edge-support/**'
+      - 'scripts/stage4b/wave11/**'
+      - 'scripts/build-stage4b-site.mjs'
+      - 'tests/stage4b-wave11*.test.mjs'
+      - 'assembly/stage4b-wave12/**'
+      - 'cad/stage4b/timber-upper-frame/**'
+      - 'scripts/stage4b/wave12/**'
+      - 'tests/stage4b-wave12*.test.mjs'
+      - 'assembly/stage4b-wave13/**'
+      - 'cad/stage4b/timber-roof-frame/**'
+      - 'scripts/stage4b/wave13/**'
+      - 'tests/stage4b-wave13*.test.mjs'
+      - 'assembly/stage4b-wave14/**'
+      - 'cad/stage4b/timber-rafter-eave/**'
+      - 'scripts/stage4b/wave14/**'
+      - 'tests/stage4b-wave14*.test.mjs'
+      - 'assembly/stage4b-wave15/**'
+      - 'cad/stage4b/timber-roof-skin/**'
+      - 'scripts/stage4b/wave15-web/**'
+      - 'tests/stage4b-wave15*.test.mjs'
       - 'previews/stage4a/**'
       - 'scripts/stage4a-workshop-browser.mjs'
       - 'scripts/stage4a-pages-check.mjs'
@@ -83,6 +112,55 @@ jobs:
           export THREE_ROOT="$DEPS_DIR/node_modules/three"
           node scripts/stage4a-workshop-browser.mjs 2>&1 | tee "$STAGE4A_OUT/browser.log"
           node --input-type=module -e 'import fs from "node:fs"; const r=JSON.parse(fs.readFileSync(process.env.STAGE4A_OUT+"/results.json","utf8")); if(r.head!==process.env.EXPECTED_HEAD || r.scope!=="Pages dist at project prefix" || r.expected!==12 || r.rows.length!==12 || r.fatal || r.rows.some(x=>x.status!=="PASS" || x.engine!==process.env.STAGE4A_ENGINE)) process.exit(1); console.log(JSON.stringify(r,null,2));'
+      - name: Check Wave 9 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave9.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave9-unit.log"
+          node scripts/stage4b/wave9/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave9-browser.log"
+      - name: Check Wave 10 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave10.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave10-unit.log"
+          node scripts/stage4b/wave10/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave10-browser.log"
+      - name: Check Wave 11 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave11*.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave11-unit.log"
+          node scripts/stage4b/wave11/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave11-browser.log"
+      - name: Check Wave 12 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave12*.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave12-unit.log"
+          node scripts/stage4b/wave12/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave12-browser.log"
+      - name: Check Wave 13 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave13*.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave13-unit.log"
+          node scripts/stage4b/wave13/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave13-browser.log"
+      - name: Check Wave 14 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave14*.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave14-unit.log"
+          node scripts/stage4b/wave14/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave14-browser.log"
+      - name: Check Wave 15 source contracts and browser scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PW_MODULE="$DEPS_DIR/node_modules/playwright/index.mjs" THREE_ROOT="$DEPS_DIR/node_modules/three"
+          node --test tests/stage4b-wave15*.test.mjs 2>&1 | tee "$STAGE4A_OUT/wave15-unit.log"
+          node scripts/stage4b/wave15-web/browser.mjs 2>&1 | tee "$STAGE4A_OUT/wave15-browser.log"
       - name: Record final evidence inventory
         if: always()
         shell: bash

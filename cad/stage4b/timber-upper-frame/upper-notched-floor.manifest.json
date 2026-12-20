@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-UPPER-NOTCHED-FLOOR-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-edge-support/edge-one.FCStd",
+    "sha256": "cbc68613cf218e1c270f8c6878e1140fca34d43800ece9d61f6a63b0f4198bf0",
+    "commit": "56cc298aa228458c2fdb74bc6763eba816d84d2a",
+    "tree": "591239927be7f5f63acff489b4838bb2f883f344"
+  },
+  "files": {
+    "cad": {
+      "path": "upper-notched-floor.FCStd",
+      "sha256": "e476af1816771b5b506c5377a428c31c8e7db0e665ed7815901fd88e67ed49d6"
+    },
+    "step": {
+      "path": "upper-notched-floor.step",
+      "sha256": "3f593fd6e6e195918be3e27d817fb4bd41090e0a727c399ea45155699c1a948d"
+    },
+    "blender": {
+      "path": "upper-notched-floor.blend",
+      "sha256": "40f8d0d0b72a95bd47979680cd43cde9369ffe19a5c20eb68eaa3cc91de8b531"
+    },
+    "glb": {
+      "path": "upper-notched-floor.glb",
+      "sha256": "24ab4e912c08fdfecaa23fbea1cd8328d4c11860f067593f1b78f3ba8859fb4b"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Floor_Notched",
+      "bounds_m": [
+        -1.2,
+        -0.15,
+        0.0,
+        1.2,
+        0.15,
+        0.06
+      ]
+    }
+  ]
+}

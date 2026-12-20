@@ -7,7 +7,7 @@
 3. **後続**：需要と根拠を照合後、右門扉、門柱、門全体、城別採用に分けて判断する。今便に含めない。開閉、荷重、連続運動は別研究。西櫓等の他需要は未配置・未採用のまま扱う。
 4. **役割と受入**：歴史体験側は優先順位、部品ライブラリは根拠・正本・版・組立技術試験、山中城側は城内での採用・配置・公開。Draft提出→CI→独立レビュー→必要な証拠保全→明示承認の順とし、限定受入だけで公開や採用を進めない。
 
-Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4b/west-gate-wave2.md)。山中城での試験導入は別判断。第3便候補は基礎・支持と上部構造の設計単位で、史料上確認できない点を最初に切り分ける。
+Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4b/west-gate-wave2.md)。山中城での試験導入は別判断。第3便の設計・公開・供給記録は下節を参照。
 
 ## 2026-12-01：Stage 4-B 第4便の限定受入・公開・供給
 
@@ -26,3 +26,47 @@ Stage 4-B 第2便の提出候補は [西木戸口の左右の門（D1）](stage4
 ### Stage 4-B 第3便：柱脚支持と上部横架材
 
 [#58](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/58)。建築組立単位の試作D2としてD1の4,600mmを維持し、左右の柱脚台・仮基礎・上部横架材を追加する。推定Cの4,200mmとは別構成、現地適合・実物安全性・仕口の史料根拠は未確定。有限角度と連続区間のCAD検証、工房・展示の受入、独立レビューと証拠保全を分離する。[設計・引継ぎ仕様](stage4b/west-gate-wave3.md)。
+
+## 2026-11-29：Stage 4-B 第3便の限定受入・公開・供給
+
+- [PR #59](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/59) で柱芯4,600 mmのD2参考設計を限定受入。対象HEAD `4fc6e431457d5610b1cd256cdf8f8eee8596ff46`、mainマージ／公開コミット `c2f2ed8f5170d372208d739276eb0bca4d5c110a`、共通tree `a1a81970fda151a06a2748c540d9a1339b826bfb`。[Pages run 46254686085](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46254686085) 成功。[公開展示室](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave3/exhibit/)・[公開工房](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave3/workshop/)。
+- [需要台帳](../assembly/stage4a/yamanaka-demand.json) の YAM-004/005 はライブラリ公開済みの試験導入候補。[山中城 Issue #67](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67) に固定版・座標系・原本とハッシュを供給済み。山中城での採用・配置は未承認。
+- 山中城側の次の検証は、柱芯4,600 mmのD2と柱芯4,200 mmの推定Cを比較し、軸変換・門柱位置・地形との接地・視点・表示性能を確認するオフライン試験。単純な両側200 mmの内寄せでは閉鎖時に横桟が名目360 mm重なるため、4,200 mm版は門扉幅と横架材・接続点を含めた別設計が必要。
+- WebKit専用APTの混在検知P3は現行ジョブ条件で非阻害のままOPEN。史実寸法・実物の強度・実地での接地・実機Safariは未確認。[最終レビュー](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/59#pullrequestreview-6102558816)。
+
+## 2026-12-02：Stage 4-B 第5便の限定受入・公開
+
+- [Issue #64](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/64)・[PR #65](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/65)。閂・案内・受け・戸当たりを再利用した `PAL-GATE-LOCK-REFERENCE-D` を4固定姿勢の参考組立として限定受入。固定HEAD `533fcdde20d6e278c36cc78f86513c1daa062a74`、公開コミット `25468a570f24f2bc0f11119332524d31e22f068c`。[main検証](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46854500191)・[Pages公開](https://github.com/tetsujisugimori-coder/castle-3d-parts/actions/runs/46854500197) 成功。
+- [公開展示室](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave5/exhibit/)と[公開工房](https://tetsujisugimori-coder.github.io/castle-3d-parts/stage4b/wave5/workshop/)をEdgeで確認。4姿勢、固定中の開扉拒否、開放中の閂挿入拒否、相互移動を確認済み。
+- [需要台帳](../assembly/stage4a/yamanaka-demand.json)のYAM-008をオフライン試験導入候補として記録。[山中城への供給記録](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/71)。採用・配置は `NOT_AUTHORIZED`。実機Safari、連続運動、実Solidの厳密保証、実物強度、現地・史実適合は今回の受入範囲外。
+
+### Stage 4-B 第7便：4,200 mmの水平比較
+
+[Issue #69](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/69)。D1（4,600 mm）と、D2の支持接続を生かして別設計した4,200 mmの参考組立を、[山中城 #67](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67)のオフライン比較へ試験供給する。[仕様・再現手順](stage4b/west-gate-wave7.md)。第6便とは分離。4,200 mmは史実寸法ではなく、採用・本番配置は未承認。第8便候補は左右柱の実効支持高・通過域の地表根拠が山中城で照合された後の、支持高さ違いの比較用アダプタ。根拠が得られない場合は設計・制作を未決とする。
+
+
+### Stage 4-B 第9便：西櫓を想定した床下架構
+
+YAM-009の参考組立。第6便の17部材に、下から根太を受ける梁と中央支持柱を追加。二間の重複排除と高低差を別比較する。 [設計と供給候補](stage4b/timber-underfloor-wave9.md)。西櫓の史実寸法・位置・上部構造・山中城での採用は別判定。
+
+### Stage 4-B 第10便：床組の根太と回転拘束
+
+[Issue #76](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/76)。YAM-009の第9便を対照とし、根太は原寸再利用、中央受け梁だけ肩付きに派生した参考架構を比較。[設計と供給候補](stage4b/timber-joist-restraint-wave10.md)。剛体・指定変位の範囲で横滑りとねじれの拘束を検査し、浮上や実物強度は別判定。山中城への正式供給・採用は未承認。
+
+### 櫓の参考模型：完成優先でつなぐ暫定順序
+
+旧節の「正式供給未承認」は当時の履歴。第10便は [山中城 #72](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/72#issuecomment-7392756456) に公開固定版 `cf6df620650a4d24d0727f5f9d215f384b76a3c4` の正式供給票を記録済み。史実・現地採用・設置位置は別。
+
+|順序|出口の目安|
+|---|---|
+|第11便|[#78](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/78)：外周支持・根太端、床組を一区切りとし上部柱の座標・荷重経路を引き継ぐ。|
+|第12便|[#83](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/83)：[上部柱・横梁・桁と開口床板](stage4b/timber-upper-frame-wave12.md)。|
+|第13便|[#85](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/85)：[参考小屋組](stage4b/timber-roof-frame-wave13.md)。第12・13便とも公開・山中城へ正式供給済み。|
+|第14便|[#87](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/87)：[垂木・軒側支持](stage4b/timber-rafter-eave-wave14.md)。正式供給前の参考模型。|
+|第15便|[#89](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89)：[野地・交換用板葺・棟・けらば](stage4b/timber-roof-skin-wave15.md)。第14便固定版からの隔離試作。|
+|第16便候補|壁・窓・開口部。割付後に通し柱・筋交い・貫の比較を再開。|
+|第17便候補|建具・内部構成。|
+|第18便候補|西櫓全体の参考組立・接続と配置の整合性。|
+|完成後|詳細仕口、内部空間、施工技術と新資料に基づく派生型の研究・改良。|
+
+便番号は暫定。未解決事項は①上部架構制作を妨げる重大な問題、②暫定仕様で対応する問題、③完成後の詳細研究に分ける。歴史や強度のUNKNOWNは記録し、暫定採用と実物保証を混同しない。第12便以降の着手、Draft解除、マージ・公開をここで承認したものではない。

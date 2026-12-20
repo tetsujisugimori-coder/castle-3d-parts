@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-UNDERFLOOR-GIRDER-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-bay/timber-floor-bay.FCStd",
+    "sha256": "71391c73428d1b65dfe0a55ff0bedf77ac3edde2288d74e78b57dc1b4ba0cf59"
+  },
+  "files": {
+    "cad": {
+      "path": "underfloor-girder.FCStd",
+      "sha256": "81167e76a4378468ef80378f2b4630d4bfdbbbfb07840049a5c6626c1d03bed9"
+    },
+    "step": {
+      "path": "underfloor-girder.step",
+      "sha256": "0d0892d98caa3599d9c978ef09ee3e4aebf11a4d460fd714f7bc014d34e97e3e"
+    },
+    "blender": {
+      "path": "underfloor-girder.blend",
+      "sha256": "26e9ee26768fe9623f02ccf9861d4e3bdcce3618b144a970282e6f8524c8e500"
+    },
+    "glb": {
+      "path": "underfloor-girder.glb",
+      "sha256": "96d02f3f2e42bc83161104ba0639079723482c9385b87d6f84779b140d97e93a"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Girder_C",
+      "bounds_m": [
+        0,
+        0,
+        0,
+        2.1,
+        0.22,
+        0.24
+      ]
+    }
+  ]
+}

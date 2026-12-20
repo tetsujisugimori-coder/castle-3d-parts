@@ -1,0 +1,40 @@
+{
+  "id": "TIMBER-FLOOR-BAY-REFERENCE-D",
+  "revision": "D0",
+  "demand": "YAM-009",
+  "basis": "D",
+  "placement": "NOT_AUTHORIZED",
+  "historical_form": "UNKNOWN",
+  "historical_dimensions": "UNKNOWN",
+  "unit": "mm",
+  "frame": "right-handed-Z-up",
+  "post_source": {
+    "path": "cad/stage4b/west-gate-wave2/west-gate-post.FCStd",
+    "sha256": "d28b0e328cc6f5761842208008047793c362096be8daebd68861beec87d9aa2d"
+  },
+  "types": {
+    "post": {"size": [300, 300, 3000], "anchor": [-150, -150, 0]},
+    "beam": {"size": [2400, 300, 240]},
+    "joist": {"size": [140, 1800, 180]},
+    "floorboard": {"size": [2400, 300, 60]}
+  },
+  "instances": [
+    {"id":"Post_SW", "type":"post", "at":[-1050,-1050,0]},
+    {"id":"Post_SE", "type":"post", "at":[1050,-1050,0]},
+    {"id":"Post_NW", "type":"post", "at":[-1050,1050,0]},
+    {"id":"Post_NE", "type":"post", "at":[1050,1050,0]},
+    {"id":"Beam_S", "type":"beam", "at":[-1200,-1200,3000]},
+    {"id":"Beam_N", "type":"beam", "at":[-1200,900,3000]},
+    {"id":"Joist_W", "type":"joist", "at":[-970,-900,3060]},
+    {"id":"Joist_C", "type":"joist", "at":[-70,-900,3060]},
+    {"id":"Joist_E", "type":"joist", "at":[830,-900,3060]},
+    {"id":"Floor_01", "type":"floorboard", "at":[-1200,-1200,3240]},
+    {"id":"Floor_02", "type":"floorboard", "at":[-1200,-900,3240]},
+    {"id":"Floor_03", "type":"floorboard", "at":[-1200,-600,3240]},
+    {"id":"Floor_04", "type":"floorboard", "at":[-1200,-300,3240]},
+    {"id":"Floor_05", "type":"floorboard", "at":[-1200,0,3240]},
+    {"id":"Floor_06", "type":"floorboard", "at":[-1200,300,3240]},
+    {"id":"Floor_07", "type":"floorboard", "at":[-1200,600,3240]},
+    {"id":"Floor_08", "type":"floorboard", "at":[-1200,900,3240]}
+  ]
+}
