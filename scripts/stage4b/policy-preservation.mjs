@@ -29,6 +29,24 @@ export function priorPolicyBytes(path,current,read){
  assert.equal(e.before_sha256,fixed.before,'unexpected predecessor fingerprint');
  assert.equal(e.after_sha256,fixed.after,'unexpected approved replacement fingerprint');
  const currentHash=h(current);
+ const aggregate=Object.hasOwn(approvedAggregate.files,path)&&approvedAggregate.files[path];
+ if(aggregate && currentHash===aggregate.after_sha256){
+  const receipt=read("evidence/stage4b/policy-migration/pr73-aggregate-policy.json");
+  assert.deepEqual(receipt,Buffer.from(JSON.stringify(approvedAggregate,null,2)+"\n"),'aggregate receipt bytes not pinned');
+  for(const [p,e] of Object.entries(approvedAggregate.files)){
+   assert.equal(h(p===path?current:read(p)),e.after_sha256,'aggregate paired current not pinned');
+   assert.equal(h(read(e.previous)),e.before_sha256,'aggregate paired archive not pinned');
+  }
+  const preceding=read(aggregate.previous);
+  assert.equal(h(preceding),aggregate.before_sha256,'aggregate predecessor not pinned');
+  if(path==='AGENTS.md'){
+   assert(current.length>preceding.length&&current.subarray(0,preceding.length).equals(preceding),'aggregate policy must be append-only');
+   assert.equal(h(current.subarray(preceding.length)),approvedAggregate.policy_append_sha256,'aggregate append not pinned');
+  }
+  const original=priorPolicyBytes(path,preceding,read);
+  assert(original,'aggregate predecessor must be previously approved');
+  return original;
+ }
  const structural=Object.hasOwn(approvedStructural.files,path)&&approvedStructural.files[path];
  if(structural && currentHash===structural.after_sha256){
   const receipt=read("evidence/stage4b/policy-migration/pr96-structural-policy.json");
@@ -75,6 +93,31 @@ const approvedStructural={
       "previous": "evidence/stage4b/policy-migration/stage2c-check-pr81.py.txt",
       "before_sha256": "b7992699ea60f7d827e6d1d8a1bfc56bebbe9e35e753477767b58352c67f697e",
       "after_sha256": "07e95ba8d225dccd42df60bef221e0619225974d5f7f0d9f783bb65c47311612"
+    }
+  }
+};
+
+const approvedAggregate={
+  "predecessor_head": "c7c31d32a4364460fea07395b45d310b4e0bf023",
+  "source_pr_heads": {
+    "45": "0db6e62c63df863447dc28f8f8ec3e7d818d9110",
+    "73": "7fccf8fe3aa8c1d6687964d9c295daef98b2a93b"
+  },
+  "policy_append_sha256": "0487822a30fe212fb761aa0c339f6e5dc8cc4b6644f46efe16a88bf7da28fbdb",
+  "original_section_sha256": {
+    "45": "39e1236a61f0f92647162bca9c95c18dfbe712a8de0b5572db8ed1d416e56804",
+    "73": "b731d52fc3813f1512750ecb79a53cc5a0fe74cc992d5af5db4313a9aa5a5117"
+  },
+  "files": {
+    "AGENTS.md": {
+      "previous": "evidence/stage4b/policy-migration/AGENTS-pr96.md.txt",
+      "before_sha256": "7dfef3c32d4919c3ef2b2ed7d8f43b48c19c5f77d04903ce2b789968da559695",
+      "after_sha256": "946d7d6245f8fdcea599db05b2739791f0eb6639b24e8cd5c03ca18d99f25f16"
+    },
+    "cad/stage2c/check.py": {
+      "previous": "evidence/stage4b/policy-migration/stage2c-check-pr96.py.txt",
+      "before_sha256": "07e95ba8d225dccd42df60bef221e0619225974d5f7f0d9f783bb65c47311612",
+      "after_sha256": "ad2398f065a880cc31b654e3e5c616707040915ae2bd0a90aa6a59a6a70d2514"
     }
   }
 };
