@@ -29,6 +29,18 @@ export function priorPolicyBytes(path,current,read){
  assert.equal(e.before_sha256,fixed.before,'unexpected predecessor fingerprint');
  assert.equal(e.after_sha256,fixed.after,'unexpected approved replacement fingerprint');
  const currentHash=h(current);
+ const structural=Object.hasOwn(approvedStructural.files,path)&&approvedStructural.files[path];
+ if(structural && currentHash===structural.after_sha256){
+  const receipt=read("evidence/stage4b/policy-migration/pr96-structural-policy.json");
+  assert.deepEqual(receipt,Buffer.from(JSON.stringify(approvedStructural,null,2)+"\n"),'structure-policy receipt bytes not pinned');
+  assert.equal(h(read("docs/structural-design-principles.md")),approvedStructural.policy_document_sha256,'structure-policy document not pinned');
+  const preceding=read(structural.previous);
+  assert.equal(h(preceding),structural.before_sha256,'structure-policy predecessor not pinned');
+  if(path==='AGENTS.md') assert(current.length>preceding.length&&current.subarray(0,preceding.length).equals(preceding),'structure policy must be append-only');
+  const original=priorPolicyBytes(path,preceding,read);
+  assert(original,'structure-policy predecessor must be previously approved');
+  return original;
+ }
  const completion=Object.hasOwn(completionHashes,path)&&currentHash===completionHashes[path];
  if(currentHash!==fixed.after&&!completion)return null;
  if(completion){
@@ -48,3 +60,21 @@ export function priorPolicyBytes(path,current,read){
  }
  return prior;
 }
+
+const approvedStructural={
+  "approved_policy_head": "baa870d908381d52d697b2a0b6132165ecc6cde0",
+  "approved_policy_issue": 95,
+  "policy_document_sha256": "81d343cf70fcc2c9a8d3d4179871e203c5dbb5dcb715cf8335cd3806d1e0a3b1",
+  "files": {
+    "AGENTS.md": {
+      "previous": "evidence/stage4b/policy-migration/AGENTS-pr81.md.txt",
+      "before_sha256": "a7243eb26d42c92ca9f524ef2f18155b6478bb389b584b026951e92ee428ee3f",
+      "after_sha256": "7dfef3c32d4919c3ef2b2ed7d8f43b48c19c5f77d04903ce2b789968da559695"
+    },
+    "cad/stage2c/check.py": {
+      "previous": "evidence/stage4b/policy-migration/stage2c-check-pr81.py.txt",
+      "before_sha256": "b7992699ea60f7d827e6d1d8a1bfc56bebbe9e35e753477767b58352c67f697e",
+      "after_sha256": "07e95ba8d225dccd42df60bef221e0619225974d5f7f0d9f783bb65c47311612"
+    }
+  }
+};
