@@ -23,7 +23,7 @@ ns=runpy.run_path(str(p/'cad/stage2c/check.py'))
 prior=(p/'evidence/stage4b/policy-migration/AGENTS.md.txt').read_bytes()
 ns['validate_policy_append'](prior,(d/'AGENTS.md').read_bytes(),hashlib.sha256(prior).hexdigest(),d)
 `;
-const copy=()=>new Map(fixtures.map(p=>[p,readFileSync(join(repo,p))]));
+const copy=()=>new Map(fixtures.map(p=>[p,readFileSync(join(repo,p===current?prefix+'AGENTS-pr96.md.txt':p===checker?prefix+'stage2c-check-pr96.py.txt':p))]));
 const editReceipt=(files,fn)=>{const r=JSON.parse(files.get(receipt));fn(r);files.set(receipt,Buffer.from(JSON.stringify(r)))};
 const altered=(files,p)=>files.set(p,Buffer.concat([files.get(p),Buffer.from('\n')]));
 const cases=[

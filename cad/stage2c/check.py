@@ -36,7 +36,7 @@ def strict_object(pairs):
   out[k]=v
  return out
 
-def validate_structural_receipt(root,current,actual,completion_policy):
+def validate_structural_receipt(root,current,actual,completion_policy,checker_path="cad/stage2c/check.py"):
  migration='evidence/stage4b/policy-migration/'
  archive_agents=migration+'AGENTS-pr81.md.txt'
  archive_checker=migration+'stage2c-check-pr81.py.txt'
@@ -48,7 +48,7 @@ def validate_structural_receipt(root,current,actual,completion_policy):
   'policy_document_sha256':document_hash,
   'files':{
    'AGENTS.md':{'previous':archive_agents,'before_sha256':completion_policy,'after_sha256':actual},
-   'cad/stage2c/check.py':{'previous':archive_checker,'before_sha256':checker_before,'after_sha256':h(Path(__file__))},
+   'cad/stage2c/check.py':{'previous':archive_checker,'before_sha256':checker_before,'after_sha256':'07e95ba8d225dccd42df60bef221e0619225974d5f7f0d9f783bb65c47311612'},
   },
  }
  received=(root/(migration+'pr96-structural-policy.json')).read_bytes()
@@ -56,20 +56,38 @@ def validate_structural_receipt(root,current,actual,completion_policy):
  same(received,(json.dumps(expected,ensure_ascii=False,indent=2)+'\n').encode('utf8'))
  same(h(root/'docs/structural-design-principles.md'),document_hash)
  same(h(root/archive_checker),checker_before)
- same(h(root/'cad/stage2c/check.py'),expected['files']['cad/stage2c/check.py']['after_sha256'])
+ same(h(root/checker_path),expected['files']['cad/stage2c/check.py']['after_sha256'])
  preceding=(root/archive_agents).read_bytes()
  same(hashlib.sha256(preceding).hexdigest(),completion_policy)
  assert len(current)>len(preceding) and current.startswith(preceding),'not the approved structural append'
  return preceding
 
-def validate_policy_append(prior,current,baseline_hash,root=ROOT):
+def validate_aggregate_receipt(root,current):
+ expected={'predecessor_head': 'c7c31d32a4364460fea07395b45d310b4e0bf023', 'source_pr_heads': {'45': '0db6e62c63df863447dc28f8f8ec3e7d818d9110', '73': '7fccf8fe3aa8c1d6687964d9c295daef98b2a93b'}, 'policy_append_sha256': '0487822a30fe212fb761aa0c339f6e5dc8cc4b6644f46efe16a88bf7da28fbdb', 'original_section_sha256': {'45': '39e1236a61f0f92647162bca9c95c18dfbe712a8de0b5572db8ed1d416e56804', '73': 'b731d52fc3813f1512750ecb79a53cc5a0fe74cc992d5af5db4313a9aa5a5117'}}
+ expected['files']={'AGENTS.md':{'previous':'evidence/stage4b/policy-migration/AGENTS-pr96.md.txt','before_sha256':'7dfef3c32d4919c3ef2b2ed7d8f43b48c19c5f77d04903ce2b789968da559695','after_sha256':'946d7d6245f8fdcea599db05b2739791f0eb6639b24e8cd5c03ca18d99f25f16'},'cad/stage2c/check.py':{'previous':'evidence/stage4b/policy-migration/stage2c-check-pr96.py.txt','before_sha256':'07e95ba8d225dccd42df60bef221e0619225974d5f7f0d9f783bb65c47311612','after_sha256':h(Path(__file__))}}
+ received=(root/'evidence/stage4b/policy-migration/pr73-aggregate-policy.json').read_bytes()
+ same(json.loads(received,object_pairs_hook=strict_object),expected)
+ same(received,(json.dumps(expected,ensure_ascii=False,indent=2)+'\n').encode('utf8'))
+ preceding=(root/'evidence/stage4b/policy-migration/AGENTS-pr96.md.txt').read_bytes()
+ same(hashlib.sha256(preceding).hexdigest(),'7dfef3c32d4919c3ef2b2ed7d8f43b48c19c5f77d04903ce2b789968da559695')
+ same(h(root/'evidence/stage4b/policy-migration/stage2c-check-pr96.py.txt'),'07e95ba8d225dccd42df60bef221e0619225974d5f7f0d9f783bb65c47311612')
+ same(h(root/'cad/stage2c/check.py'),expected['files']['cad/stage2c/check.py']['after_sha256'])
+ assert current.startswith(preceding) and len(current)>len(preceding),'not the approved aggregate append'
+ same(hashlib.sha256(current[len(preceding):]).hexdigest(),expected['policy_append_sha256'])
+ return preceding
+
+def validate_policy_append(prior,current,baseline_hash,root=ROOT,checker_path='cad/stage2c/check.py'):
  # Both approved policy revisions and the historical prefix have fixed hashes.
  same(hashlib.sha256(prior).hexdigest(),baseline_hash)
  assembly_policy='9e369db30e5ec846a046be5ffbe3905b0bf8d860a0cb3d439bb0aa1c4d8285fe'
  completion_policy='a7243eb26d42c92ca9f524ef2f18155b6478bb389b584b026951e92ee428ee3f'
  actual=hashlib.sha256(current).hexdigest()
+ if actual=='946d7d6245f8fdcea599db05b2739791f0eb6639b24e8cd5c03ca18d99f25f16':
+  preceding=validate_aggregate_receipt(root,current)
+  validate_policy_append(prior,preceding,baseline_hash,root,'evidence/stage4b/policy-migration/stage2c-check-pr96.py.txt')
+  return
  if actual=='7dfef3c32d4919c3ef2b2ed7d8f43b48c19c5f77d04903ce2b789968da559695':
-  preceding=validate_structural_receipt(root,current,actual,completion_policy)
+  preceding=validate_structural_receipt(root,current,actual,completion_policy,checker_path)
   validate_policy_append(prior,preceding,baseline_hash,root)
   return
  if actual==completion_policy:
