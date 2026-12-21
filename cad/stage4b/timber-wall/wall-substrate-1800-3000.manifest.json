@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-WALL-SUBSTRATE-1800-3000-D",
+  "revision": "W16-W1-B1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+    "tree": "1083fca313c022a44be1774faff0ae3fd6754a31",
+    "acceptance": "Wave15 integrated, user site adoption separate"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "local strip centre, exterior plane Y=0, lower datum Z=0; world coordinates for reference assemblies"
+  },
+  "files": {
+    "cad": {
+      "path": "wall-substrate-1800-3000.FCStd",
+      "sha256": "3e69c619c5c13846fd54e7520435b8d4464a4a879b77777704202a3dcfb18016"
+    },
+    "step": {
+      "path": "wall-substrate-1800-3000.step",
+      "sha256": "f80b186e02b836d0ab5722d96a8d3932db09c17580bb8eb505a60d5d3a9ebf49"
+    },
+    "blender": {
+      "path": "wall-substrate-1800-3000.blend",
+      "sha256": "d0137d3bc33404af0839edc3f3abf0c7c2c021ac5e4a66f754f6f1f535bb3be2"
+    },
+    "glb": {
+      "path": "wall-substrate-1800-3000.glb",
+      "sha256": "ffa06931c99b254ed1eed8449a9cb8e831ff3afc3949a68bc7db0e654de8bfcd"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Part_001",
+      "bounds_m": [
+        -0.9,
+        0.024,
+        0.0,
+        0.9,
+        0.072,
+        3.0
+      ],
+      "unit_id": "wall-substrate"
+    }
+  ],
+  "validation": "wall-native-report.json and per-file mesh report",
+  "interface": "wall-interface.json; placements.json",
+  "display": {
+    "color_factors_linear_rgba": {
+      "substrate": [
+        0.550000011920929,
+        0.30000001192092896,
+        0.1289999932050705,
+        1
+      ]
+    },
+    "roughness_nominal": 0.82,
+    "no_external_texture": true
+  },
+  "support": {
+    "reference_only": true,
+    "description": "board mating face local Y=24; lower and side bearing faces supplied by the frame at each placement",
+    "points": "see placements.json and wall-interface.json"
+  },
+  "dimensions_mm": {
+    "Part_001": [
+      1800.0,
+      48.0,
+      3000.0
+    ]
+  }
+}

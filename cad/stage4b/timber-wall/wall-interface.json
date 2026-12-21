@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "status": "参考模型・史実／実物安全未確定",
+  "variants": {
+    "one": {
+      "openings": [
+        {
+          "id": "E_1_L2",
+          "kind": "win",
+          "side": "E",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            1140.0,
+            0.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 1,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            1067.0,
+            -325.0,
+            4250.0,
+            1141.0,
+            325.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "W_1_L2",
+          "kind": "win",
+          "side": "W",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            -1140.0,
+            0.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 3,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            -1141.0000000000002,
+            -325.0,
+            4250.0,
+            -1067.0,
+            325.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "S_1_L1",
+          "kind": "door",
+          "side": "S",
+          "floor": 1,
+          "clear_width_mm": 840,
+          "clear_height_mm": 1900,
+          "sill_z_mm": 0,
+          "head_z_mm": 1900,
+          "wall_plane_origin_mm": [
+            0.0,
+            -1140.0,
+            0.0
+          ],
+          "rotation_quarters_z": 0,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 930,
+          "rough_opening_height_mm": 1945,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            -420.0,
+            -1141.0,
+            0.0,
+            420.0,
+            -1067.0,
+            1900.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -420.0,
+                72
+              ],
+              [
+                420.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 840,
+            "inward_clearance_target_mm": 900,
+            "slide_local_u_range_mm": [
+              -1260.0,
+              1260.0
+            ],
+            "motion_checked": false
+          }
+        }
+      ],
+      "ladder_aperture_candidate": {
+        "status": "volume probe only: floor not opened, ladder/clearance/guard not approved",
+        "bbox_mm": [
+          300.0,
+          250.0,
+          2820.0,
+          700.0,
+          780.0,
+          3300.0
+        ],
+        "floor_derivation_needed": {
+          "Floor_05": 1200000.0,
+          "Floor_06": 7200000.0,
+          "Floor_07": 4320000.0
+        },
+        "foot_to_deck_mm": 3300,
+        "headroom": {
+          "lower_bottom_of_occupied_floor_mm": 3240,
+          "lower_crossbeam_soffit_mm": 3000,
+          "upper_transverse_beam_soffit_mm": 5400,
+          "roof_varies_with_X": true
+        }
+      }
+    },
+    "two": {
+      "openings": [
+        {
+          "id": "E_1_L2",
+          "kind": "win",
+          "side": "E",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            1140.0,
+            0.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 1,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            1067.0,
+            -325.0,
+            4250.0,
+            1141.0,
+            325.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "W_1_L2",
+          "kind": "win",
+          "side": "W",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            -1140.0,
+            0.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 3,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            -1141.0000000000002,
+            -325.0,
+            4250.0,
+            -1067.0,
+            325.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "E_2_L2",
+          "kind": "win",
+          "side": "E",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            1140.0,
+            2100.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 1,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            1067.0,
+            1775.0,
+            4250.0,
+            1141.0,
+            2425.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "W_2_L2",
+          "kind": "win",
+          "side": "W",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            -1140.0,
+            2100.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 3,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            -1141.0000000000002,
+            1775.0,
+            4250.0,
+            -1067.0,
+            2425.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "S_1_L1",
+          "kind": "door",
+          "side": "S",
+          "floor": 1,
+          "clear_width_mm": 840,
+          "clear_height_mm": 1900,
+          "sill_z_mm": 0,
+          "head_z_mm": 1900,
+          "wall_plane_origin_mm": [
+            0.0,
+            -1140.0,
+            0.0
+          ],
+          "rotation_quarters_z": 0,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 930,
+          "rough_opening_height_mm": 1945,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            -420.0,
+            -1141.0,
+            0.0,
+            420.0,
+            -1067.0,
+            1900.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -420.0,
+                72
+              ],
+              [
+                420.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 840,
+            "inward_clearance_target_mm": 900,
+            "slide_local_u_range_mm": [
+              -1260.0,
+              1260.0
+            ],
+            "motion_checked": false
+          }
+        }
+      ],
+      "ladder_aperture_candidate": {
+        "status": "volume probe only: floor not opened, ladder/clearance/guard not approved",
+        "bbox_mm": [
+          300.0,
+          250.0,
+          2820.0,
+          700.0,
+          780.0,
+          3300.0
+        ],
+        "floor_derivation_needed": {
+          "Floor_05_A": 1200000.0,
+          "Floor_06_A": 7200000.0,
+          "Floor_07_A": 4320000.0
+        },
+        "foot_to_deck_mm": 3300,
+        "headroom": {
+          "lower_bottom_of_occupied_floor_mm": 3240,
+          "lower_crossbeam_soffit_mm": 3000,
+          "upper_transverse_beam_soffit_mm": 5400,
+          "roof_varies_with_X": true
+        }
+      }
+    },
+    "slope": {
+      "openings": [
+        {
+          "id": "E_1_L2",
+          "kind": "win",
+          "side": "E",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            1140.0,
+            0.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 1,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            1067.0,
+            -325.0,
+            4250.0,
+            1141.0,
+            325.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "W_1_L2",
+          "kind": "win",
+          "side": "W",
+          "floor": 2,
+          "clear_width_mm": 650,
+          "clear_height_mm": 520,
+          "sill_z_mm": 4250,
+          "head_z_mm": 4770,
+          "wall_plane_origin_mm": [
+            -1140.0,
+            0.0,
+            4250.0
+          ],
+          "rotation_quarters_z": 3,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 740,
+          "rough_opening_height_mm": 610,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            -1141.0000000000002,
+            -325.0,
+            4250.0,
+            -1067.0,
+            325.0,
+            4770.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -325.0,
+                72
+              ],
+              [
+                325.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 650,
+            "inward_clearance_target_mm": 710,
+            "slide_local_u_range_mm": [
+              -975.0,
+              975.0
+            ],
+            "motion_checked": false
+          }
+        },
+        {
+          "id": "S_1_L1",
+          "kind": "door",
+          "side": "S",
+          "floor": 1,
+          "clear_width_mm": 840,
+          "clear_height_mm": 1900,
+          "sill_z_mm": 0,
+          "head_z_mm": 1900,
+          "wall_plane_origin_mm": [
+            0.0,
+            -1140.0,
+            0.0
+          ],
+          "rotation_quarters_z": 0,
+          "mount_depth_mm": 72,
+          "rough_opening_width_mm": 930,
+          "rough_opening_height_mm": 1945,
+          "no_leaf_this_wave": true,
+          "clear_bbox_mm": [
+            -420.0,
+            -1141.0,
+            0.0,
+            420.0,
+            -1067.0,
+            1900.0
+          ],
+          "wall_local_frame": {
+            "u": "width toward positive local X",
+            "v": "depth inward (+local Y)",
+            "w": "height (+Z)"
+          },
+          "next_wave_candidates": {
+            "mount_plane_v_mm": 72,
+            "pivot_local_u_v_mm": [
+              [
+                -420.0,
+                72
+              ],
+              [
+                420.0,
+                72
+              ]
+            ],
+            "swing_radius_mm": 840,
+            "inward_clearance_target_mm": 900,
+            "slide_local_u_range_mm": [
+              -1260.0,
+              1260.0
+            ],
+            "motion_checked": false
+          }
+        }
+      ],
+      "ladder_aperture_candidate": {
+        "status": "volume probe only: floor not opened, ladder/clearance/guard not approved",
+        "bbox_mm": [
+          300.0,
+          250.0,
+          2820.0,
+          700.0,
+          780.0,
+          3300.0
+        ],
+        "floor_derivation_needed": {
+          "Floor_05": 1200000.0,
+          "Floor_06": 7200000.0,
+          "Floor_07": 4320000.0
+        },
+        "foot_to_deck_mm": 3300,
+        "headroom": {
+          "lower_bottom_of_occupied_floor_mm": 3240,
+          "lower_crossbeam_soffit_mm": 3000,
+          "upper_transverse_beam_soffit_mm": 5400,
+          "roof_varies_with_X": true
+        }
+      }
+    }
+  },
+  "frames": {
+    "cad": "Z-up mm",
+    "workshop": "Z-up m",
+    "glb": "(X,Z,-Y)/1000"
+  },
+  "lower_datum_mm": 0,
+  "lower_deck_exists": false,
+  "upper_finished_floor_mm": 3300,
+  "upper_beam_low_mm": 5400,
+  "side_wall_girder_bottom_mm": 5600,
+  "upper_underside_height_by_plane_mm": "Z=6720-0.5*abs(X), less 100 at rafters",
+  "door_candidate": "south generic, rotate/adapt only after terrain and access study",
+  "stairs_candidate": "No demonstrated stair; survey floor partitions and beam slots; avoid x±900/0 axes and y at frame rows. No cutting of fixed floor authorised."
+}

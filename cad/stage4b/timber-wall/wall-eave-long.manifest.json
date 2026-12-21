@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-WALL-EAVE-LONG-D",
+  "revision": "W16-W1-B1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+    "tree": "1083fca313c022a44be1774faff0ae3fd6754a31",
+    "acceptance": "Wave15 integrated, user site adoption separate"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "local strip centre, exterior plane Y=0, lower datum Z=0; world coordinates for reference assemblies"
+  },
+  "files": {
+    "cad": {
+      "path": "wall-eave-long.FCStd",
+      "sha256": "81723be4711909d71dca5850b9515f62a26419fbaa7042fedccb1e7fe623589e"
+    },
+    "step": {
+      "path": "wall-eave-long.step",
+      "sha256": "d73d9bb51393e6bc56fc623d8375b650834b6233037a10ea77e5be522e4c02c0"
+    },
+    "blender": {
+      "path": "wall-eave-long.blend",
+      "sha256": "96c9f04d7f5ca109cf162513a883770542addaca80e8b0dbd59d8de862b7aedf"
+    },
+    "glb": {
+      "path": "wall-eave-long.glb",
+      "sha256": "3d05296ada6841acf84e982c33ca5995102bf54f86ccce9f43cc28f65558df61"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Part_001",
+      "bounds_m": [
+        -2.19,
+        -4.547473508864641e-16,
+        0.0,
+        2.19,
+        0.024,
+        0.382
+      ],
+      "unit_id": "wall-finish"
+    }
+  ],
+  "validation": "wall-native-report.json and per-file mesh report",
+  "interface": "wall-interface.json; placements.json",
+  "display": {
+    "color_factors_linear_rgba": {
+      "board": [
+        0.3799999952316284,
+        0.20000000298023224,
+        0.10400000214576721,
+        1
+      ]
+    },
+    "roughness_nominal": 0.82,
+    "no_external_texture": true
+  },
+  "support": {
+    "reference_only": true,
+    "description": "exterior Y=0, mating substrate nominal Y=24; closure bands use measured beams at their sides/supports",
+    "points": "see placements.json and wall-interface.json"
+  },
+  "dimensions_mm": {
+    "Part_001": [
+      4380.0,
+      24.0,
+      382.0
+    ]
+  }
+}

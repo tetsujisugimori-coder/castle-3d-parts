@@ -1,0 +1,35 @@
+{
+  "basis": "D",
+  "catalog_commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-WALL-GABLE-SKIN-D",
+      "id": "Wall001",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        -1.14,
+        5.98
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-WALL-GABLE-SKIN-D",
+      "id": "Wall002",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        1.14,
+        5.98
+      ],
+      "yaw_quarters": 2
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "b47dd6bface8fbdf571b3ed8d3da95cc35852fb20017387e6ed3c81e64ad8ad0"
+}

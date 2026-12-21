@@ -1,0 +1,179 @@
+{
+  "basis": "D",
+  "catalog_commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1800-3000-D",
+      "id": "Wall001",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        1.14,
+        0,
+        0
+      ],
+      "yaw_quarters": 1
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1920-2300-D",
+      "id": "Wall002",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        1.14,
+        0,
+        3.3
+      ],
+      "yaw_quarters": 1
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1800-3000-D",
+      "id": "Wall003",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        -1.14,
+        0,
+        0
+      ],
+      "yaw_quarters": 3
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1920-2300-D",
+      "id": "Wall004",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        -1.14,
+        0,
+        3.3
+      ],
+      "yaw_quarters": 3
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1800-3000-D",
+      "id": "Wall005",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        1.14,
+        2.1,
+        0
+      ],
+      "yaw_quarters": 1
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1920-2300-D",
+      "id": "Wall006",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        1.14,
+        2.1,
+        3.3
+      ],
+      "yaw_quarters": 1
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1800-3000-D",
+      "id": "Wall007",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        -1.14,
+        2.1,
+        0
+      ],
+      "yaw_quarters": 3
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1920-2300-D",
+      "id": "Wall008",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        -1.14,
+        2.1,
+        3.3
+      ],
+      "yaw_quarters": 3
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1800-3000-ENTRY-D",
+      "id": "Wall009",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        -1.14,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1920-2100-D",
+      "id": "Wall010",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        -1.14,
+        3.3
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-WALL-GABLE-RAIL-D",
+      "id": "Wall011",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        -1.14,
+        5.98
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1800-3000-D",
+      "id": "Wall012",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        3.24,
+        0
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "TIMBER-WALL-SUBSTRATE-1920-2100-D",
+      "id": "Wall013",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        3.24,
+        3.3
+      ],
+      "yaw_quarters": 2
+    },
+    {
+      "definition_id": "TIMBER-WALL-GABLE-RAIL-D",
+      "id": "Wall014",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        3.24,
+        5.98
+      ],
+      "yaw_quarters": 2
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "b47dd6bface8fbdf571b3ed8d3da95cc35852fb20017387e6ed3c81e64ad8ad0"
+}

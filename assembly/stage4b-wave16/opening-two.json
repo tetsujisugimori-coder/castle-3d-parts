@@ -1,0 +1,71 @@
+{
+  "basis": "D",
+  "catalog_commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-WALL-FRAME-WIN-D",
+      "id": "Wall001",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        1.14,
+        0,
+        3.3
+      ],
+      "yaw_quarters": 1
+    },
+    {
+      "definition_id": "TIMBER-WALL-FRAME-WIN-D",
+      "id": "Wall002",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        -1.14,
+        0,
+        3.3
+      ],
+      "yaw_quarters": 3
+    },
+    {
+      "definition_id": "TIMBER-WALL-FRAME-WIN-D",
+      "id": "Wall003",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        1.14,
+        2.1,
+        3.3
+      ],
+      "yaw_quarters": 1
+    },
+    {
+      "definition_id": "TIMBER-WALL-FRAME-WIN-D",
+      "id": "Wall004",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        -1.14,
+        2.1,
+        3.3
+      ],
+      "yaw_quarters": 3
+    },
+    {
+      "definition_id": "TIMBER-WALL-FRAME-DOOR-D",
+      "id": "Wall005",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        -1.14,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "b47dd6bface8fbdf571b3ed8d3da95cc35852fb20017387e6ed3c81e64ad8ad0"
+}
