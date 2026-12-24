@@ -1,0 +1,56 @@
+{
+  "A": {
+    "parts": 42,
+    "allPairs": 861,
+    "CADCommonCandidates": 0,
+    "exactSupportFacePairs": 64,
+    "minAreaMm2": 9499.999999999998,
+    "stepCADSignaturesSame": true,
+    "deck": [
+      7600.0,
+      1200.0,
+      0.0
+    ],
+    "floatBurialStopFaults": 4,
+    "sha256": [
+      "216aa1e7a3dc646730fb1abeab3f89c538f42bb5850f66f84b5f363b7a2322b1",
+      "3d04612077102e3671f834b164da1c0fd3cfc2fc83eb36075a00ae7dec78ba5a"
+    ]
+  },
+  "B": {
+    "parts": 83,
+    "allPairs": 3403,
+    "CADCommonCandidates": 0,
+    "exactSupportFacePairs": 142,
+    "minAreaMm2": 9499.999999999998,
+    "stepCADSignaturesSame": true,
+    "deck": [
+      19630.0,
+      1450.0,
+      0.0
+    ],
+    "floatBurialStopFaults": 4,
+    "sha256": [
+      "f3b2336e07100d6e30f29d45ef2076985ce4d6806687dd646047e0f96f61751e",
+      "1d93348cc64d613e01d7dfbda04462dd96beb1068022bb36a1e7fbe42fad9cb9"
+    ]
+  },
+  "C": {
+    "parts": 82,
+    "allPairs": 3321,
+    "CADCommonCandidates": 0,
+    "exactSupportFacePairs": 136,
+    "minAreaMm2": 9499.999999999998,
+    "stepCADSignaturesSame": true,
+    "deck": [
+      18130.0,
+      1550.0,
+      0.0
+    ],
+    "floatBurialStopFaults": 4,
+    "sha256": [
+      "2febe33e6ed247f4e4714c8e625a68394146ac472481d057b32b8ecc46cceb76",
+      "60ad7beef40d8697c83a7f69288451ed0eeb0e91a64a85d4545f0162e35c3e5e"
+    ]
+  }
+}
