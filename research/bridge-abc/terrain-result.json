@@ -1,0 +1,223 @@
+{
+  "A": {
+    "stationStartM": 0,
+    "stationEndM": 7.6,
+    "floorElevationM": 580.56075,
+    "endStepsM": [
+      1.114688,
+      0.699783
+    ],
+    "bases": [
+      {
+        "part": "S000",
+        "points": 36,
+        "bottomToDemM": [
+          0.882977,
+          1.019086
+        ]
+      },
+      {
+        "part": "S001",
+        "points": 36,
+        "bottomToDemM": [
+          0.832016,
+          0.953151
+        ]
+      },
+      {
+        "part": "S010",
+        "points": 36,
+        "bottomToDemM": [
+          0.381142,
+          0.415975
+        ]
+      },
+      {
+        "part": "S011",
+        "points": 36,
+        "bottomToDemM": [
+          0.473326,
+          0.511705
+        ]
+      }
+    ],
+    "girders": [
+      {
+        "part": "G0",
+        "points": 612,
+        "bottomToDemM": [
+          0.536847,
+          1.540327
+        ]
+      },
+      {
+        "part": "G1",
+        "points": 612,
+        "bottomToDemM": [
+          0.598107,
+          1.434002
+        ]
+      }
+    ],
+    "route": "NOT FIT: no wood-to-terrain route",
+    "classification": "Numerical reference, not historic or field surveyed"
+  },
+  "B": {
+    "stationStartM": 0,
+    "stationEndM": 19.63,
+    "floorElevationM": 581.31036,
+    "endStepsM": [
+      1.864298,
+      1.883543
+    ],
+    "bases": [
+      {
+        "part": "S000",
+        "points": 42,
+        "bottomToDemM": [
+          1.636415,
+          1.776831
+        ]
+      },
+      {
+        "part": "S001",
+        "points": 42,
+        "bottomToDemM": [
+          1.577595,
+          1.703619
+        ]
+      },
+      {
+        "part": "S010",
+        "points": 42,
+        "bottomToDemM": [
+          1.065596,
+          1.088404
+        ]
+      },
+      {
+        "part": "S011",
+        "points": 42,
+        "bottomToDemM": [
+          0.901367,
+          1.016038
+        ]
+      },
+      {
+        "part": "S020",
+        "points": 42,
+        "bottomToDemM": [
+          1.628726,
+          1.63259
+        ]
+      },
+      {
+        "part": "S021",
+        "points": 42,
+        "bottomToDemM": [
+          1.620176,
+          1.627185
+        ]
+      }
+    ],
+    "girders": [
+      {
+        "part": "G0",
+        "points": 1576,
+        "bottomToDemM": [
+          1.028157,
+          2.305495
+        ]
+      },
+      {
+        "part": "G1",
+        "points": 1576,
+        "bottomToDemM": [
+          0.612824,
+          2.173132
+        ]
+      }
+    ],
+    "route": "NOT FIT: no wood-to-terrain route",
+    "classification": "Numerical reference, not historic or field surveyed"
+  },
+  "C": {
+    "stationStartM": 0.65,
+    "stationEndM": 18.779999999999998,
+    "floorElevationM": 581.32496,
+    "endStepsM": [
+      2.104751,
+      1.887993
+    ],
+    "bases": [
+      {
+        "part": "E000",
+        "points": 100,
+        "bottomToDemM": [
+          1.699208,
+          1.878759
+        ]
+      },
+      {
+        "part": "E001",
+        "points": 100,
+        "bottomToDemM": [
+          1.650652,
+          1.85797
+        ]
+      },
+      {
+        "part": "S010",
+        "points": 42,
+        "bottomToDemM": [
+          1.083996,
+          1.10236
+        ]
+      },
+      {
+        "part": "S011",
+        "points": 42,
+        "bottomToDemM": [
+          0.929181,
+          1.034867
+        ]
+      },
+      {
+        "part": "E020",
+        "points": 100,
+        "bottomToDemM": [
+          1.45718,
+          1.475372
+        ]
+      },
+      {
+        "part": "E021",
+        "points": 100,
+        "bottomToDemM": [
+          1.466817,
+          1.482402
+        ]
+      }
+    ],
+    "girders": [
+      {
+        "part": "G0",
+        "points": 1820,
+        "bottomToDemM": [
+          1.053838,
+          2.3219
+        ]
+      },
+      {
+        "part": "G1",
+        "points": 1820,
+        "bottomToDemM": [
+          0.616076,
+          2.188628
+        ]
+      }
+    ],
+    "route": "NOT FIT: no wood-to-terrain route",
+    "classification": "Numerical reference, not historic or field surveyed"
+  }
+}

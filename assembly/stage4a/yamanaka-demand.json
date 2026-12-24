@@ -105,11 +105,16 @@
         "pages_run": 46078977673
       },
       "stage4b_wave3_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "status": "RELEASED_TRIAL_CANDIDATE_D2",
         "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "4fc6e431457d5610b1cd256cdf8f8eee8596ff46",
+        "library_release_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+        "release_pull_request": 59,
+        "pages_run": 46254686085,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67"
       },
       "stage4b_wave8_candidate": {
         "status": "DRAFT_REFERENCE_ONLY",
@@ -159,11 +164,16 @@
         "pages_run": 46078977673
       },
       "stage4b_wave3_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY_D2",
+        "status": "RELEASED_TRIAL_CANDIDATE_D2",
         "assembly_id": "YAM-WEST-GATE-SUPPORT-D2",
         "definition_ids": ["YAM-WEST-FOOT", "YAM-WEST-BASE", "YAM-WEST-LINTEL"],
         "handoff": "docs/stage4b/west-gate-wave3.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "4fc6e431457d5610b1cd256cdf8f8eee8596ff46",
+        "library_release_commit": "c2f2ed8f5170d372208d739276eb0bca4d5c110a",
+        "release_pull_request": 59,
+        "pages_run": 46254686085,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/67"
       },
       "stage4b_wave8_candidate": {
         "status": "DRAFT_REFERENCE_ONLY",
@@ -198,10 +208,15 @@
       "placement": "NOT_AUTHORIZED",
       "note": "PAL-ASSEMBLY B0 U01。B1/B2を混同せず、採用版は城側で固定。",
       "stage4b_wave4_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY",
+        "status": "RELEASED_TRIAL_CANDIDATE",
         "assembly_id": "PAL-GATE-REFERENCE-D",
         "handoff": "docs/stage4b/wooden-defence-wave4.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "619cfa2f5eda8ce98cb2deb089bed504326882cc",
+        "library_release_commit": "347137de2a9c844e27c412d1476cb881a643a828",
+        "release_pull_request": 62,
+        "pages_run": 46448081176,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/69"
       }
     },
     {
@@ -220,10 +235,15 @@
       "placement": "NOT_AUTHORIZED",
       "note": "GATE-SIMPLE-01 B0姿勢と既存監査の接続を再利用。西木戸口模型への自動置換禁止。",
       "stage4b_wave4_candidate": {
-        "status": "DRAFT_REFERENCE_ONLY",
+        "status": "RELEASED_TRIAL_CANDIDATE",
         "assembly_id": "PAL-GATE-REFERENCE-D",
         "handoff": "docs/stage4b/wooden-defence-wave4.md",
-        "adoption": "NOT_AUTHORIZED"
+        "adoption": "NOT_AUTHORIZED",
+        "accepted_commit": "619cfa2f5eda8ce98cb2deb089bed504326882cc",
+        "library_release_commit": "347137de2a9c844e27c412d1476cb881a643a828",
+        "release_pull_request": 62,
+        "pages_run": 46448081176,
+        "trial_supply_url": "https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/69"
       }
     },
     {
