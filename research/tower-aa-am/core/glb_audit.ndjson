@@ -1,0 +1,6 @@
+{"file": "tower-full.glb", "nodes": 174, "vertices": 55320, "worst_extent_difference_mm": 0.0018565177917935216}
+{"file": "tower-detail.glb", "nodes": 45, "vertices": 34308, "worst_extent_difference_mm": 0.0018565177917935216}
+{"file": "tower-section.glb", "nodes": 156, "vertices": 50136, "worst_extent_difference_mm": 0.0018565177917935216}
+{"file": "Bridge-A.glb", "nodes": 42, "vertices": 1512, "worst_extent_difference_mm": 0.00023408369634125847}
+{"file": "Bridge-B.glb", "nodes": 83, "vertices": 2988, "worst_extent_difference_mm": 0.0009207889961544424}
+{"file": "Bridge-C.glb", "nodes": 82, "vertices": 2952, "worst_extent_difference_mm": 0.0008392333984375}
