@@ -16,8 +16,28 @@ const completionHashes={
 const exactAgentsAppend = Buffer.from("\n## 開発・提出の基本単位（2026-11-27 JST・所有者方針）\n\n- Stage 4-B 以降の原則は、単体部品1点ではなく、左門扉・柵ユニットなど建築上意味のある**組立単位**で開発・提出すること。単体試作と個別の作業・妥当性検証は引き続き可能。\n- 同形状部品は一つの原本・型式を参照し、配置・姿勢・個数は組立側で管理する。提供時は版、固定コミット、ハッシュ、座標系、根拠、未確定事項を明記する。\n- [開発ロードマップ](docs/development-roadmap.md)を参照。展示室の部品観察と設計工房を維持し、城別採用、歴史的確証、構造安全性、本番公開は組立の技術的受入と別判断とする。\n",'utf8');
 const h=b=>createHash('sha256').update(b).digest('hex');
 
-/** Preserve exactly the prior three code/policy files, never an arbitrary alternative. */
+const ciEvidenceCurrent = {
+  "scripts/design-evidence.mjs": "d7a7eebf102b3731889ee1df2123c219695674cf6c6a19aca9debfa5c73a4fad",
+  "scripts/verification-evidence.mjs": "f20c4156405f1296e59af08d00930c91a76b60aec0b1e8e99dd684fa8e8b977b",
+  "cad/stage2c/check.py": "2fd1b0d0c71b97897f7bee7ea453010d9f039a43d8ab72822d8499d96e038a68"
+};
+
+function ciEvidencePrevious(path, current, read) {
+ if(!Object.hasOwn(ciEvidenceCurrent,path)||h(current)!==ciEvidenceCurrent[path])return null;
+ const raw = read('evidence/stage4b/policy-migration/pr113-ci-evidence.json');
+ assert.equal(h(raw),'300a447877e448f8c6d8851bc840278a03fe0a2f08311f90a340c84b75b2c69a','CI evidence migration receipt bytes not pinned');
+ const migration = JSON.parse(raw);
+ const entry = path==='cad/stage2c/check.py' ? migration.checker : migration.files[path];
+ assert.equal(entry.after_sha256,ciEvidenceCurrent[path]);
+ const previous = read(entry.archive);
+ assert.equal(h(previous),entry.before_sha256,'CI evidence migration archived original not pinned');
+ return previous;
+}
+
+/** Return the pinned historical bytes of an explicitly recorded migration. */
 export function priorPolicyBytes(path,current,read){
+ const previous = ciEvidencePrevious(path,current,read);
+ if(previous) return path==='cad/stage2c/check.py' ? priorPolicyBytes(path,previous,read) : previous;
  if(!Object.hasOwn(records,path))return null;
  let raw;
  try{raw=read(root+'manifest.json')}
@@ -34,7 +54,9 @@ export function priorPolicyBytes(path,current,read){
   const receipt=read("evidence/stage4b/policy-migration/pr73-aggregate-policy.json");
   assert.deepEqual(receipt,Buffer.from(JSON.stringify(approvedAggregate,null,2)+"\n"),'aggregate receipt bytes not pinned');
   for(const [p,e] of Object.entries(approvedAggregate.files)){
-   assert.equal(h(p===path?current:read(p)),e.after_sha256,'aggregate paired current not pinned');
+   const candidate = p===path ? current : read(p);
+   const aggregateBytes = p==='cad/stage2c/check.py' ? ciEvidencePrevious(p,candidate,read) ?? candidate : candidate;
+   assert.equal(h(aggregateBytes),e.after_sha256,'aggregate paired current not pinned');
    assert.equal(h(read(e.previous)),e.before_sha256,'aggregate paired archive not pinned');
   }
   const preceding=read(aggregate.previous);
