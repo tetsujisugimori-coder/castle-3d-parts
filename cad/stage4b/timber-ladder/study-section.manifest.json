@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-STUDY-SECTION-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": true,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "study-section.FCStd",
+      "sha256": "cd4b0691ed086ecc64d2cf2926a547d5e0e8448e32e2b85436e12347d37ab4c9",
+      "distribution": "owner_cad_archive"
+    },
+    "step": {
+      "path": "study-section.step",
+      "sha256": "435379239ae510f510f69b4686b983884ecfc81c74c58b8f4923dd56f5376d4c",
+      "distribution": "owner_cad_archive"
+    },
+    "blender": {
+      "path": "study-section.blend",
+      "sha256": "05174dee3516fe04d062f20e4f57d52d188ac8af4cb079b1de0fa4cbd6e1384d",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "study-section.glb",
+      "sha256": "cd8dc130282cd5de0c88da1eb91f636a7d95f1a452801c09f966b25b3d32df8f",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Beam_S",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        3.0,
+        1.2,
+        -0.835,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Beam_N",
+      "bounds_m": [
+        -1.2,
+        0.835,
+        3.0,
+        1.2,
+        1.2,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Joist_C",
+      "bounds_m": [
+        -0.07,
+        -0.9,
+        3.06,
+        0.07,
+        0.9,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Joist_E",
+      "bounds_m": [
+        0.83,
+        -0.9,
+        3.06,
+        0.97,
+        0.9,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "OpeningFloor_05_1",
+      "bounds_m": [
+        -1.2,
+        0.0,
+        3.24,
+        1.2,
+        0.3,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "OpeningFloor_06_1",
+      "bounds_m": [
+        -1.2,
+        0.3,
+        3.24,
+        0.18,
+        0.6,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "OpeningFloor_06_2",
+      "bounds_m": [
+        0.8,
+        0.3,
+        3.24,
+        1.2,
+        0.6,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "OpeningFloor_07_1",
+      "bounds_m": [
+        -1.2,
+        0.6,
+        3.24,
+        1.2,
+        0.9,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "LadderStileA",
+      "bounds_m": [
+        0.245,
+        0.32572233145653096,
+        0.04,
+        0.3,
+        0.794,
+        3.3
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderStileB",
+      "bounds_m": [
+        0.68,
+        0.32572233145653096,
+        0.04,
+        0.735,
+        0.794,
+        3.3
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_01",
+      "bounds_m": [
+        0.3,
+        0.3604184716822571,
+        0.248,
+        0.68,
+        0.4204184716822571,
+        0.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_02",
+      "bounds_m": [
+        0.3,
+        0.3911146119079833,
+        0.498,
+        0.68,
+        0.4511146119079833,
+        0.54
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_03",
+      "bounds_m": [
+        0.3,
+        0.42181075213370944,
+        0.748,
+        0.68,
+        0.48181075213370944,
+        0.79
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_04",
+      "bounds_m": [
+        0.3,
+        0.4525068923594356,
+        0.998,
+        0.68,
+        0.5125068923594356,
+        1.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_05",
+      "bounds_m": [
+        0.3,
+        0.48320303258516173,
+        1.248,
+        0.68,
+        0.5432030325851618,
+        1.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_06",
+      "bounds_m": [
+        0.3,
+        0.5138991728108879,
+        1.498,
+        0.68,
+        0.5738991728108879,
+        1.54
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_07",
+      "bounds_m": [
+        0.3,
+        0.544595313036614,
+        1.748,
+        0.68,
+        0.6045953130366141,
+        1.79
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_08",
+      "bounds_m": [
+        0.3,
+        0.5752914532623401,
+        1.998,
+        0.68,
+        0.6352914532623402,
+        2.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_09",
+      "bounds_m": [
+        0.3,
+        0.6059875934880663,
+        2.248,
+        0.68,
+        0.6659875934880662,
+        2.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_10",
+      "bounds_m": [
+        0.3,
+        0.6366837337137924,
+        2.498,
+        0.68,
+        0.6966837337137924,
+        2.54
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_11",
+      "bounds_m": [
+        0.3,
+        0.6673798739395186,
+        2.748,
+        0.68,
+        0.7273798739395185,
+        2.79
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_12",
+      "bounds_m": [
+        0.3,
+        0.6980760141652447,
+        2.998,
+        0.68,
+        0.7580760141652447,
+        3.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_13",
+      "bounds_m": [
+        0.3,
+        0.728772154390971,
+        3.248,
+        0.68,
+        0.7887721543909709,
+        3.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderFoot",
+      "bounds_m": [
+        0.225,
+        0.301722331456531,
+        0.0,
+        0.755,
+        0.417722331456531,
+        0.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "OpeningTieS",
+      "bounds_m": [
+        0.07,
+        0.145,
+        3.18,
+        0.83,
+        0.21,
+        3.24
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderTopBracket",
+      "bounds_m": [
+        0.07,
+        0.736,
+        3.165,
+        0.83,
+        0.835,
+        3.24
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "HumanApproachLegs",
+      "bounds_m": [
+        0.12,
+        0.16,
+        0.005,
+        0.36,
+        0.31,
+        0.8354
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanApproachTorso",
+      "bounds_m": [
+        -0.005,
+        0.116,
+        0.8476999999999999,
+        0.485,
+        0.354,
+        1.4013
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanApproachHead",
+      "bounds_m": [
+        0.145,
+        0.149,
+        1.4185999999999999,
+        0.335,
+        0.321,
+        1.73
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanClimbLegs",
+      "bounds_m": [
+        0.37,
+        0.375,
+        1.805,
+        0.61,
+        0.525,
+        2.6354
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanClimbTorso",
+      "bounds_m": [
+        0.245,
+        0.331,
+        2.6477,
+        0.735,
+        0.569,
+        3.2013
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanClimbHead",
+      "bounds_m": [
+        0.395,
+        0.364,
+        3.2186,
+        0.585,
+        0.536,
+        3.53
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanExitLegs",
+      "bounds_m": [
+        0.37,
+        0.07,
+        3.33,
+        0.61,
+        0.22,
+        4.160399999999999
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanExitTorso",
+      "bounds_m": [
+        0.245,
+        0.026,
+        4.1727,
+        0.735,
+        0.264,
+        4.7263
+      ],
+      "unit_id": "study"
+    },
+    {
+      "glb_node": "HumanExitHead",
+      "bounds_m": [
+        0.395,
+        0.059,
+        4.743600000000001,
+        0.585,
+        0.231,
+        5.055
+      ],
+      "unit_id": "study"
+    }
+  ],
+  "placement_reference": null,
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}

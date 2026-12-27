@@ -78,6 +78,24 @@ export function checkGlbNodes(d,m,j) {
     n.extras?.basis==='D'&&n.extras?.cad_eligibility==='reference_only','GLB node identity mismatch');
   return selected;
 }
+// Wave 16 display contract: explicitly authored wall colors must survive export.
+export function checkReferenceMaterials(d,j) {
+  const protectedNodes=d.reference_material_nodes??[];
+  check(Array.isArray(protectedNodes) && new Set(protectedNodes).size===protectedNodes.length &&
+    protectedNodes.every(n=>d.nodes.includes(n)), 'invalid reference material scope');
+  for(const name of protectedNodes){
+    const mesh=j.meshes?.[j.nodes?.find(n=>n.name===name)?.mesh];
+    // GLTFLoader expands a multi-primitive node into child meshes. The fixed
+    // workshop contract requires one flat, named Three.js Mesh per CAD part.
+    check(mesh?.primitives?.length===1,'reference material requires one flat primitive: '+name);
+    for(const p of mesh.primitives){
+      const material=Number.isInteger(p.material)?j.materials?.[p.material]:null;
+      const rgb=material?.pbrMetallicRoughness?.baseColorFactor;
+      check(Array.isArray(rgb)&&rgb.length===4&&rgb.every(x=>Number.isFinite(x)&&x>=0&&x<=1)&&
+        rgb[3]===1&&rgb.slice(0,3).some(x=>x<.97),'reference material missing or white: '+name);
+    }
+  }
+}
 const boxArray=b=>[...b.min.toArray(),...b.max.toArray()];
 const boundsMatch=(a,b)=>close(a,b,DISPLAY_BOUNDS_TOLERANCE_M);
 
@@ -114,7 +132,9 @@ export function createGlbAssembler({THREE,GLTFLoader,catalog,root,fetcher=global
     const [manifestBytes,bytes]=await Promise.all([fetchBytes(d.manifest),fetchBytes(d.glb)]);
     const manifest=parseUniqueJson(new TextDecoder('utf-8',{fatal:true}).decode(manifestBytes));
     await verifyGlbBytes(bytes,d.glb_sha256);
-    const selected=checkGlbNodes(d,manifest,inspectGlb(bytes));
+    const inspected=inspectGlb(bytes);
+    const selected=checkGlbNodes(d,manifest,inspected);
+    checkReferenceMaterials(d,inspected);
     const gltf=await new GLTFLoader().parseAsync(bytes,'');
     const source=gltf.scene, meshes=new Map();
     if(disposed){release(source);throw Error('assembler disposed');}

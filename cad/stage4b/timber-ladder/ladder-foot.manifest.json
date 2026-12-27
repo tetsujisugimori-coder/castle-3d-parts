@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-LADDER-FOOT-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "ladder-foot.FCStd",
+      "sha256": "e7e588366fa9d2d45f4f28f09edca23e2d80757657447d07582161b02dad898b",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "step": {
+      "path": "ladder-foot.step",
+      "sha256": "a58984b687e55a5822b13f4a53174b12d61f65d1bbf7ed9bcf4393332b1dfba9",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "blender": {
+      "path": "ladder-foot.blend",
+      "sha256": "3ba5b4bef40c383b3d4ef4d795e6515b41331a381defd948e083a2d44bc8b136",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "ladder-foot.glb",
+      "sha256": "e3f20e3c41b1bb62541d9d6bac3097a23e08607204ee7d700e0b01631c7251e5",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "LadderFoot",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.53,
+        0.116,
+        0.04
+      ],
+      "unit_id": "ladder"
+    }
+  ],
+  "placement_reference": {
+    "source_node": "LadderFoot",
+    "assembly_translation_mm": [
+      225.0,
+      301.722331456531,
+      0.0
+    ]
+  },
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}

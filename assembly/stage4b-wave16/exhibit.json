@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-WALL-BAY-D",
+      "id": "Wall001",
+      "pose": null,
+      "revision": "W16-W1-B1",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "4b09b4369241dbd1772a35a1e8d1b85ac380c5a13df97114f4dbf6635bf8f7c5"
+}

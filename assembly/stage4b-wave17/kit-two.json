@@ -1,0 +1,275 @@
+{
+  "basis": "D",
+  "catalog_commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-OPENING-FLOOR-05-1-D",
+      "id": "Ladder001",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        -1.2,
+        0,
+        3.24
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-OPENING-FLOOR-06-1-D",
+      "id": "Ladder002",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        -1.2,
+        0.3,
+        3.24
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-OPENING-FLOOR-06-2-D",
+      "id": "Ladder003",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.8,
+        0.3,
+        3.24
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-OPENING-FLOOR-07-1-D",
+      "id": "Ladder004",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        -1.2,
+        0.6,
+        3.24
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-STILE-D",
+      "id": "Ladder005",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.245,
+        0.32572233145653096,
+        0.04
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-STILE-D",
+      "id": "Ladder006",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.68,
+        0.32572233145653096,
+        0.04
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder007",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.3604184716822571,
+        0.248
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder008",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.3911146119079833,
+        0.498
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder009",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.42181075213370944,
+        0.748
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder010",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.4525068923594356,
+        0.998
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder011",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.48320303258516173,
+        1.248
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder012",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.5138991728108879,
+        1.498
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder013",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.544595313036614,
+        1.748
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder014",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.5752914532623401,
+        1.998
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder015",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.6059875934880663,
+        2.248
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder016",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.6366837337137924,
+        2.498
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder017",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.6673798739395186,
+        2.748
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder018",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.6980760141652447,
+        2.998
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-RUNG-D",
+      "id": "Ladder019",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.3,
+        0.728772154390971,
+        3.248
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-FOOT-D",
+      "id": "Ladder020",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.225,
+        0.301722331456531,
+        0
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-OPENING-SOUTH-TIE-D",
+      "id": "Ladder021",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.07,
+        0.145,
+        3.18
+      ],
+      "yaw_quarters": 0
+    },
+    {
+      "definition_id": "TIMBER-LADDER-TOP-BRACKET-D",
+      "id": "Ladder022",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0.07,
+        0.736,
+        3.165
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "dec93c8444d62b23206291a077ac8fa7f2230decc17b495faa30b559a519ca1b"
+}
