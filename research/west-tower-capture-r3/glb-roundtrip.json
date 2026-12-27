@@ -1,0 +1,22 @@
+{
+  "tower-detail.glb": {
+    "named_meshes": 10,
+    "max_reimport_edge_difference_mm": 2.9182434104768618e-05,
+    "triangle_counts_check": "PASS"
+  },
+  "tower-exploded.glb": {
+    "named_meshes": 10,
+    "max_reimport_edge_difference_mm": 2.9182434104768618e-05,
+    "triangle_counts_check": "PASS"
+  },
+  "tower-full.glb": {
+    "named_meshes": 142,
+    "max_reimport_edge_difference_mm": 0.000225067138671875,
+    "triangle_counts_check": "PASS"
+  },
+  "tower-section.glb": {
+    "named_meshes": 124,
+    "max_reimport_edge_difference_mm": 0.000209808349609375,
+    "triangle_counts_check": "PASS"
+  }
+}
