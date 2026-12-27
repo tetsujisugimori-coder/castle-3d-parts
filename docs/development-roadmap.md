@@ -66,8 +66,11 @@ YAM-009の参考組立。第6便の17部材に、下から根太を受ける梁�
 |第15便|[#89](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/89)：[野地・交換用板葺・棟・けらば](stage4b/timber-roof-skin-wave15.md)。[正式供給票](https://github.com/tetsujisugimori-coder/yamanaka-historical-terrain/issues/72#issuecomment-7438785238)。|
 |第16便|[#91](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/91)：壁・妻・出入口・採光窓の参考模型。割付と通し柱・筋交い・貫を比較。正式供給・採用は未承認。|
 |第17便|[#93](https://github.com/tetsujisugimori-coder/castle-3d-parts/issues/93)：[梯子・床開口・昇降経路](stage4b/timber-ladder-wave17.md)。第16便固定Draftに積む参考案。|
-|第18便候補|出入口の扉・窓の建具・床開口の蓋と開閉機構。|
+|第18便の当初候補|出入口の扉・窓の建具・床開口の蓋と開閉機構。|
+|第18便の比較記録|[#100](https://github.com/tetsujisugimori-coder/castle-3d-parts/pull/100) の[床開口5案](../research/wave18-floor-opening/README.md)。第17便の梯子・床開口を参照し、A（常時開口）を比較上の暫定参照、B〜Eを比較専用とした。扉・窓建具、蓋の開閉機構、実物安全、正式供給・採用は引き続き別判断。|
 |第19便候補|西櫓全体の統合・建築模型としての完成。配置、地形接続、正式採用は別判断。|
 |完成後|詳細仕口、内部空間、施工技術と新資料に基づく派生型の研究・改良。|
 
 便番号は暫定。未解決事項は①上部架構制作を妨げる重大な問題、②暫定仕様で対応する問題、③完成後の詳細研究に分ける。歴史や強度のUNKNOWNは記録し、暫定採用と実物保証を混同しない。第12便以降の着手、Draft解除、マージ・公開をここで承認したものではない。
+
+[需要台帳](../assembly/stage4a/yamanaka-demand.json)の第12〜15便の候補欄には提出時の状態を残している。後続の正式供給は上表の記録を参照する。第16〜18便の参考模型・比較資料は、正式供給・現地採用・西櫓の第1次技術完成の判定と分けて扱う。
