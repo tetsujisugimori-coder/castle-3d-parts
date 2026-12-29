@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-LADDER-TOP-BRACKET-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "ladder-top-bracket.FCStd",
+      "sha256": "58e1bca4be9c21bd5f23db53c7ae967e6470b2f6c0efefb3311a69b1d2f82f63",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "step": {
+      "path": "ladder-top-bracket.step",
+      "sha256": "a891006c2ff97bd6b8c2673927278cc4715fdf2896b5f3050d07de6f5044d4cb",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "blender": {
+      "path": "ladder-top-bracket.blend",
+      "sha256": "e91953ebee33c5cf643be790cfe5fde91aae0d414e89d87e31e4ad8762d679a1",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "ladder-top-bracket.glb",
+      "sha256": "7c6c46e7fd74123b43f1552cec5a47a5d078254d8d60e82cab77192e019a0ece",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "LadderTopBracket",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.76,
+        0.099,
+        0.075
+      ],
+      "unit_id": "ladder"
+    }
+  ],
+  "placement_reference": {
+    "source_node": "LadderTopBracket",
+    "assembly_translation_mm": [
+      70.0,
+      736.0,
+      3165.0
+    ]
+  },
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}

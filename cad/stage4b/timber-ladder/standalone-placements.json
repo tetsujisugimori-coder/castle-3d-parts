@@ -1,0 +1,74 @@
+{
+  "ladder-stile": {
+    "source_node": "LadderStileA",
+    "assembly_translation_mm": [
+      245.0,
+      325.722331456531,
+      40.0
+    ]
+  },
+  "ladder-rung": {
+    "source_node": "LadderRung_01",
+    "assembly_translation_mm": [
+      300.0,
+      360.4184716822571,
+      248.0
+    ]
+  },
+  "ladder-top-bracket": {
+    "source_node": "LadderTopBracket",
+    "assembly_translation_mm": [
+      70.0,
+      736.0,
+      3165.0
+    ]
+  },
+  "ladder-foot": {
+    "source_node": "LadderFoot",
+    "assembly_translation_mm": [
+      225.0,
+      301.722331456531,
+      0.0
+    ]
+  },
+  "opening-south-tie": {
+    "source_node": "OpeningTieS",
+    "assembly_translation_mm": [
+      70.0,
+      145.0,
+      3180.0
+    ]
+  },
+  "opening-floor-05-1": {
+    "source_node": "OpeningFloor_05_1",
+    "assembly_translation_mm": [
+      -1200.0,
+      0.0,
+      3240.0
+    ]
+  },
+  "opening-floor-06-1": {
+    "source_node": "OpeningFloor_06_1",
+    "assembly_translation_mm": [
+      -1200.0,
+      300.0,
+      3240.0
+    ]
+  },
+  "opening-floor-06-2": {
+    "source_node": "OpeningFloor_06_2",
+    "assembly_translation_mm": [
+      800.0,
+      300.0,
+      3240.0
+    ]
+  },
+  "opening-floor-07-1": {
+    "source_node": "OpeningFloor_07_1",
+    "assembly_translation_mm": [
+      -1200.0,
+      600.0,
+      3240.0
+    ]
+  }
+}

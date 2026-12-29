@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "status": "research_only",
+  "preferred_reference": "A",
+  "units": "mm, mm2, mm3; right-handed Z-up",
+  "parent_head": "901abbdc8b0e23e6ab7ec536bb513af64a43c966",
+  "parent_tree": "256186ac24e88dd90ff40ba827378fdaba7151de",
+  "offer_for_supplier": false,
+  "opening": {
+    "nominal_floor_board_cut_bbox_mm": [
+      180,
+      210,
+      3240,
+      800,
+      800,
+      3300
+    ],
+    "warning": "Nominal cut only; ladder occupies part of the opening. No completed lower floor."
+  },
+  "variants": {
+    "one": {
+      "unchanged_members": 110,
+      "pairs_screened": 5995,
+      "unintended_volume_hits": 0,
+      "sampled_positions_per_envelope": 233,
+      "A_pass_by_phase": {
+        "small": [
+          true,
+          true,
+          true
+        ],
+        "reference": [
+          true,
+          true,
+          true
+        ],
+        "clothed-large": [
+          false,
+          false,
+          true
+        ]
+      },
+      "B_contact_mm2": {
+        "StudyGuardPostW1": {
+          "OpeningFloor_05_1": 650.0,
+          "OpeningFloor_06_1": 3575.0
+        },
+        "StudyGuardPostW2": {
+          "OpeningFloor_07_1": 4225.0
+        },
+        "StudyGuardTopW": {
+          "StudyGuardPostW1": 4225.0,
+          "StudyGuardPostW2": 4225.0
+        },
+        "StudyGuardPostE1": {
+          "OpeningFloor_05_1": 650.0,
+          "OpeningFloor_06_2": 3575.0
+        },
+        "StudyGuardPostE2": {
+          "OpeningFloor_07_1": 4225.0
+        },
+        "StudyGuardTopE": {
+          "StudyGuardPostE1": 4225.0,
+          "StudyGuardPostE2": 4225.0
+        }
+      },
+      "B_fixed_lateral_resistance": "NOT_TESTED",
+      "C_ladder_min_clearance_mm": 15.0,
+      "C_reference_pass_by_phase": [
+        true,
+        false,
+        false
+      ],
+      "D_closed_overlap_mm3": 529000.0,
+      "D_sampled_positions": [
+        {
+          "angle_deg": 0,
+          "overlap_mm3": 529000.0
+        },
+        {
+          "angle_deg": 1,
+          "overlap_mm3": 509085.1486
+        },
+        {
+          "angle_deg": 2,
+          "overlap_mm3": 486625.1418
+        },
+        {
+          "angle_deg": 5,
+          "overlap_mm3": 421759.2762
+        },
+        {
+          "angle_deg": 10,
+          "overlap_mm3": 319268.5203
+        },
+        {
+          "angle_deg": 15,
+          "overlap_mm3": 227327.0867
+        },
+        {
+          "angle_deg": 30,
+          "overlap_mm3": 104952.7244
+        },
+        {
+          "angle_deg": 45,
+          "overlap_mm3": 54231.1245
+        },
+        {
+          "angle_deg": 60,
+          "overlap_mm3": 21358.4548
+        },
+        {
+          "angle_deg": 75,
+          "overlap_mm3": 8662.1656
+        },
+        {
+          "angle_deg": 90,
+          "overlap_mm3": 0
+        }
+      ],
+      "E_stiles_to_upper_bracket_mm2": {
+        "LadderStileA": 0,
+        "LadderStileB": 0
+      }
+    },
+    "two": {
+      "unchanged_members": 157,
+      "pairs_screened": 12246,
+      "unintended_volume_hits": 0,
+      "sampled_positions_per_envelope": 233,
+      "A_pass_by_phase": {
+        "small": [
+          true,
+          true,
+          true
+        ],
+        "reference": [
+          true,
+          true,
+          true
+        ],
+        "clothed-large": [
+          false,
+          false,
+          true
+        ]
+      },
+      "B_contact_mm2": {
+        "StudyGuardPostW1": {
+          "OpeningFloor_05_A_1": 650.0,
+          "OpeningFloor_06_A_1": 3575.0
+        },
+        "StudyGuardPostW2": {
+          "OpeningFloor_07_A_1": 4225.0
+        },
+        "StudyGuardTopW": {
+          "StudyGuardPostW1": 4225.0,
+          "StudyGuardPostW2": 4225.0
+        },
+        "StudyGuardPostE1": {
+          "OpeningFloor_05_A_1": 650.0,
+          "OpeningFloor_06_A_2": 3575.0
+        },
+        "StudyGuardPostE2": {
+          "OpeningFloor_07_A_1": 4225.0
+        },
+        "StudyGuardTopE": {
+          "StudyGuardPostE1": 4225.0,
+          "StudyGuardPostE2": 4225.0
+        }
+      },
+      "B_fixed_lateral_resistance": "NOT_TESTED",
+      "C_ladder_min_clearance_mm": 15.0,
+      "C_reference_pass_by_phase": [
+        true,
+        false,
+        false
+      ],
+      "D_closed_overlap_mm3": 529000.0,
+      "D_sampled_positions": [
+        {
+          "angle_deg": 0,
+          "overlap_mm3": 529000.0
+        },
+        {
+          "angle_deg": 1,
+          "overlap_mm3": 509085.1486
+        },
+        {
+          "angle_deg": 2,
+          "overlap_mm3": 486625.1418
+        },
+        {
+          "angle_deg": 5,
+          "overlap_mm3": 421759.2762
+        },
+        {
+          "angle_deg": 10,
+          "overlap_mm3": 319268.5203
+        },
+        {
+          "angle_deg": 15,
+          "overlap_mm3": 227327.0867
+        },
+        {
+          "angle_deg": 30,
+          "overlap_mm3": 104952.7244
+        },
+        {
+          "angle_deg": 45,
+          "overlap_mm3": 54231.1245
+        },
+        {
+          "angle_deg": 60,
+          "overlap_mm3": 21358.4548
+        },
+        {
+          "angle_deg": 75,
+          "overlap_mm3": 8662.1656
+        },
+        {
+          "angle_deg": 90,
+          "overlap_mm3": 0
+        }
+      ],
+      "E_stiles_to_upper_bracket_mm2": {
+        "LadderStileA": 0,
+        "LadderStileB": 0
+      }
+    },
+    "slope": {
+      "unchanged_members": 110,
+      "pairs_screened": 5995,
+      "unintended_volume_hits": 0,
+      "sampled_positions_per_envelope": 233,
+      "A_pass_by_phase": {
+        "small": [
+          true,
+          true,
+          true
+        ],
+        "reference": [
+          true,
+          true,
+          true
+        ],
+        "clothed-large": [
+          false,
+          false,
+          true
+        ]
+      },
+      "B_contact_mm2": {
+        "StudyGuardPostW1": {
+          "OpeningFloor_05_1": 650.0,
+          "OpeningFloor_06_1": 3575.0
+        },
+        "StudyGuardPostW2": {
+          "OpeningFloor_07_1": 4225.0
+        },
+        "StudyGuardTopW": {
+          "StudyGuardPostW1": 4225.0,
+          "StudyGuardPostW2": 4225.0
+        },
+        "StudyGuardPostE1": {
+          "OpeningFloor_05_1": 650.0,
+          "OpeningFloor_06_2": 3575.0
+        },
+        "StudyGuardPostE2": {
+          "OpeningFloor_07_1": 4225.0
+        },
+        "StudyGuardTopE": {
+          "StudyGuardPostE1": 4225.0,
+          "StudyGuardPostE2": 4225.0
+        }
+      },
+      "B_fixed_lateral_resistance": "NOT_TESTED",
+      "C_ladder_min_clearance_mm": 15.0,
+      "C_reference_pass_by_phase": [
+        true,
+        false,
+        false
+      ],
+      "D_closed_overlap_mm3": 529000.0,
+      "D_sampled_positions": [
+        {
+          "angle_deg": 0,
+          "overlap_mm3": 529000.0
+        },
+        {
+          "angle_deg": 1,
+          "overlap_mm3": 509085.1486
+        },
+        {
+          "angle_deg": 2,
+          "overlap_mm3": 486625.1418
+        },
+        {
+          "angle_deg": 5,
+          "overlap_mm3": 421759.2762
+        },
+        {
+          "angle_deg": 10,
+          "overlap_mm3": 319268.5203
+        },
+        {
+          "angle_deg": 15,
+          "overlap_mm3": 227327.0867
+        },
+        {
+          "angle_deg": 30,
+          "overlap_mm3": 104952.7244
+        },
+        {
+          "angle_deg": 45,
+          "overlap_mm3": 54231.1245
+        },
+        {
+          "angle_deg": 60,
+          "overlap_mm3": 21358.4548
+        },
+        {
+          "angle_deg": 75,
+          "overlap_mm3": 8662.1656
+        },
+        {
+          "angle_deg": 90,
+          "overlap_mm3": 0
+        }
+      ],
+      "E_stiles_to_upper_bracket_mm2": {
+        "LadderStileA": 0,
+        "LadderStileB": 0
+      }
+    }
+  }
+}

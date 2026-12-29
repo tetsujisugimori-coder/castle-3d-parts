@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "source_head": "707f668db6b286b1c655e2454577aa47fb93338f",
+  "source_tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+  "frames": {
+    "cad": "Z-up mm",
+    "workshop": "Z-up m",
+    "glb": "(X,Z,-Y)/1000"
+  },
+  "lower_deck": false,
+  "variants": {
+    "one": {
+      "opening_bbox_mm": [
+        180,
+        210,
+        3240,
+        800,
+        800,
+        3300
+      ],
+      "opening_board_cut_mm": [
+        620,
+        590
+      ],
+      "opening_clearance_note": "Nominal floor-board cut; stiles occupy the north edge. Use verified route envelope, not an unobstructed rectangle.",
+      "bearing_members": [
+        "Joist_C",
+        "Joist_E",
+        "OpeningTieS",
+        "LadderTopBracket"
+      ],
+      "lower_pad_datum_mm": 0,
+      "local_ground_not_verified": true,
+      "trajectory_mm": [
+        [
+          0,
+          -1420,
+          0
+        ],
+        [
+          0,
+          -600,
+          0
+        ],
+        [
+          240,
+          -340,
+          0
+        ],
+        [
+          240,
+          235,
+          0
+        ],
+        [
+          490.0,
+          235,
+          0
+        ],
+        [
+          490.0,
+          234.72233145653098,
+          0
+        ],
+        [
+          490.0,
+          234.72233145653098,
+          40
+        ],
+        [
+          490.0,
+          635,
+          3300
+        ],
+        [
+          490.0,
+          635,
+          3400
+        ],
+        [
+          490.0,
+          300,
+          3400
+        ],
+        [
+          490.0,
+          145,
+          3325
+        ],
+        [
+          490.0,
+          -260,
+          3300
+        ]
+      ],
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 359.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "lid_candidate": {
+        "hinge_axis_mm": [
+          [
+            180,
+            800,
+            3300
+          ],
+          [
+            800,
+            800,
+            3300
+          ]
+        ],
+        "axis_role": "candidate; collision/latching/operation not tested",
+        "closed_leaf_volume_reference_mm": [
+          180,
+          210,
+          3275,
+          800,
+          800,
+          3300
+        ],
+        "reserved_operating_region_mm": [
+          180,
+          210,
+          3300,
+          800,
+          800,
+          3890
+        ],
+        "closure_during_access": false,
+        "test_against_route_required": true,
+        "full_flush_leaf_feasible_as_modelled": false,
+        "flush_leaf_negative_intersections_mm3": {
+          "LadderStileA": 93500.0,
+          "LadderStileB": 93500.0,
+          "LadderRung_13": 342000.0
+        },
+        "next_candidates": [
+          "notched lid with guarding",
+          "raised cover",
+          "offset ladder or upper treads"
+        ]
+      },
+      "doors_windows": {
+        "wave16_opening_interface": "../timber-wall/wall-interface.json",
+        "status": "poses and movement deferred"
+      }
+    },
+    "two": {
+      "opening_bbox_mm": [
+        180,
+        210,
+        3240,
+        800,
+        800,
+        3300
+      ],
+      "opening_board_cut_mm": [
+        620,
+        590
+      ],
+      "opening_clearance_note": "Nominal floor-board cut; stiles occupy the north edge. Use verified route envelope, not an unobstructed rectangle.",
+      "bearing_members": [
+        "Joist_C_A",
+        "Joist_E_A",
+        "OpeningTieS",
+        "LadderTopBracket"
+      ],
+      "lower_pad_datum_mm": 0,
+      "local_ground_not_verified": true,
+      "trajectory_mm": [
+        [
+          0,
+          -1420,
+          0
+        ],
+        [
+          0,
+          -600,
+          0
+        ],
+        [
+          240,
+          -340,
+          0
+        ],
+        [
+          240,
+          235,
+          0
+        ],
+        [
+          490.0,
+          235,
+          0
+        ],
+        [
+          490.0,
+          234.72233145653098,
+          0
+        ],
+        [
+          490.0,
+          234.72233145653098,
+          40
+        ],
+        [
+          490.0,
+          635,
+          3300
+        ],
+        [
+          490.0,
+          635,
+          3400
+        ],
+        [
+          490.0,
+          300,
+          3400
+        ],
+        [
+          490.0,
+          145,
+          3325
+        ],
+        [
+          490.0,
+          -260,
+          3300
+        ]
+      ],
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 359.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "lid_candidate": {
+        "hinge_axis_mm": [
+          [
+            180,
+            800,
+            3300
+          ],
+          [
+            800,
+            800,
+            3300
+          ]
+        ],
+        "axis_role": "candidate; collision/latching/operation not tested",
+        "closed_leaf_volume_reference_mm": [
+          180,
+          210,
+          3275,
+          800,
+          800,
+          3300
+        ],
+        "reserved_operating_region_mm": [
+          180,
+          210,
+          3300,
+          800,
+          800,
+          3890
+        ],
+        "closure_during_access": false,
+        "test_against_route_required": true,
+        "full_flush_leaf_feasible_as_modelled": false,
+        "flush_leaf_negative_intersections_mm3": {
+          "LadderStileA": 93500.0,
+          "LadderStileB": 93500.0,
+          "LadderRung_13": 342000.0
+        },
+        "next_candidates": [
+          "notched lid with guarding",
+          "raised cover",
+          "offset ladder or upper treads"
+        ]
+      },
+      "doors_windows": {
+        "wave16_opening_interface": "../timber-wall/wall-interface.json",
+        "status": "poses and movement deferred"
+      }
+    },
+    "slope": {
+      "opening_bbox_mm": [
+        180,
+        210,
+        3240,
+        800,
+        800,
+        3300
+      ],
+      "opening_board_cut_mm": [
+        620,
+        590
+      ],
+      "opening_clearance_note": "Nominal floor-board cut; stiles occupy the north edge. Use verified route envelope, not an unobstructed rectangle.",
+      "bearing_members": [
+        "Joist_C",
+        "Joist_E",
+        "OpeningTieS",
+        "LadderTopBracket"
+      ],
+      "lower_pad_datum_mm": 0,
+      "local_ground_not_verified": true,
+      "trajectory_mm": [
+        [
+          0,
+          -1420,
+          0
+        ],
+        [
+          0,
+          -600,
+          0
+        ],
+        [
+          240,
+          -340,
+          0
+        ],
+        [
+          240,
+          235,
+          0
+        ],
+        [
+          490.0,
+          235,
+          0
+        ],
+        [
+          490.0,
+          234.72233145653098,
+          0
+        ],
+        [
+          490.0,
+          234.72233145653098,
+          40
+        ],
+        [
+          490.0,
+          635,
+          3300
+        ],
+        [
+          490.0,
+          635,
+          3400
+        ],
+        [
+          490.0,
+          300,
+          3400
+        ],
+        [
+          490.0,
+          145,
+          3325
+        ],
+        [
+          490.0,
+          -260,
+          3300
+        ]
+      ],
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 359.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "lid_candidate": {
+        "hinge_axis_mm": [
+          [
+            180,
+            800,
+            3300
+          ],
+          [
+            800,
+            800,
+            3300
+          ]
+        ],
+        "axis_role": "candidate; collision/latching/operation not tested",
+        "closed_leaf_volume_reference_mm": [
+          180,
+          210,
+          3275,
+          800,
+          800,
+          3300
+        ],
+        "reserved_operating_region_mm": [
+          180,
+          210,
+          3300,
+          800,
+          800,
+          3890
+        ],
+        "closure_during_access": false,
+        "test_against_route_required": true,
+        "full_flush_leaf_feasible_as_modelled": false,
+        "flush_leaf_negative_intersections_mm3": {
+          "LadderStileA": 93500.0,
+          "LadderStileB": 93500.0,
+          "LadderRung_13": 342000.0
+        },
+        "next_candidates": [
+          "notched lid with guarding",
+          "raised cover",
+          "offset ladder or upper treads"
+        ]
+      },
+      "doors_windows": {
+        "wave16_opening_interface": "../timber-wall/wall-interface.json",
+        "status": "poses and movement deferred"
+      }
+    }
+  }
+}
