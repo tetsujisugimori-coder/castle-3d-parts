@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-LADDER-KIT-ONE-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "ladder-kit-one.FCStd",
+      "sha256": "3a98212745ebb24532c92179411575216ae7ac0f2063e3e71af55c7bd77af74a",
+      "distribution": "owner_cad_archive"
+    },
+    "step": {
+      "path": "ladder-kit-one.step",
+      "sha256": "da65d9b6a8dd1eb3fe6e289690f1aed3a75d16a6fb74a72b4bf94405d3e6ff1b",
+      "distribution": "owner_cad_archive"
+    },
+    "blender": {
+      "path": "ladder-kit-one.blend",
+      "sha256": "a5ff5d07afeb40b5c8ee91c37bd32debff6d375dbaa517e557d2006104f15b03",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "ladder-kit-one.glb",
+      "sha256": "ab59cd738106e0533850b91db1d7c10613e2477e07d52410a6a3f1bb39b8ad56",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "OpeningFloor_05_1",
+      "bounds_m": [
+        -1.2,
+        0.0,
+        3.24,
+        1.2,
+        0.3,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "OpeningFloor_06_1",
+      "bounds_m": [
+        -1.2,
+        0.3,
+        3.24,
+        0.18,
+        0.6,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "OpeningFloor_06_2",
+      "bounds_m": [
+        0.8,
+        0.3,
+        3.24,
+        1.2,
+        0.6,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "OpeningFloor_07_1",
+      "bounds_m": [
+        -1.2,
+        0.6,
+        3.24,
+        1.2,
+        0.9,
+        3.3
+      ],
+      "unit_id": "opening-floor"
+    },
+    {
+      "glb_node": "LadderStileA",
+      "bounds_m": [
+        0.245,
+        0.32572233145653096,
+        0.04,
+        0.3,
+        0.794,
+        3.3
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderStileB",
+      "bounds_m": [
+        0.68,
+        0.32572233145653096,
+        0.04,
+        0.735,
+        0.794,
+        3.3
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_01",
+      "bounds_m": [
+        0.3,
+        0.3604184716822571,
+        0.248,
+        0.68,
+        0.4204184716822571,
+        0.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_02",
+      "bounds_m": [
+        0.3,
+        0.3911146119079833,
+        0.498,
+        0.68,
+        0.4511146119079833,
+        0.54
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_03",
+      "bounds_m": [
+        0.3,
+        0.42181075213370944,
+        0.748,
+        0.68,
+        0.48181075213370944,
+        0.79
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_04",
+      "bounds_m": [
+        0.3,
+        0.4525068923594356,
+        0.998,
+        0.68,
+        0.5125068923594356,
+        1.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_05",
+      "bounds_m": [
+        0.3,
+        0.48320303258516173,
+        1.248,
+        0.68,
+        0.5432030325851618,
+        1.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_06",
+      "bounds_m": [
+        0.3,
+        0.5138991728108879,
+        1.498,
+        0.68,
+        0.5738991728108879,
+        1.54
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_07",
+      "bounds_m": [
+        0.3,
+        0.544595313036614,
+        1.748,
+        0.68,
+        0.6045953130366141,
+        1.79
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_08",
+      "bounds_m": [
+        0.3,
+        0.5752914532623401,
+        1.998,
+        0.68,
+        0.6352914532623402,
+        2.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_09",
+      "bounds_m": [
+        0.3,
+        0.6059875934880663,
+        2.248,
+        0.68,
+        0.6659875934880662,
+        2.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_10",
+      "bounds_m": [
+        0.3,
+        0.6366837337137924,
+        2.498,
+        0.68,
+        0.6966837337137924,
+        2.54
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_11",
+      "bounds_m": [
+        0.3,
+        0.6673798739395186,
+        2.748,
+        0.68,
+        0.7273798739395185,
+        2.79
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_12",
+      "bounds_m": [
+        0.3,
+        0.6980760141652447,
+        2.998,
+        0.68,
+        0.7580760141652447,
+        3.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderRung_13",
+      "bounds_m": [
+        0.3,
+        0.728772154390971,
+        3.248,
+        0.68,
+        0.7887721543909709,
+        3.29
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderFoot",
+      "bounds_m": [
+        0.225,
+        0.301722331456531,
+        0.0,
+        0.755,
+        0.417722331456531,
+        0.04
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "OpeningTieS",
+      "bounds_m": [
+        0.07,
+        0.145,
+        3.18,
+        0.83,
+        0.21,
+        3.24
+      ],
+      "unit_id": "ladder"
+    },
+    {
+      "glb_node": "LadderTopBracket",
+      "bounds_m": [
+        0.07,
+        0.736,
+        3.165,
+        0.83,
+        0.835,
+        3.24
+      ],
+      "unit_id": "ladder"
+    }
+  ],
+  "placement_reference": null,
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}

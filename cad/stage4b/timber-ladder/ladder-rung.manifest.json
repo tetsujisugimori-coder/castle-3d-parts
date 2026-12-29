@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-LADDER-RUNG-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "ladder-rung.FCStd",
+      "sha256": "91b7d72ac6b33233eb38e85cffd65937432c595556f68cd61ac918e0384df89c",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "step": {
+      "path": "ladder-rung.step",
+      "sha256": "b66ec428f7959625129b31d7fd91b02907167ecf2f6a1b092544ba6fbe4f55b3",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "blender": {
+      "path": "ladder-rung.blend",
+      "sha256": "e3c62acf512bd9b437a74c24c3c6db7f5332be3c62f2e53202d71b475e386be5",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "ladder-rung.glb",
+      "sha256": "79d3fae9481463196235aab8fb081ccf3fdd23dcaf904baff709622c65292638",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "LadderRung_01",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.38,
+        0.06,
+        0.042
+      ],
+      "unit_id": "ladder"
+    }
+  ],
+  "placement_reference": {
+    "source_node": "LadderRung_01",
+    "assembly_translation_mm": [
+      300.0,
+      360.4184716822571,
+      248.0
+    ]
+  },
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}

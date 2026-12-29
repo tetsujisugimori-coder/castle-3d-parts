@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-OPENING-FLOOR-05-1-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "opening-floor-05-1.FCStd",
+      "sha256": "e2503a5c152897ce6cd612c293c6477d3abdbb11e2fef9d3810ff56d60128abc",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "step": {
+      "path": "opening-floor-05-1.step",
+      "sha256": "316b5847a9f5d57f1f0dfddf497177e5493fb15f964e738b4cb0f0c26766d018",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "blender": {
+      "path": "opening-floor-05-1.blend",
+      "sha256": "c97a2de6a39b99ffb2a922df02997a44e031c799e0950af6c3b9329067768f44",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "opening-floor-05-1.glb",
+      "sha256": "c1dfa1dafab05aedc04491d602a2b78ee64d90fc2082bd7199be7cf136f3b82f",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "OpeningFloor_05_1",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        2.4,
+        0.3,
+        0.06
+      ],
+      "unit_id": "opening-floor"
+    }
+  ],
+  "placement_reference": {
+    "source_node": "OpeningFloor_05_1",
+    "assembly_translation_mm": [
+      -1200.0,
+      0.0,
+      3240.0
+    ]
+  },
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}

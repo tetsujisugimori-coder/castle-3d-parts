@@ -1,0 +1,14 @@
+{
+  "one": {
+    "example": 1,
+    "kit": 22
+  },
+  "two": {
+    "example": 1,
+    "kit": 22
+  },
+  "slope": {
+    "example": 1,
+    "kit": 22
+  }
+}

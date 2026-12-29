@@ -1,0 +1,32 @@
+{
+  "A": {
+    "R6_flat_replayed_on_R8_mesh": {
+      "checks": 6,
+      "max_error_m": 1.1368683772161603e-13
+    },
+    "R8_endmatched_CAD_envelope": {
+      "checks": 6,
+      "max_error_m": 1.1368683772161603e-13
+    }
+  },
+  "B": {
+    "R6_flat_replayed_on_R8_mesh": {
+      "checks": 8,
+      "max_error_m": 1.1368683772161603e-13
+    },
+    "R8_endmatched_CAD_envelope": {
+      "checks": 8,
+      "max_error_m": 1.1368683772161603e-13
+    }
+  },
+  "C": {
+    "R6_flat_replayed_on_R8_mesh": {
+      "checks": 8,
+      "max_error_m": 1.1368683772161603e-13
+    },
+    "R8_endmatched_CAD_envelope": {
+      "checks": 8,
+      "max_error_m": 1.1368683772161603e-13
+    }
+  }
+}
