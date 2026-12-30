@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-LADDER-STILE-D",
+  "revision": "W17-A83",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+    "tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+    "acceptance": "Wave16 is Draft reference-only; separate approval required"
+  },
+  "frame": {
+    "cad": "right-handed Z-up mm",
+    "workshop_v2": "right-handed Z-up m",
+    "glb": "(X,Z,-Y)/1000; Y-up m"
+  },
+  "files": {
+    "cad": {
+      "path": "ladder-stile.FCStd",
+      "sha256": "c590f84b1304951825c2024716c36d697e9a5bc0d29a6acb73a5ecd33919905f",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "step": {
+      "path": "ladder-stile.step",
+      "sha256": "2d1a81f9de1c43c174aef0c2ee3f3c964e2cdbdd2f7d4b511af3a843911273f2",
+      "distribution": "git_and_owner_cad_archive"
+    },
+    "blender": {
+      "path": "ladder-stile.blend",
+      "sha256": "c153cc5b9814d8d8d1db809ec3cb3432540fa0f9aef6695593ee022466294da4",
+      "distribution": "owner_cad_archive"
+    },
+    "glb": {
+      "path": "ladder-stile.glb",
+      "sha256": "1bace9e52eda6923cc16b4ff3ac1691152f49e102314c9a85bcf163e69974aae",
+      "distribution": "git_and_owner_cad_archive"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "LadderStileA",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.055,
+        0.46827766854346903,
+        3.26
+      ],
+      "unit_id": "ladder"
+    }
+  ],
+  "placement_reference": {
+    "source_node": "LadderStileA",
+    "assembly_translation_mm": [
+      245.0,
+      325.722331456531,
+      40.0
+    ]
+  },
+  "interface": "ladder-interface.json",
+  "validation": "cad-report.json / per-asset Blender and GLB readback"
+}

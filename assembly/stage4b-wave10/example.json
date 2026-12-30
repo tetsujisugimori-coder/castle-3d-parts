@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "520e4a652860e818ffc1076941c533e30e2494fd",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-RESTRAINED-BAY-D",
+      "id": "Underfloor01",
+      "pose": null,
+      "revision": "D0",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "356d41f2711f51538fefd33f03bf1deda10e44aa311cb5b6ea5f0aaa2693dd84"
+}

@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "basis": "D",
+  "baseline_commit": "1cf2f8318b242a23545afe1a8b6d4f4ed16ecd62",
+  "definitions": [
+    {
+      "id": "YAM-WEST-LEFT-BOARD",
+      "upstream_id": "YAM-WEST-LEFT-BOARD",
+      "revision": "D0",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "左門扉の板材（D0）",
+      "nodes": [
+        "WestGateBoard"
+      ],
+      "ports": {},
+      "manifest": "cad/stage4b/west-gate-left/west-gate-board-web.manifest.json",
+      "glb": "cad/stage4b/west-gate-left/west-gate-board-web.glb",
+      "glb_sha256": "04adbd61be704eabd235d7e40d8e432d8a64175abc0dcdfc1bbad7daec86b26a"
+    },
+    {
+      "id": "YAM-WEST-LEFT-RAIL",
+      "upstream_id": "YAM-WEST-LEFT-RAIL",
+      "revision": "D0",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "左門扉の横桟（D0）",
+      "nodes": [
+        "WestGateRail"
+      ],
+      "ports": {},
+      "manifest": "cad/stage4b/west-gate-left/west-gate-rail-draft.manifest.json",
+      "glb": "cad/stage4b/west-gate-left/west-gate-rail-draft.glb",
+      "glb_sha256": "8ebb5954e09e8a30957c785a6fc4a917eb7b0aea740a7ac8225ee679fc3e1777"
+    },
+    {
+      "id": "YAM-WEST-POST",
+      "upstream_id": "YAM-WEST-POST",
+      "revision": "D1",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "門柱（D1・左右共通）",
+      "nodes": [
+        "WestGatePost"
+      ],
+      "ports": {
+        "mount-0": {
+          "point_m": [
+            0.15,
+            0,
+            0.4
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ],
+          "type": "west-gate-mount-D1"
+        },
+        "mount-1": {
+          "point_m": [
+            0.15,
+            0,
+            2.1
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ],
+          "type": "west-gate-mount-D1"
+        },
+        "d2-bottom": {
+          "point_m": [
+            0,
+            0,
+            0
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ],
+          "type": "west-gate-d2-foot"
+        },
+        "d2-top": {
+          "point_m": [
+            0,
+            0,
+            3
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ],
+          "type": "west-gate-d2-lintel"
+        }
+      },
+      "manifest": "cad/stage4b/west-gate-wave2/west-gate-post.manifest.json",
+      "glb": "cad/stage4b/west-gate-wave2/west-gate-post.glb",
+      "glb_sha256": "faab3dbdd503b553e4dedb183fcaee78e35dd742de45f9e71d487637013dcada"
+    },
+    {
+      "id": "YAM-WEST-BEARING",
+      "upstream_id": "YAM-WEST-BEARING",
+      "revision": "D1",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "軸受ブラケット（D1・上下左右共通）",
+      "nodes": [
+        "WestGateBearing"
+      ],
+      "ports": {
+        "post": {
+          "point_m": [
+            -0.15,
+            0,
+            0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ],
+          "type": "west-gate-mount-D1"
+        },
+        "axis": {
+          "point_m": [
+            0,
+            0,
+            0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ],
+          "type": "west-gate-axis-D1"
+        }
+      },
+      "manifest": "cad/stage4b/west-gate-wave2/west-gate-bearing.manifest.json",
+      "glb": "cad/stage4b/west-gate-wave2/west-gate-bearing.glb",
+      "glb_sha256": "49f953da7d115f1ffb8ce3d3c99105c0aa66cb4fd2eb7d631176a6145db42a0d"
+    },
+    {
+      "id": "YAM-WEST-PIVOT",
+      "upstream_id": "YAM-WEST-PIVOT",
+      "revision": "D1",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "支持ピンと腕（D1・上下左右共通）",
+      "nodes": [
+        "WestGatePivot"
+      ],
+      "ports": {
+        "axis": {
+          "point_m": [
+            0,
+            0,
+            0
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ],
+          "type": "west-gate-axis-D1"
+        }
+      },
+      "manifest": "cad/stage4b/west-gate-wave2/west-gate-pivot.manifest.json",
+      "glb": "cad/stage4b/west-gate-wave2/west-gate-pivot.glb",
+      "glb_sha256": "b2a7baa6fdfbdfdfc1b8f2d15417d29049d87295e96ce00443bd5096c9ce3fe6"
+    },
+    {
+      "id": "YAM-WEST-FOOT",
+      "upstream_id": "YAM-WEST-FOOT",
+      "revision": "D2",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "柱脚台（D2・左右共通）",
+      "nodes": [
+        "WestGateFoot"
+      ],
+      "ports": {
+        "bottom": {
+          "point_m": [
+            0,
+            0,
+            -0.15
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ],
+          "type": "west-gate-d2-base"
+        },
+        "top": {
+          "point_m": [
+            0,
+            0,
+            0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ],
+          "type": "west-gate-d2-foot"
+        }
+      },
+      "manifest": "cad/stage4b/west-gate-wave3/west-gate-foot.manifest.json",
+      "glb": "cad/stage4b/west-gate-wave3/west-gate-foot.glb",
+      "glb_sha256": "6a75467b5e5ad10eacb1fe8eab2201c8a47eb275da3fb8bb16daf2a62ceb3f92"
+    },
+    {
+      "id": "YAM-WEST-BASE",
+      "upstream_id": "YAM-WEST-BASE",
+      "revision": "D2",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "仮基礎（D2・左右共通）",
+      "nodes": [
+        "WestGateBase"
+      ],
+      "ports": {
+        "top": {
+          "point_m": [
+            0,
+            0,
+            0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ],
+          "type": "west-gate-d2-base"
+        }
+      },
+      "manifest": "cad/stage4b/west-gate-wave3/west-gate-base.manifest.json",
+      "glb": "cad/stage4b/west-gate-wave3/west-gate-base.glb",
+      "glb_sha256": "b544820e9505e742264a53ae7d91dfa28280d5221a832e68f70030ed10a8fa55"
+    },
+    {
+      "id": "YAM-WEST-LINTEL",
+      "upstream_id": "YAM-WEST-LINTEL",
+      "revision": "D2",
+      "pose": null,
+      "subset": null,
+      "basis": "D",
+      "eligibility": "reference_only",
+      "label": "上部横架材（D2）",
+      "nodes": [
+        "WestGateLintel"
+      ],
+      "ports": {
+        "L-seat": {
+          "point_m": [
+            -2.3,
+            0,
+            0
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ],
+          "type": "west-gate-d2-lintel"
+        },
+        "R-seat": {
+          "point_m": [
+            2.3,
+            0,
+            0
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ],
+          "type": "west-gate-d2-lintel"
+        }
+      },
+      "manifest": "cad/stage4b/west-gate-wave3/west-gate-lintel.manifest.json",
+      "glb": "cad/stage4b/west-gate-wave3/west-gate-lintel.glb",
+      "glb_sha256": "cb78f2fb5c0d3b38755e08493aa7933876f51d96179907fcfcc2125214bbbe42"
+    }
+  ],
+  "limits": {
+    "model": "D2_REFERENCE_ONLY",
+    "historical": "UNKNOWN",
+    "continuous_mechanical_certification": "UNKNOWN",
+    "load": "NOT_TESTED"
+  }
+}

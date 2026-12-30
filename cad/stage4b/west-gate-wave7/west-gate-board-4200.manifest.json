@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "assembly_id": "YAM-WEST-BOARD-4200",
+  "revision": "D4200",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "material": "木色（展示上の仮定）",
+  "ports": {},
+  "files": {
+    "glb": {
+      "path": "west-gate-board-4200.glb",
+      "repository_path": "cad/stage4b/west-gate-wave7/west-gate-board-4200.glb",
+      "sha256": "9629eb11702dd9e08d9ff82911eec506c952c959360879fac314846e9d76d0df"
+    },
+    "cad": {
+      "path": "west-gate-board-4200.FCStd",
+      "repository_path": "cad/stage4b/west-gate-wave7/west-gate-board-4200.FCStd",
+      "sha256": "cec02a7223273222a836adb3f493f165ff66baacf5f9562267555172a075d60a"
+    },
+    "step": {
+      "path": "west-gate-board-4200.step",
+      "repository_path": "cad/stage4b/west-gate-wave7/west-gate-board-4200.step",
+      "sha256": "2d7957c35db89e565480cf84573e3c5607aeb0a8f526f0164c5dea9d7573cf82"
+    },
+    "blender": {
+      "path": "west-gate-board-4200.blend",
+      "repository_path": "blender/stage4b/wave7/west-gate-board-4200.blend",
+      "sha256": "421ccb6ac462ddf53143586f3ca66caddba21f622a191b8f52632440991b7b27"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "WestGateBoard4200",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.07,
+        0.13,
+        2.85
+      ]
+    }
+  ]
+}

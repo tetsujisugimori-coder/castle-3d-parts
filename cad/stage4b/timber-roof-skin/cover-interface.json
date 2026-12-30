@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "z_up_mm": true,
+  "rh_glb_m": "(X,Z,-Y)/1000",
+  "model_ridge_datum_mm": 6720,
+  "rafter_surface": "Z = 6720 - 0.5|X|",
+  "pitch": 0.5,
+  "eave_projection_from_nominal_wall_mm": 450,
+  "nominal_sidewall_x_mm": [
+    -1140,
+    1140
+  ],
+  "verge_from_outer_rafter_mm": 150,
+  "verge_from_nominal_gable_frame_mm": 97.5,
+  "x_edges_mm": [
+    -1590,
+    1590
+  ],
+  "deck_thickness_vertical_mm": 24,
+  "cover_thickness_vertical_mm": 20,
+  "deck_thickness_normal_mm": 21.46625258399798,
+  "cover_thickness_normal_mm": 17.88854381999832,
+  "slope_run_mm": 1777.674042112333,
+  "roof_edge_z_deck_top_mm": 5949.0,
+  "roof_edge_z_cover_top_mm": 5969.0,
+  "maximum_ridge_top_mm": 6808,
+  "gable_trim_bottom_at_ridge_mm": 6605,
+  "status": "separate_isolated_reference_not_historical_or_rated",
+  "variants": {
+    "cover-one": {
+      "members": 62,
+      "inherited_members": 55,
+      "new_members": 7,
+      "y_rafter_edges_mm": [
+        -1087.5,
+        1087.5
+      ],
+      "y_cover_edges_mm": [
+        -1237.5,
+        1237.5
+      ],
+      "y_wall_candidate_centres_mm": [
+        -1050.0,
+        1050.0
+      ],
+      "assembly_center_y_mm": 0.0
+    },
+    "cover-two": {
+      "members": 97,
+      "inherited_members": 90,
+      "new_members": 7,
+      "y_rafter_edges_mm": [
+        -1087.5,
+        3187.5
+      ],
+      "y_cover_edges_mm": [
+        -1237.5,
+        3337.5
+      ],
+      "y_wall_candidate_centres_mm": [
+        -1050.0,
+        3150.0
+      ],
+      "assembly_center_y_mm": 1050.0
+    },
+    "cover-slope": {
+      "members": 62,
+      "inherited_members": 55,
+      "new_members": 7,
+      "y_rafter_edges_mm": [
+        -1087.5,
+        1087.5
+      ],
+      "y_cover_edges_mm": [
+        -1237.5,
+        1237.5
+      ],
+      "y_wall_candidate_centres_mm": [
+        -1050.0,
+        1050.0
+      ],
+      "assembly_center_y_mm": 0.0
+    }
+  }
+}

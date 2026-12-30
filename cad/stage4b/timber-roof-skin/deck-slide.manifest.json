@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-DECK-SLIDE-D",
+  "revision": "W15-U2-T1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+    "tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+    "acceptance": "must_check_linked_PR"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "centerline X=0, package center Y=0, rafter crest datum Z=0. Assembly absolute Z as Wave14."
+  },
+  "files": {
+    "cad": {
+      "path": "deck-slide.FCStd",
+      "sha256": "7fb1cc7b900a3078636c85f362f156c3fbae91feff6eb3b19095e277265f123c"
+    },
+    "step": {
+      "path": "deck-slide.step",
+      "sha256": "4352b04fb35689134c5ee9b7c4c2d31560a8e8895a52f1b12ecc06655c0fcd6d"
+    },
+    "blender": {
+      "path": "deck-slide.blend",
+      "sha256": "526fdf2a98e9dc30363d4843b105e6e07e80d99f9bfed5deed9894385eed8063"
+    },
+    "glb": {
+      "path": "deck-slide.glb",
+      "sha256": "9234818c7cb5c91868f29dbea8065fbe6b107be276520bfce75407df2d25ae85"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Deck_Part",
+      "bounds_m": [
+        0.0,
+        -1.2375,
+        -0.795,
+        1.59,
+        1.2375,
+        0.024
+      ],
+      "unit_id": "roof-deck"
+    }
+  ],
+  "comparison_only": false,
+  "validation": "see cover-native-report.json and per-asset mesh reports"
+}

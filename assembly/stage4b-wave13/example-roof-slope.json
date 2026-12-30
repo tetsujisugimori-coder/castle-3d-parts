@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "55bafd31420ccf3c20b266a43a3e92e8706705a0",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-ROOF-ONLY-SLOPE120-D",
+      "id": "RoofFrame01",
+      "pose": null,
+      "revision": "R1",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "6c7d8d4ff1eee11a1b291064ce94ed39f78acb043aad803d0b7ae12bf9f0a3a5"
+}

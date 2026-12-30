@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>木橋 A／B／C 参考CAD</title><style>
+:root{color-scheme:light;--ink:#242520;--paper:#f5f1e7;--line:#d6ccb8;--rust:#874931} *{box-sizing:border-box} body{font:16px/1.55 system-ui,sans-serif;background:var(--paper);color:var(--ink);max-width:1150px;margin:auto;padding:clamp(12px,3vw,32px)} section{border:1px solid var(--line);background:#fbf8ef;padding:clamp(12px,3vw,24px);border-radius:8px;margin:16px 0}a{color:var(--rust)} h1{font-size:clamp(24px,4vw,40px);line-height:1.2;margin:.3em 0} h2{font-size:20px} #compare,#listing{overflow:auto} label{display:inline-block;margin:0 12px 10px 0} select,button{font:inherit;padding:5px;border:1px solid var(--line);border-radius:3px} svg{background:#fffcf5;width:100%;height:auto;display:block;border:1px solid var(--line);margin:12px 0} .cap{font-weight:bold;color:var(--rust)} .note{color:#4a4942} table{border-collapse:collapse;width:100%} td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px;white-space:nowrap} #picked{min-height:24px} .links{display:flex;gap:12px;flex-wrap:wrap}
+</style></head><body><p class="cap">城郭パーツ｜AH・AI｜試作・未供給</p><h1>木橋 三型の比較</h1><p>寸法編集用の CAD と、山中城の比較測線上での「置けなさ」を別々に確認します。歴史寸法・施工・実物耐力を示しません。</p>
+<section><h2>1　CAD部材を見る</h2><label>型式 <select id="type"><option>A</option><option>B</option><option>C</option></select></label><label>視点 <select id="angle"><option value="1">左から</option><option value="-1">右から</option></select></label><label><input id="supports" type="checkbox"> 支持・横ガイドを強調</label><label><input id="explode" type="checkbox"> 分解表示</label>
+<svg id="iso" viewBox="0 0 1000 290" role="img" aria-label="実CAD寸法から描いた立体投影図"></svg><p id="picked" aria-live="polite">部材を選ぶと支持先を表示します。</p><div class="links" id="links"></div><p class="note">分解表示は視覚化。裏付けがあるのは、一部部材の無荷重・留め具なしの鉛直掃引だけです。</p></section>
+<section><h2>2　調査用地形断面</h2><label>高さ基準 <select id="pose"><option value="R8_endmatched_CAD_envelope">端の中心高さを合わせる</option><option value="R6_flat_replayed_on_R8_mesh">旧配置の水平床高さ</option></select></label><svg id="plot" viewBox="0 0 1000 280" role="img" aria-label="地形の中心線とCAD比較高さ"></svg><p class="note">縦を拡大した断面です。桁や支持面全幅での干渉は下表の別測定。接続路の実在・通行可否は未確定です。</p><div id="compare"></div></section>
+<section><h2>3　部材台帳</h2><div id="listing"></div><p class="note">材種・接合具の詳細は研究外。高欄は描きません。</p></section>
+<script src="data.js"></script><script>
+'use strict';const D=window.BRIDGE_DATA,ns='http://www.w3.org/2000/svg';const el=x=>document.getElementById(x);
+const add=(o,tag,attrs={})=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);o.append(n);return n;};
+function display(){
+ const k=el('type').value,m=D.model[k],svg=el('iso'),g=el('angle').value*1,mark=el('supports').checked,explode=el('explode').checked;svg.replaceChildren();
+ const X=x=>g>0?x:m.length_mm-x,ps=(x,y,z)=>[135+(X(x)+.70*g*y)*730/m.length_mm,168-.61*g*y*(45/m.width_mm)-z*.12-X(x)*.11*110/m.length_mm];
+ const rank={'approach bearing block':1,foot:2,post:3,crosshead:4,'lateral stop':5,girder:6,'deck plank':7};
+ function c(part){el('picked').textContent=part.id+' │ '+part.role+' │ 下向き支持先：'+(part.supports.join('、')||'基礎面候補（現地未成立）');}
+ const parts=[...m.parts].sort((a,b)=>(rank[a.role]-rank[b.role])||g*(b.low_mm[1]-a.low_mm[1]));
+ for(const p of parts){
+  const [x,y,z]=p.low_mm,[xx,yy,zz]=p.high_mm,h=explode?(rank[p.role]-2)*70:0, pts=[[x,y,z+h],[xx,y,z+h],[xx,yy,z+h],[x,yy,z+h],[x,y,zz+h],[xx,y,zz+h],[xx,yy,zz+h],[x,yy,zz+h]].map(w=>ps(...w));
+  const group=add(svg,'g',{'data-part':p.id,tabindex:'0',role:'button','aria-label':p.id+' '+p.role}); group.onclick=()=>c(p);group.onkeydown=e=>{if(e.key==='Enter'||e.key===' ') {e.preventDefault();c(p)}};
+  for(const [j,b] of [[0,[0,1,5,4]],[1,g>0?[0,3,7,4]:[1,2,6,5]],[2,[4,5,6,7]]])add(group,'polygon',{points:b.map(i=>pts[i].join(',')).join(' '),fill:D.palette[p.role],stroke:'#4b4339','stroke-width':.6,opacity:mark&&!['lateral stop','foot','approach bearing block','post'].includes(p.role)?.39:1,filter:'brightness('+[.79,.59,1][j]+')'});
+ }
+ el('links').replaceChildren();for(const [filename,label] of [['Bridge-'+k+'.FCStd','FreeCAD正本'],['Bridge-'+k+'.step','STEP'],['Bridge-'+k+'.glb','GLB'],['parts.csv','部材CSV'],['bridge-terrain.json','測定正本JSON']]){const a=document.createElement('a');a.href=filename;a.textContent=label;el('links').append(a)}
+ const t=D.terrain.cases?.[k]?.[el('pose').value],plot=el('plot');plot.replaceChildren();el('compare').replaceChildren();
+ function table(target,headers,rows){const tb=document.createElement('table'),hr=tb.insertRow();headers.forEach(h=>{const th=document.createElement('th');th.textContent=h;hr.append(th)});for(const row of rows){const tr=tb.insertRow();row.forEach(q=>tr.insertCell().textContent=q)} target.append(tb);}
+ const fixed=x=>Number.isFinite(x)?x.toFixed(3):'未測定';
+ if(t){
+  const profile=t.profile,a=profile[0].stationM,b=profile.at(-1).stationM,z=Math.min(...profile.map(q=>q.groundM))-.2,zz=Math.max(...profile.map(q=>Math.max(q.groundM,q.deckM)))+.2;
+  const pp=(u,v)=>[66+860*(u-a)/(b-a),230-190*(v-z)/(zz-z)].join(',');
+  for(const [i,n,c] of [['groundM','地形','#805e3d'],['deckM','床天端','#1b6f60'],['nominalGirderUndersideM','桁下面','#b74d36']]){
+   add(plot,'polyline',{points:profile.map(q=>pp(q.stationM,q[i])).join(' '),fill:'none',stroke:c,'stroke-width':3});
+   const label=add(plot,'text',{x:70+250*['groundM','deckM','nominalGirderUndersideM'].indexOf(i),y:255,fill:c,'font-size':21});label.textContent=n;
+  }
+  const max=(arr,k)=>arr.every(x=>typeof x[k]==='number')?Math.max(...arr.map(x=>x[k])):null;
+  table(el('compare'),['測定（m）','値'],[['起点側段差',fixed(t.endSteps[0].centerStepM)],['終点側段差',fixed(t.endSteps[1].centerStepM)],['桁下面最大干渉',fixed(max(t.girders,'maxInterferenceM'))],['支持部最大浮き',fixed(max(t.bearings,'maxFloatM'))],['支持部最大埋没',fixed(max(t.bearings,'maxInterferenceM'))],['全支持面が ±10 mm の模型帯内か',t.allBearingFacesWithin10mmOfMesh?'はい（模型のみ）':'いいえ'],['取付通路・正式配置','HOLD']]);
+ }else{el('compare').append('地形の原物が未入手。実地形比較は未試験です。')}
+ el('listing').replaceChildren();table(el('listing'),['部材','役割','長×幅×高 mm','下向き支持先'],m.parts.map(p=>[p.id,p.role,p.high_mm.map((x,i)=>(x-p.low_mm[i]).toFixed(1)).join(' × '),p.supports.join(' / ')]));
+}
+for(const k of ['type','angle','supports','explode','pose'])el(k).addEventListener('change',display);display();
+</script></body></html>

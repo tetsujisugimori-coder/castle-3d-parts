@@ -1,0 +1,15 @@
+{
+  "blender": "4.3.2",
+  "blend_members": 110,
+  "glb_members": 110,
+  "triangles": 4504,
+  "glb_bytes": 279176,
+  "negative_checks": [
+    "missing_binding",
+    "white_factor",
+    "wrong_revision",
+    "shift_5mm"
+  ],
+  "explicit_glb_color_checked": true,
+  "revision": "W17-A83"
+}

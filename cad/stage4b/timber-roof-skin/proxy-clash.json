@@ -1,0 +1,30 @@
+{
+  "proxy_source": "yamanaka-historical-terrain 4d0aedaa66f4052ee6a1598e28a1e34d83689fa3 research/issue82-west-tower/make_roof_proxy.py",
+  "subject_basis": "e82be41822e1de68649460d29c07ac511ff0c978",
+  "proxy_interference": {
+    "E": {
+      "per_rafter_mm3": {
+        "Rafter_E_01": 7154999.999999997,
+        "Rafter_E_02": 7154999.999999997,
+        "Rafter_E_03": 7154999.999999997,
+        "Rafter_E_04": 7154999.999999997,
+        "Rafter_E_05": 7154999.999999997,
+        "Rafter_E_06": 7154999.999999997,
+        "Rafter_E_07": 7154999.999999997
+      },
+      "total_mm3": 50084999.99999998
+    },
+    "W": {
+      "per_rafter_mm3": {
+        "Rafter_W_01": 7154999.999999993,
+        "Rafter_W_02": 7154999.999999994,
+        "Rafter_W_03": 7154999.999999994,
+        "Rafter_W_04": 7154999.999999994,
+        "Rafter_W_05": 7154999.999999995,
+        "Rafter_W_06": 7154999.999999995,
+        "Rafter_W_07": 7154999.999999994
+      },
+      "total_mm3": 50084999.99999996
+    }
+  }
+}

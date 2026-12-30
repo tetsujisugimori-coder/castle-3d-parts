@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-UPPER-TWO-BAY-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-edge-support/edge-two.FCStd",
+    "sha256": "9da230ff59cb0b34728d65956e32ae17f989b1d31741dad2af0f3f9bb5e4f416",
+    "commit": "56cc298aa228458c2fdb74bc6763eba816d84d2a",
+    "tree": "591239927be7f5f63acff489b4838bb2f883f344"
+  },
+  "files": {
+    "cad": {
+      "path": "upper-two.FCStd",
+      "sha256": "a7a22bb9b105732ef3c255763a680121c9b5196413df92f0464da293fe586514"
+    },
+    "step": {
+      "path": "upper-two.step",
+      "sha256": "14b6effd3b2a0dbb620ce3d7c13c7692d176be4ed90e46e0ca9ecbd3982615e6"
+    },
+    "blender": {
+      "path": "upper-two.blend",
+      "sha256": "c0bab6df3a103cd26945d601279632f028b745d05ca2f60cfbe3f27b50e20bce"
+    },
+    "glb": {
+      "path": "upper-two.glb",
+      "sha256": "f6697fd76e55a27ab39f1fb94792c912823cde193543b56b6770f7890de9b307"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Post_SW_A",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        0.0,
+        -0.9,
+        -0.9,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "Post_SE_A",
+      "bounds_m": [
+        0.9,
+        -1.2,
+        0.0,
+        1.2,
+        -0.9,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "Post_NW_A",
+      "bounds_m": [
+        -1.2,
+        0.9,
+        0.0,
+        -0.9,
+        1.2,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "Post_NE_A",
+      "bounds_m": [
+        0.9,
+        0.9,
+        0.0,
+        1.2,
+        1.2,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "Beam_S_A",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        3.0,
+        1.2,
+        -0.835,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Beam_N_A",
+      "bounds_m": [
+        -1.2,
+        0.835,
+        3.0,
+        1.2,
+        1.265,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_W_A",
+      "bounds_m": [
+        -0.97,
+        -0.9,
+        3.06,
+        -0.83,
+        0.9,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_C_A",
+      "bounds_m": [
+        -0.07,
+        -0.9,
+        3.06,
+        0.07,
+        0.9,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_E_A",
+      "bounds_m": [
+        0.83,
+        -0.9,
+        3.06,
+        0.97,
+        0.9,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Floor_01_A",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        3.24,
+        1.2,
+        -0.9,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_02_A",
+      "bounds_m": [
+        -1.2,
+        -0.9,
+        3.24,
+        1.2,
+        -0.6,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_03_A",
+      "bounds_m": [
+        -1.2,
+        -0.6,
+        3.24,
+        1.2,
+        -0.3,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_04_A",
+      "bounds_m": [
+        -1.2,
+        -0.3,
+        3.24,
+        1.2,
+        0.0,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_05_A",
+      "bounds_m": [
+        -1.2,
+        0.0,
+        3.24,
+        1.2,
+        0.3,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_06_A",
+      "bounds_m": [
+        -1.2,
+        0.3,
+        3.24,
+        1.2,
+        0.6,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_07_A",
+      "bounds_m": [
+        -1.2,
+        0.6,
+        3.24,
+        1.2,
+        0.9,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_08_A",
+      "bounds_m": [
+        -1.2,
+        0.9,
+        3.24,
+        1.2,
+        1.2,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Girder_C_A",
+      "bounds_m": [
+        -1.05,
+        -0.11,
+        2.82,
+        1.05,
+        0.11,
+        3.12
+      ]
+    },
+    {
+      "glb_node": "Pier_W_A",
+      "bounds_m": [
+        -0.81,
+        -0.11,
+        0.0,
+        -0.59,
+        0.11,
+        2.82
+      ]
+    },
+    {
+      "glb_node": "Pier_E_A",
+      "bounds_m": [
+        0.59,
+        -0.11,
+        0.0,
+        0.81,
+        0.11,
+        2.82
+      ]
+    },
+    {
+      "glb_node": "Post_NW_B",
+      "bounds_m": [
+        -1.2,
+        3.0,
+        0.0,
+        -0.9,
+        3.3,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "Post_NE_B",
+      "bounds_m": [
+        0.9,
+        3.0,
+        0.0,
+        1.2,
+        3.3,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "Beam_N_B",
+      "bounds_m": [
+        -1.2,
+        2.935,
+        3.0,
+        1.2,
+        3.3,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_W_B",
+      "bounds_m": [
+        -0.97,
+        1.2,
+        3.06,
+        -0.83,
+        3.0,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_C_B",
+      "bounds_m": [
+        -0.07,
+        1.2,
+        3.06,
+        0.07,
+        3.0,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_E_B",
+      "bounds_m": [
+        0.83,
+        1.2,
+        3.06,
+        0.97,
+        3.0,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Floor_02_B",
+      "bounds_m": [
+        -1.2,
+        1.2,
+        3.24,
+        1.2,
+        1.5,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_03_B",
+      "bounds_m": [
+        -1.2,
+        1.5,
+        3.24,
+        1.2,
+        1.8,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_04_B",
+      "bounds_m": [
+        -1.2,
+        1.8,
+        3.24,
+        1.2,
+        2.1,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_05_B",
+      "bounds_m": [
+        -1.2,
+        2.1,
+        3.24,
+        1.2,
+        2.4,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_06_B",
+      "bounds_m": [
+        -1.2,
+        2.4,
+        3.24,
+        1.2,
+        2.7,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_07_B",
+      "bounds_m": [
+        -1.2,
+        2.7,
+        3.24,
+        1.2,
+        3.0,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_08_B",
+      "bounds_m": [
+        -1.2,
+        3.0,
+        3.24,
+        1.2,
+        3.3,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Girder_C_B",
+      "bounds_m": [
+        -1.05,
+        1.99,
+        2.82,
+        1.05,
+        2.21,
+        3.12
+      ]
+    },
+    {
+      "glb_node": "Pier_W_B",
+      "bounds_m": [
+        -0.81,
+        1.99,
+        0.0,
+        -0.59,
+        2.21,
+        2.82
+      ]
+    },
+    {
+      "glb_node": "Pier_E_B",
+      "bounds_m": [
+        0.59,
+        1.99,
+        0.0,
+        0.81,
+        2.21,
+        2.82
+      ]
+    },
+    {
+      "glb_node": "UpperPost_SW_A",
+      "bounds_m": [
+        -1.14,
+        -1.14,
+        3.24,
+        -0.96,
+        -0.96,
+        5.4
+      ]
+    },
+    {
+      "glb_node": "UpperPost_SE_A",
+      "bounds_m": [
+        0.96,
+        -1.14,
+        3.24,
+        1.14,
+        -0.96,
+        5.4
+      ]
+    },
+    {
+      "glb_node": "UpperPost_NW_A",
+      "bounds_m": [
+        -1.14,
+        0.96,
+        3.24,
+        -0.96,
+        1.14,
+        5.4
+      ]
+    },
+    {
+      "glb_node": "UpperPost_NE_A",
+      "bounds_m": [
+        0.96,
+        0.96,
+        3.24,
+        1.14,
+        1.14,
+        5.4
+      ]
+    },
+    {
+      "glb_node": "UpperPost_NW_B",
+      "bounds_m": [
+        -1.14,
+        3.06,
+        3.24,
+        -0.96,
+        3.24,
+        5.4
+      ]
+    },
+    {
+      "glb_node": "UpperPost_NE_B",
+      "bounds_m": [
+        0.96,
+        3.06,
+        3.24,
+        1.14,
+        3.24,
+        5.4
+      ]
+    },
+    {
+      "glb_node": "UpperBeam_S_A",
+      "bounds_m": [
+        -1.14,
+        -1.14,
+        5.4,
+        1.14,
+        -0.96,
+        5.6
+      ]
+    },
+    {
+      "glb_node": "UpperBeam_N_A",
+      "bounds_m": [
+        -1.14,
+        0.96,
+        5.4,
+        1.14,
+        1.14,
+        5.6
+      ]
+    },
+    {
+      "glb_node": "UpperBeam_N_B",
+      "bounds_m": [
+        -1.14,
+        3.06,
+        5.4,
+        1.14,
+        3.24,
+        5.6
+      ]
+    },
+    {
+      "glb_node": "UpperGirder_W",
+      "bounds_m": [
+        -1.14,
+        -1.14,
+        5.6,
+        -0.96,
+        3.24,
+        5.78
+      ]
+    },
+    {
+      "glb_node": "UpperGirder_E",
+      "bounds_m": [
+        0.96,
+        -1.14,
+        5.6,
+        1.14,
+        3.24,
+        5.78
+      ]
+    }
+  ]
+}

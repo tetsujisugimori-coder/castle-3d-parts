@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-L-KEEPER-PEG",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "l-keeper-peg.glb",
+      "sha256": "647f5a1648df9edd7727be3b96cf124bce206357b1b042d4e09cbe7a2ec2486f",
+      "size_bytes": 49416
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "L-keeper-peg",
+      "unit_id": "keeper-peg",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.124,
+        0.0119962,
+        0.012
+      ]
+    }
+  ]
+}

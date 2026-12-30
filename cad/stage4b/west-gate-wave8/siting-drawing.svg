@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 710" role="img" aria-labelledby="title desc">
+<title id="title">西木戸口 第8便の配置と通路断面</title>
+<desc id="desc">5,600×3,200 mmの整地範囲と、開く側の反対に置いた三段の階段。4,200 mmと4,600 mmの柱芯を比較。</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#424339"/></marker>
+</defs>
+<rect width="760" height="710" fill="#faf8f1"/>
+<g font-family="sans-serif" fill="#292b23">
+ <text x="42" y="45" font-size="25" font-weight="bold">西木戸口　柱脚・整地・通路の参考配置</text>
+ <text x="42" y="73" font-size="15">第8便・試作D　単位 mm　地形への設置高と歴史的構法は未確定</text>
+ <text x="42" y="118" font-size="19" font-weight="bold">平面　柱芯 4,200 / 4,600</text>
+</g>
+<g transform="translate(380 370) scale(.085 -.085)" stroke-width="15">
+ <rect x="-2800" y="-800" width="5600" height="3200" fill="#e8d8aa" stroke="#6a5936"/>
+ <rect x="-2690" y="-170" width="980" height="740" fill="#faf8f1" stroke="#6a5936"/>
+ <rect x="1710" y="-170" width="980" height="740" fill="#faf8f1" stroke="#6a5936"/>
+ <rect x="-1200" y="-1700" width="2400" height="900" fill="#b8afa0" stroke="#4f4f44"/>
+ <path d="M-1200 -1100H1200 M-1200 -1400H1200" stroke="#4f4f44"/>
+ <g fill="none" stroke="#26747a" stroke-dasharray="64 45">
+  <path d="M-135 200 A1665 1665 0 0 1-1800 1865 M135 200 A1665 1665 0 0 0 1800 1865"/>
+ </g>
+ <g fill="#653c24" stroke="#462a1d">
+  <rect x="-2250" y="50" width="300" height="300"/><rect x="1950" y="50" width="300" height="300"/>
+ </g>
+ <path d="M-2300 100v200 M2300 100v200" stroke="#3f5791" stroke-width="35"/>
+ <path d="M-2100 200h4200" stroke="#653c24" stroke-width="28" stroke-dasharray="55 55"/>
+</g>
+<g font-family="sans-serif" fill="#292b23" font-size="15">
+ <text x="324" y="194">扉が開く側</text>
+ <text x="300" y="538">階段側（反対側）</text>
+ <text x="44" y="257">仮基礎の逃げ</text>
+ <path d="M126 264l34 61" stroke="#69665b"/>
+ <path d="M142 151h476 M132 166v272" stroke="#424339" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="355" y="144">5,600</text><text x="109" y="316" transform="rotate(-90 109 316)">3,200</text>
+ <text x="42" y="573" font-size="19" font-weight="bold">中央断面　段差は開閉範囲の外</text>
+ <path d="M138 653h50v-16h50v-16h50v-16h310v23H288v38H138Z" fill="#b8afa0" stroke="#4f4f44"/>
+ <path d="M288 605h310v23H288Z" fill="#e8d8aa" stroke="#6a5936"/>
+ <text x="433" y="597">開閉面 ±0</text><text x="144" y="691">踏面 300 × 3</text><text x="32" y="647">−300</text><text x="612" y="637">蹴上げ 100 × 3</text>
+</g>
+</svg>

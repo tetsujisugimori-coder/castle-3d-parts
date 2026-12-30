@@ -1,0 +1,1509 @@
+{
+  "source_head": "707f668db6b286b1c655e2454577aa47fb93338f",
+  "source_tree": "6ed53a3f46d91b42cebbff9e7113e9f0f1ffd2e6",
+  "tools": {
+    "FreeCAD": [
+      "1",
+      "0",
+      "0"
+    ],
+    "OCCT": "7.8.1"
+  },
+  "variants": {
+    "one": {
+      "members": 110,
+      "pairs": 5995,
+      "intersections": [],
+      "open_intrusion_mm3": {},
+      "retained": 88,
+      "removed": [
+        "Floor_05",
+        "Floor_06",
+        "Floor_07"
+      ],
+      "new_instances": 22,
+      "required_contact_mm2": {
+        "OpeningTieS/Joist_C": 3900.0,
+        "OpeningTieS/Joist_E": 3900.0,
+        "LadderTopBracket/Joist_C": 7425.0,
+        "LadderTopBracket/Joist_E": 7425.0,
+        "LadderStileA/LadderFoot": 3740.0,
+        "LadderStileA/LadderTopBracket": 11060.2538,
+        "LadderStileB/LadderFoot": 3740.0,
+        "LadderStileB/LadderTopBracket": 11060.2538,
+        "LadderRung_01/LadderStileA": 2514.5492,
+        "LadderRung_01/LadderStileB": 2514.5492,
+        "LadderRung_02/LadderStileA": 2514.5492,
+        "LadderRung_02/LadderStileB": 2514.5492,
+        "LadderRung_03/LadderStileA": 2514.5492,
+        "LadderRung_03/LadderStileB": 2514.5492,
+        "LadderRung_04/LadderStileA": 2514.5492,
+        "LadderRung_04/LadderStileB": 2514.5492,
+        "LadderRung_05/LadderStileA": 2514.5492,
+        "LadderRung_05/LadderStileB": 2514.5492,
+        "LadderRung_06/LadderStileA": 2514.5492,
+        "LadderRung_06/LadderStileB": 2514.5492,
+        "LadderRung_07/LadderStileA": 2514.5492,
+        "LadderRung_07/LadderStileB": 2514.5492,
+        "LadderRung_08/LadderStileA": 2514.5492,
+        "LadderRung_08/LadderStileB": 2514.5492,
+        "LadderRung_09/LadderStileA": 2514.5492,
+        "LadderRung_09/LadderStileB": 2514.5492,
+        "LadderRung_10/LadderStileA": 2514.5492,
+        "LadderRung_10/LadderStileB": 2514.5492,
+        "LadderRung_11/LadderStileA": 2514.5492,
+        "LadderRung_11/LadderStileB": 2514.5492,
+        "LadderRung_12/LadderStileA": 2514.5492,
+        "LadderRung_12/LadderStileB": 2514.5492,
+        "LadderRung_13/LadderStileA": 2514.5492,
+        "LadderRung_13/LadderStileB": 2514.5492
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_05_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_06_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_06_2": {
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_07_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        }
+      },
+      "removed_floor_volume_mm3": {
+        "Floor_05": 3348000.0,
+        "Floor_06": 11160000.0,
+        "Floor_07": 7440000.0
+      },
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 359.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 220
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 130
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 3405632.16
+            },
+            {
+              "Torso/Pier_E": 3405632.16
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 40
+        }
+      }
+    },
+    "two": {
+      "members": 157,
+      "pairs": 12246,
+      "intersections": [],
+      "open_intrusion_mm3": {},
+      "retained": 135,
+      "removed": [
+        "Floor_05_A",
+        "Floor_06_A",
+        "Floor_07_A"
+      ],
+      "new_instances": 22,
+      "required_contact_mm2": {
+        "OpeningTieS/Joist_C_A": 3900.0,
+        "OpeningTieS/Joist_E_A": 3900.0,
+        "LadderTopBracket/Joist_C_A": 7425.0,
+        "LadderTopBracket/Joist_E_A": 7425.0,
+        "LadderStileA/LadderFoot": 3740.0,
+        "LadderStileA/LadderTopBracket": 11060.2538,
+        "LadderStileB/LadderFoot": 3740.0,
+        "LadderStileB/LadderTopBracket": 11060.2538,
+        "LadderRung_01/LadderStileA": 2514.5492,
+        "LadderRung_01/LadderStileB": 2514.5492,
+        "LadderRung_02/LadderStileA": 2514.5492,
+        "LadderRung_02/LadderStileB": 2514.5492,
+        "LadderRung_03/LadderStileA": 2514.5492,
+        "LadderRung_03/LadderStileB": 2514.5492,
+        "LadderRung_04/LadderStileA": 2514.5492,
+        "LadderRung_04/LadderStileB": 2514.5492,
+        "LadderRung_05/LadderStileA": 2514.5492,
+        "LadderRung_05/LadderStileB": 2514.5492,
+        "LadderRung_06/LadderStileA": 2514.5492,
+        "LadderRung_06/LadderStileB": 2514.5492,
+        "LadderRung_07/LadderStileA": 2514.5492,
+        "LadderRung_07/LadderStileB": 2514.5492,
+        "LadderRung_08/LadderStileA": 2514.5492,
+        "LadderRung_08/LadderStileB": 2514.5492,
+        "LadderRung_09/LadderStileA": 2514.5492,
+        "LadderRung_09/LadderStileB": 2514.5492,
+        "LadderRung_10/LadderStileA": 2514.5492,
+        "LadderRung_10/LadderStileB": 2514.5492,
+        "LadderRung_11/LadderStileA": 2514.5492,
+        "LadderRung_11/LadderStileB": 2514.5492,
+        "LadderRung_12/LadderStileA": 2514.5492,
+        "LadderRung_12/LadderStileB": 2514.5492,
+        "LadderRung_13/LadderStileA": 2514.5492,
+        "LadderRung_13/LadderStileB": 2514.5492
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_05_A_1": {
+          "Joist_W_A": 42000.0,
+          "Joist_C_A": 42000.0,
+          "Joist_E_A": 42000.0
+        },
+        "OpeningFloor_06_A_1": {
+          "Joist_W_A": 42000.0,
+          "Joist_C_A": 42000.0
+        },
+        "OpeningFloor_06_A_2": {
+          "Joist_E_A": 42000.0
+        },
+        "OpeningFloor_07_A_1": {
+          "Joist_W_A": 42000.0,
+          "Joist_C_A": 42000.0,
+          "Joist_E_A": 42000.0
+        }
+      },
+      "removed_floor_volume_mm3": {
+        "Floor_05_A": 3348000.0,
+        "Floor_06_A": 11160000.0,
+        "Floor_07_A": 7440000.0
+      },
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 359.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 220
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 130
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E_A": 3405632.16
+            },
+            {
+              "Torso/Pier_E_A": 3405632.16
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 40
+        }
+      }
+    },
+    "slope": {
+      "members": 110,
+      "pairs": 5995,
+      "intersections": [],
+      "open_intrusion_mm3": {},
+      "retained": 88,
+      "removed": [
+        "Floor_05",
+        "Floor_06",
+        "Floor_07"
+      ],
+      "new_instances": 22,
+      "required_contact_mm2": {
+        "OpeningTieS/Joist_C": 3900.0,
+        "OpeningTieS/Joist_E": 3900.0,
+        "LadderTopBracket/Joist_C": 7425.0,
+        "LadderTopBracket/Joist_E": 7425.0,
+        "LadderStileA/LadderFoot": 3740.0,
+        "LadderStileA/LadderTopBracket": 11060.2538,
+        "LadderStileB/LadderFoot": 3740.0,
+        "LadderStileB/LadderTopBracket": 11060.2538,
+        "LadderRung_01/LadderStileA": 2514.5492,
+        "LadderRung_01/LadderStileB": 2514.5492,
+        "LadderRung_02/LadderStileA": 2514.5492,
+        "LadderRung_02/LadderStileB": 2514.5492,
+        "LadderRung_03/LadderStileA": 2514.5492,
+        "LadderRung_03/LadderStileB": 2514.5492,
+        "LadderRung_04/LadderStileA": 2514.5492,
+        "LadderRung_04/LadderStileB": 2514.5492,
+        "LadderRung_05/LadderStileA": 2514.5492,
+        "LadderRung_05/LadderStileB": 2514.5492,
+        "LadderRung_06/LadderStileA": 2514.5492,
+        "LadderRung_06/LadderStileB": 2514.5492,
+        "LadderRung_07/LadderStileA": 2514.5492,
+        "LadderRung_07/LadderStileB": 2514.5492,
+        "LadderRung_08/LadderStileA": 2514.5492,
+        "LadderRung_08/LadderStileB": 2514.5492,
+        "LadderRung_09/LadderStileA": 2514.5492,
+        "LadderRung_09/LadderStileB": 2514.5492,
+        "LadderRung_10/LadderStileA": 2514.5492,
+        "LadderRung_10/LadderStileB": 2514.5492,
+        "LadderRung_11/LadderStileA": 2514.5492,
+        "LadderRung_11/LadderStileB": 2514.5492,
+        "LadderRung_12/LadderStileA": 2514.5492,
+        "LadderRung_12/LadderStileB": 2514.5492,
+        "LadderRung_13/LadderStileA": 2514.5492,
+        "LadderRung_13/LadderStileB": 2514.5492
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_05_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_06_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_06_2": {
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_07_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        }
+      },
+      "removed_floor_volume_mm3": {
+        "Floor_05": 3348000.0,
+        "Floor_06": 11160000.0,
+        "Floor_07": 7440000.0
+      },
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 359.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 220
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 130
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 3405632.16
+            },
+            {
+              "Torso/Pier_E": 3405632.16
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 40
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "minimal": {
+      "members": 108,
+      "pairs": 5778,
+      "intersections": [],
+      "open_intrusion_mm3": {},
+      "retained": 88,
+      "removed": [
+        "Floor_05",
+        "Floor_06",
+        "Floor_07"
+      ],
+      "new_instances": 20,
+      "required_contact_mm2": {
+        "LadderRung_01/LadderStileA": 2514.5492,
+        "LadderRung_01/LadderStileB": 2514.5492,
+        "LadderRung_02/LadderStileA": 2514.5492,
+        "LadderRung_02/LadderStileB": 2514.5492,
+        "LadderRung_03/LadderStileA": 2514.5492,
+        "LadderRung_03/LadderStileB": 2514.5492,
+        "LadderRung_04/LadderStileA": 2514.5492,
+        "LadderRung_04/LadderStileB": 2514.5492,
+        "LadderRung_05/LadderStileA": 2514.5492,
+        "LadderRung_05/LadderStileB": 2514.5492,
+        "LadderRung_06/LadderStileA": 2514.5492,
+        "LadderRung_06/LadderStileB": 2514.5492,
+        "LadderRung_07/LadderStileA": 2514.5492,
+        "LadderRung_07/LadderStileB": 2514.5492,
+        "LadderRung_08/LadderStileA": 2514.5492,
+        "LadderRung_08/LadderStileB": 2514.5492,
+        "LadderRung_09/LadderStileA": 2514.5492,
+        "LadderRung_09/LadderStileB": 2514.5492,
+        "LadderRung_10/LadderStileA": 2514.5492,
+        "LadderRung_10/LadderStileB": 2514.5492,
+        "LadderRung_11/LadderStileA": 2514.5492,
+        "LadderRung_11/LadderStileB": 2514.5492,
+        "LadderRung_12/LadderStileA": 2514.5492,
+        "LadderRung_12/LadderStileB": 2514.5492,
+        "LadderRung_13/LadderStileA": 2514.5492,
+        "LadderRung_13/LadderStileB": 2514.5492
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_05_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_06_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_06_2": {
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_07_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        }
+      },
+      "opening_mm": [
+        400,
+        530
+      ],
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 740,
+        "foot_center_y_mm": 339.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 360,
+        "tread_clear_mm": 250,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 234,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 15149.6
+            },
+            {
+              "Torso/Pier_E": 15149.6
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 0
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 234,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 1225138.18
+            },
+            {
+              "Torso/Pier_E": 1225138.18,
+              "Torso/OpeningFloor_06_1": 642600.0,
+              "Torso/OpeningFloor_06_2": 642600.0,
+              "HandW/OpeningFloor_06_1": 11188.96,
+              "HandW/OpeningFloor_07_1": 48811.04,
+              "HandE/OpeningFloor_06_2": 11188.96,
+              "HandE/OpeningFloor_07_1": 48811.04,
+              "Torso/OpeningFloor_07_1": 119112.88
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": -90
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 234,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 5952875.96
+            },
+            {
+              "Torso/Pier_E": 5952875.96,
+              "Torso/OpeningFloor_05_1": 250321.49,
+              "Torso/OpeningFloor_06_1": 1620000.0,
+              "Torso/OpeningFloor_06_2": 1620000.0,
+              "Torso/OpeningFloor_07_1": 553754.59,
+              "HandW/OpeningFloor_07_1": 285000.0,
+              "HandE/OpeningFloor_07_1": 285000.0
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": -180
+        }
+      },
+      "method": "CAD ladder"
+    },
+    "steep": {
+      "members": 110,
+      "pairs": 5995,
+      "intersections": [],
+      "open_intrusion_mm3": {},
+      "retained": 88,
+      "removed": [
+        "Floor_05",
+        "Floor_06",
+        "Floor_07"
+      ],
+      "new_instances": 22,
+      "required_contact_mm2": {
+        "OpeningTieS/Joist_C": 3900.0,
+        "OpeningTieS/Joist_E": 3900.0,
+        "LadderTopBracket/Joist_C": 7425.0,
+        "LadderTopBracket/Joist_E": 7425.0,
+        "LadderStileA/LadderFoot": 3740.0,
+        "LadderStileA/LadderTopBracket": 12316.7981,
+        "LadderStileB/LadderFoot": 3740.0,
+        "LadderStileB/LadderTopBracket": 12316.7981,
+        "LadderRung_01/LadderStileA": 2520.0,
+        "LadderRung_01/LadderStileB": 2520.0,
+        "LadderRung_02/LadderStileA": 2520.0,
+        "LadderRung_02/LadderStileB": 2520.0,
+        "LadderRung_03/LadderStileA": 2520.0,
+        "LadderRung_03/LadderStileB": 2520.0,
+        "LadderRung_04/LadderStileA": 2520.0,
+        "LadderRung_04/LadderStileB": 2520.0,
+        "LadderRung_05/LadderStileA": 2520.0,
+        "LadderRung_05/LadderStileB": 2520.0,
+        "LadderRung_06/LadderStileA": 2520.0,
+        "LadderRung_06/LadderStileB": 2520.0,
+        "LadderRung_07/LadderStileA": 2520.0,
+        "LadderRung_07/LadderStileB": 2520.0,
+        "LadderRung_08/LadderStileA": 2520.0,
+        "LadderRung_08/LadderStileB": 2520.0,
+        "LadderRung_09/LadderStileA": 2520.0,
+        "LadderRung_09/LadderStileB": 2520.0,
+        "LadderRung_10/LadderStileA": 2520.0,
+        "LadderRung_10/LadderStileB": 2520.0,
+        "LadderRung_11/LadderStileA": 2520.0,
+        "LadderRung_11/LadderStileB": 2520.0,
+        "LadderRung_12/LadderStileA": 2520.0,
+        "LadderRung_12/LadderStileB": 2520.0,
+        "LadderRung_13/LadderStileA": 2520.0,
+        "LadderRung_13/LadderStileB": 2520.0
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_05_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_06_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_06_2": {
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_07_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        }
+      },
+      "opening_mm": [
+        620,
+        590
+      ],
+      "ladder": {
+        "angle_deg": 88,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 646.158291456902,
+        "rise_mm": 3260,
+        "length_mm": 3261.987114414159,
+        "run_mm": 113.84170854309798,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 250.15238607470545,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 242,
+          "peak_overlap_mm3": [
+            {},
+            {
+              "HandW/LadderTopBracket": 307777.01,
+              "HandE/LadderTopBracket": 307777.01,
+              "HandW/OpeningFloor_07_1": 7427.58,
+              "HandE/OpeningFloor_07_1": 7427.58
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 220
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 242,
+          "peak_overlap_mm3": [
+            {},
+            {
+              "HandW/LadderTopBracket": 297517.92,
+              "HandE/LadderTopBracket": 297517.92,
+              "HandW/OpeningFloor_07_1": 46988.48,
+              "HandE/OpeningFloor_07_1": 46988.48
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 130
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 242,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 3374400.0,
+              "Torso/LadderStileA": 762053.95,
+              "Torso/LadderStileB": 762053.95,
+              "Torso/LadderRung_04": 400264.52,
+              "Torso/LadderRung_05": 260930.65,
+              "Torso/LadderRung_06": 59350.81
+            },
+            {
+              "Torso/LadderStileA": 716573.14,
+              "Torso/LadderStileB": 716573.14,
+              "Torso/LadderRung_04": 415793.7,
+              "Torso/LadderRung_05": 416222.42,
+              "Torso/LadderRung_06": 416651.13,
+              "Torso/LadderRung_07": 417079.85,
+              "Torso/LadderRung_08": 417508.57,
+              "Torso/LadderRung_09": 417937.29,
+              "Torso/LadderRung_10": 418366.01,
+              "Torso/LadderRung_11": 418794.73,
+              "Torso/LadderRung_12": 419223.45,
+              "HandW/Beam_N": 5739.25,
+              "HandE/Beam_N": 5739.25,
+              "Torso/LadderRung_13": 419652.17,
+              "Torso/LadderTopBracket": 600158.39,
+              "HandW/LadderTopBracket": 393882.88,
+              "HandE/LadderTopBracket": 393882.88,
+              "HandW/OpeningFloor_07_1": 225770.45,
+              "HandE/OpeningFloor_07_1": 225770.45
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 40
+        }
+      },
+      "method": "CAD ladder"
+    },
+    "stair": {
+      "members": 110,
+      "pairs": 5995,
+      "intersections": [
+        [
+          "Pier_E",
+          "LadderStileB",
+          1547461.7357
+        ],
+        [
+          "Pier_E",
+          "LadderRung_07",
+          226800.0
+        ],
+        [
+          "Pier_E",
+          "LadderRung_08",
+          188825.6811
+        ]
+      ],
+      "open_intrusion_mm3": {},
+      "retained": 88,
+      "removed": [
+        "Floor_05",
+        "Floor_06",
+        "Floor_07"
+      ],
+      "new_instances": 22,
+      "required_contact_mm2": {
+        "OpeningTieS/Joist_C": 3900.0,
+        "OpeningTieS/Joist_E": 3900.0,
+        "LadderTopBracket/Joist_C": 7425.0,
+        "LadderTopBracket/Joist_E": 7425.0,
+        "LadderStileA/LadderFoot": 3740.0,
+        "LadderStileA/LadderTopBracket": 4338.3104,
+        "LadderStileB/LadderFoot": 3740.0,
+        "LadderStileB/LadderTopBracket": 4338.3104,
+        "LadderRung_01/LadderStileA": 2203.9865,
+        "LadderRung_01/LadderStileB": 2203.9865,
+        "LadderRung_02/LadderStileA": 2203.9865,
+        "LadderRung_02/LadderStileB": 2203.9865,
+        "LadderRung_03/LadderStileA": 2203.9865,
+        "LadderRung_03/LadderStileB": 2203.9865,
+        "LadderRung_04/LadderStileA": 2203.9865,
+        "LadderRung_04/LadderStileB": 2203.9865,
+        "LadderRung_05/LadderStileA": 2203.9865,
+        "LadderRung_05/LadderStileB": 2203.9865,
+        "LadderRung_06/LadderStileA": 2203.9865,
+        "LadderRung_06/LadderStileB": 2203.9865,
+        "LadderRung_07/LadderStileA": 2203.9865,
+        "LadderRung_07/LadderStileB": 2203.9865,
+        "LadderRung_08/LadderStileA": 2203.9865,
+        "LadderRung_08/LadderStileB": 2203.9865,
+        "LadderRung_09/LadderStileA": 2203.9865,
+        "LadderRung_09/LadderStileB": 2203.9865,
+        "LadderRung_10/LadderStileA": 2203.9865,
+        "LadderRung_10/LadderStileB": 2203.9865,
+        "LadderRung_11/LadderStileA": 2203.9865,
+        "LadderRung_11/LadderStileB": 2203.9865,
+        "LadderRung_12/LadderStileA": 2203.9865,
+        "LadderRung_12/LadderStileB": 2203.9865,
+        "LadderRung_13/LadderStileA": 2203.9865,
+        "LadderRung_13/LadderStileB": 2203.9865
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_05_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_06_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_06_2": {
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_07_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        }
+      },
+      "opening_mm": [
+        620,
+        590
+      ],
+      "ladder": {
+        "angle_deg": 62,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": -973.372747216421,
+        "rise_mm": 3260,
+        "length_mm": 3692.1783652462677,
+        "run_mm": 1733.372747216421,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 283.1425126722598,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 294,
+          "peak_overlap_mm3": [
+            {
+              "Torso/LadderStileA": 1471739.68,
+              "Torso/LadderRung_03": 695400.0,
+              "Torso/LadderRung_04": 957600.0,
+              "Torso/LadderRung_05": 171000.0,
+              "Head/LadderStileA": 974600.44,
+              "Head/LadderRung_05": 216600.0,
+              "Head/LadderRung_06": 478800.0,
+              "Torso/Pier_E": 10030548.04,
+              "Torso/LadderStileB": 267604.9,
+              "Torso/WallOpening_S_1_L1": 1607040.0,
+              "Head/WallOpening_S_1_L1": 903960.0,
+              "Legs/WallSubstrate_S_1_L1": 248400.0,
+              "Legs/WallOpening_S_1_L1": 2410560.0,
+              "Torso/WallSkin_S_1_L1": 2675424.0,
+              "Legs/WallSkin_S_1_L1": 2053440.0,
+              "Head/WallSkin_S_1_L1": 803520.0
+            },
+            {
+              "Legs/WallSkin_S_1_L1": 2053440.0,
+              "Legs/WallSubstrate_S_1_L1": 27600.0,
+              "Legs/WallOpening_S_1_L1": 2410560.0,
+              "Torso/WallSkin_S_1_L1": 2675424.0,
+              "Torso/WallOpening_S_1_L1": 1607040.0,
+              "Head/WallSkin_S_1_L1": 803520.0,
+              "Head/WallOpening_S_1_L1": 903960.0,
+              "HandE/Pier_E": 591180.08,
+              "Head/Floor_03": 4064.78,
+              "Head/Floor_04": 1960800.0,
+              "HandW/Girder_C": 617500.0,
+              "HandE/Girder_C": 617500.0,
+              "Torso/Girder_C": 22850452.34,
+              "Torso/Pier_E": 1707475.39,
+              "Head/Girder_C": 316137.7,
+              "Head/OpeningFloor_05_1": 180389.3,
+              "Torso/Floor_04": 3127013.01,
+              "Torso/OpeningFloor_05_1": 4926347.25,
+              "HandW/OpeningTieS": 253500.0,
+              "HandE/OpeningTieS": 253500.0,
+              "Legs/Girder_C": 3503812.96,
+              "HandW/OpeningFloor_05_1": 240384.22,
+              "HandE/OpeningFloor_05_1": 240384.22,
+              "Torso/OpeningTieS": 1560000.0,
+              "Legs/OpeningTieS": 702000.0,
+              "Legs/OpeningFloor_05_1": 474642.2
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 220
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 294,
+          "peak_overlap_mm3": [
+            {
+              "Torso/LadderStileA": 1669461.62,
+              "Torso/LadderRung_04": 957600.0,
+              "Torso/LadderRung_05": 957600.0,
+              "Head/LadderStileA": 1057763.6,
+              "Head/LadderRung_06": 478800.0,
+              "Torso/Pier_E": 17357117.53,
+              "Legs/Pier_E": 2491200.0,
+              "Torso/LadderStileB": 1665335.95,
+              "Torso/WallOpening_S_1_L1": 1793664.0,
+              "Head/WallOpening_S_1_L1": 1008936.0,
+              "Legs/WallSubstrate_S_1_L1": 313200.0,
+              "Legs/WallOpening_S_1_L1": 2690496.0,
+              "Torso/WallSkin_S_1_L1": 3584006.4,
+              "Legs/WallSkin_S_1_L1": 2884809.6,
+              "Head/WallSkin_S_1_L1": 896832.0
+            },
+            {
+              "Legs/WallSkin_S_1_L1": 2884809.6,
+              "Legs/WallSubstrate_S_1_L1": 34800.0,
+              "Legs/WallOpening_S_1_L1": 2690496.0,
+              "Torso/WallSkin_S_1_L1": 3584006.4,
+              "Torso/WallOpening_S_1_L1": 1793664.0,
+              "Head/WallSkin_S_1_L1": 896832.0,
+              "Head/WallOpening_S_1_L1": 1008936.0,
+              "HandE/Pier_E": 276478.05,
+              "Head/Floor_03": 800426.15,
+              "Head/Floor_04": 1960800.0,
+              "HandW/Girder_C": 665000.0,
+              "HandE/Girder_C": 665000.0,
+              "Torso/Girder_C": 23155014.04,
+              "Torso/Pier_E": 1700690.75,
+              "Legs/Pier_E": 2323636.36,
+              "Torso/Floor_04": 6449485.54,
+              "Torso/OpeningFloor_05_1": 6174000.0,
+              "Legs/Girder_C": 7015210.11,
+              "HandW/OpeningFloor_05_1": 420000.0,
+              "HandW/OpeningTieS": 109856.0,
+              "HandE/OpeningFloor_05_1": 420000.0,
+              "HandE/OpeningTieS": 109856.0,
+              "Torso/OpeningTieS": 1911000.0,
+              "Legs/OpeningTieS": 936000.0,
+              "Legs/OpeningFloor_05_1": 1289745.27
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 130
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 294,
+          "peak_overlap_mm3": [
+            {
+              "Torso/LadderStileA": 2074808.14,
+              "Torso/LadderRung_04": 957600.0,
+              "Torso/LadderRung_05": 957600.0,
+              "Torso/LadderRung_06": 11400.0,
+              "Head/LadderStileA": 1103742.48,
+              "Head/LadderRung_06": 262200.0,
+              "Head/LadderRung_07": 478800.0,
+              "Torso/Pier_E": 24745600.0,
+              "Legs/Pier_E": 3996000.0,
+              "Torso/LadderStileB": 2072192.67,
+              "Torso/WallOpening_S_1_L1": 1918080.0,
+              "Torso/WallSkin_S_1_L1": 4468416.0,
+              "Head/WallOpening_S_1_L1": 1078920.0,
+              "Legs/WallSubstrate_S_1_L1": 334800.0,
+              "Legs/WallOpening_S_1_L1": 2877120.0,
+              "Legs/WallSkin_S_1_L1": 3298032.0,
+              "Head/WallSkin_S_1_L1": 959040.0
+            },
+            {
+              "Legs/WallSkin_S_1_L1": 3298032.0,
+              "Legs/WallSubstrate_S_1_L1": 37200.0,
+              "Legs/WallOpening_S_1_L1": 2877120.0,
+              "Torso/WallSkin_S_1_L1": 4468416.0,
+              "Torso/WallOpening_S_1_L1": 1918080.0,
+              "Head/WallSkin_S_1_L1": 990998.18,
+              "Head/WallOpening_S_1_L1": 1149829.09,
+              "Head/Floor_03": 1490256.51,
+              "Head/Floor_04": 1960800.0,
+              "HandE/Pier_E": 266968.08,
+              "HandW/Girder_C": 807500.0,
+              "HandE/Girder_C": 807500.0,
+              "Torso/Girder_C": 28314270.5,
+              "Torso/Pier_E": 2360198.83,
+              "Torso/Floor_03": 634029.19,
+              "Torso/Floor_04": 10440000.0,
+              "Legs/Pier_E": 3485454.55,
+              "Torso/OpeningFloor_05_1": 7308000.0,
+              "HandW/OpeningFloor_05_1": 510000.0,
+              "HandW/OpeningTieS": 99315.38,
+              "HandE/OpeningFloor_05_1": 510000.0,
+              "HandE/OpeningTieS": 99315.38,
+              "Legs/Girder_C": 9586318.99,
+              "Torso/OpeningTieS": 2262000.0,
+              "Legs/OpeningTieS": 1014000.0,
+              "Legs/OpeningFloor_05_1": 1914713.14
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 40
+        }
+      },
+      "method": "straight incline occupancy surrogate, steps not modeled"
+    },
+    "open-no-ties": {
+      "members": 108,
+      "pairs": 5778,
+      "intersections": [],
+      "open_intrusion_mm3": {},
+      "retained": 88,
+      "removed": [
+        "Floor_05",
+        "Floor_06",
+        "Floor_07"
+      ],
+      "new_instances": 20,
+      "required_contact_mm2": {
+        "LadderRung_01/LadderStileA": 2514.5492,
+        "LadderRung_01/LadderStileB": 2514.5492,
+        "LadderRung_02/LadderStileA": 2514.5492,
+        "LadderRung_02/LadderStileB": 2514.5492,
+        "LadderRung_03/LadderStileA": 2514.5492,
+        "LadderRung_03/LadderStileB": 2514.5492,
+        "LadderRung_04/LadderStileA": 2514.5492,
+        "LadderRung_04/LadderStileB": 2514.5492,
+        "LadderRung_05/LadderStileA": 2514.5492,
+        "LadderRung_05/LadderStileB": 2514.5492,
+        "LadderRung_06/LadderStileA": 2514.5492,
+        "LadderRung_06/LadderStileB": 2514.5492,
+        "LadderRung_07/LadderStileA": 2514.5492,
+        "LadderRung_07/LadderStileB": 2514.5492,
+        "LadderRung_08/LadderStileA": 2514.5492,
+        "LadderRung_08/LadderStileB": 2514.5492,
+        "LadderRung_09/LadderStileA": 2514.5492,
+        "LadderRung_09/LadderStileB": 2514.5492,
+        "LadderRung_10/LadderStileA": 2514.5492,
+        "LadderRung_10/LadderStileB": 2514.5492,
+        "LadderRung_11/LadderStileA": 2514.5492,
+        "LadderRung_11/LadderStileB": 2514.5492,
+        "LadderRung_12/LadderStileA": 2514.5492,
+        "LadderRung_12/LadderStileB": 2514.5492,
+        "LadderRung_13/LadderStileA": 2514.5492,
+        "LadderRung_13/LadderStileB": 2514.5492
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_05_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_06_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_06_2": {
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_07_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0,
+          "Joist_E": 42000.0
+        }
+      },
+      "opening_mm": [
+        620,
+        590
+      ],
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 760,
+        "foot_center_y_mm": 359.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 220
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 130
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 233,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 3405632.16
+            },
+            {
+              "Torso/Pier_E": 3405632.16
+            },
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            false,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 40
+        }
+      },
+      "method": "CAD ladder"
+    },
+    "board-aligned": {
+      "members": 109,
+      "pairs": 5886,
+      "intersections": [
+        [
+          "Beam_N",
+          "LadderStileA",
+          85298.9562
+        ],
+        [
+          "Beam_N",
+          "LadderStileB",
+          85298.9562
+        ],
+        [
+          "Beam_N",
+          "LadderRung_12",
+          350755.4153
+        ]
+      ],
+      "open_intrusion_mm3": {},
+      "retained": 89,
+      "removed": [
+        "Floor_06",
+        "Floor_07"
+      ],
+      "new_instances": 20,
+      "required_contact_mm2": {
+        "LadderRung_01/LadderStileA": 2514.5492,
+        "LadderRung_01/LadderStileB": 2514.5492,
+        "LadderRung_02/LadderStileA": 2514.5492,
+        "LadderRung_02/LadderStileB": 2514.5492,
+        "LadderRung_03/LadderStileA": 2514.5492,
+        "LadderRung_03/LadderStileB": 2514.5492,
+        "LadderRung_04/LadderStileA": 2514.5492,
+        "LadderRung_04/LadderStileB": 2514.5492,
+        "LadderRung_05/LadderStileA": 2514.5492,
+        "LadderRung_05/LadderStileB": 2514.5492,
+        "LadderRung_06/LadderStileA": 2514.5492,
+        "LadderRung_06/LadderStileB": 2514.5492,
+        "LadderRung_07/LadderStileA": 2514.5492,
+        "LadderRung_07/LadderStileB": 2514.5492,
+        "LadderRung_08/LadderStileA": 2514.5492,
+        "LadderRung_08/LadderStileB": 2514.5492,
+        "LadderRung_09/LadderStileA": 2514.5492,
+        "LadderRung_09/LadderStileB": 2514.5492,
+        "LadderRung_10/LadderStileA": 2514.5492,
+        "LadderRung_10/LadderStileB": 2514.5492,
+        "LadderRung_11/LadderStileA": 2514.5492,
+        "LadderRung_11/LadderStileB": 2514.5492,
+        "LadderRung_12/LadderStileA": 2514.5492,
+        "LadderRung_12/LadderStileB": 2514.5492,
+        "LadderRung_13/LadderStileA": 2514.5492,
+        "LadderRung_13/LadderStileB": 2514.5492
+      },
+      "floor_joist_seats_mm2": {
+        "OpeningFloor_06_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_06_2": {
+          "Joist_E": 42000.0
+        },
+        "OpeningFloor_07_1": {
+          "Joist_W": 42000.0,
+          "Joist_C": 42000.0
+        },
+        "OpeningFloor_07_2": {
+          "Joist_E": 42000.0
+        }
+      },
+      "opening_mm": [
+        620,
+        600
+      ],
+      "ladder": {
+        "angle_deg": 83,
+        "top_center_y_mm": 860,
+        "foot_center_y_mm": 459.722331456531,
+        "rise_mm": 3260,
+        "length_mm": 3284.4820309958454,
+        "run_mm": 400.277668543469,
+        "outer_width_mm": 490,
+        "tread_clear_mm": 380,
+        "pitch_vertical_mm": 250,
+        "pitch_along_mm": 251.87745636471212,
+        "rung_top_z_mm": [
+          290,
+          540,
+          790,
+          1040,
+          1290,
+          1540,
+          1790,
+          2040,
+          2290,
+          2540,
+          2790,
+          3040,
+          3290
+        ]
+      },
+      "motion": {
+        "small": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 240,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 220
+        },
+        "reference": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 240,
+          "peak_overlap_mm3": [
+            {},
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            true,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 130
+        },
+        "clothed-large": {
+          "directions": [
+            "approach",
+            "climb",
+            "transfer"
+          ],
+          "count": 240,
+          "peak_overlap_mm3": [
+            {
+              "Torso/Pier_E": 3374400.0
+            },
+            {},
+            {}
+          ],
+          "pass_by_phase": [
+            false,
+            true,
+            true
+          ],
+          "clearance_in_aperture_x_mm": 40
+        }
+      },
+      "method": "CAD ladder"
+    }
+  },
+  "faults": {
+    "rung_missing": "'LadderRung_01'",
+    "frame_foot_shift": "no required area: {'OpeningTieS/Joist_C': 3900.0, 'OpeningTieS/Joist_E': 3900.0, 'LadderTopBracket/Joist_C': 7425.0, 'LadderTopBracket/Joist_E': 7425.0, 'LadderStileA/LadderFoot': 0, 'LadderStileA/LadderTopBracket': 11060.2538, 'LadderStileB/LadderFoot': 0, 'LadderStileB/LadderTopBracket': 11060.2538, 'LadderRung_01/LadderStileA': 2514.5492, 'LadderRung_01/LadderStileB': 2514.5492, 'LadderRung_02/LadderStileA': 2514.5492, 'LadderRung_02/LadderStileB': 2514.5492, 'LadderRung_03/LadderStileA': 2514.5492, 'LadderRung_03/LadderStileB': 2514.5492, 'LadderRung_04/LadderStileA': 2514.5492, 'LadderRung_04/LadderStileB': 2514.5492, 'LadderRung_05/LadderStileA': 2514.5492, 'LadderRung_05/LadderStileB': 2514.5492, 'LadderRung_06/LadderStileA': 2514.5492, 'LadderRung_06/LadderStileB': 2514.5492, 'LadderRung_07/LadderStileA': 2514.5492, 'LadderRung_07/LadderStileB': 2514.5492, 'LadderRung_08/LadderStileA': 2514.5492, 'LadderRung_08/LadderStileB': 2514.5492, 'LadderRung_09/LadderStileA': 2514.5492, 'LadderRung_09/LadderStileB': 2514.5492, 'LadderRung_10/LadderStileA': 2514.5492, 'LadderRung_10/LadderStileB': 2514.5492, 'LadderRung_11/LadderStileA': 2514.5492, 'LadderRung_11/LadderStileB': 2514.5492, 'LadderRung_12/LadderStileA': 2514.5492, 'LadderRung_12/LadderStileB': 2514.5492, 'LadderRung_13/LadderStileA': 2514.5492, 'LadderRung_13/LadderStileB': 2514.5492}",
+    "legacy_floor_replaced": "intersections [['OpeningFloor_06_1', 'Floor_06', 24840000.0], ['OpeningFloor_06_2', 'Floor_06', 7200000.0]]",
+    "unit_or_dimension_wrong": "no required area: {'OpeningTieS/Joist_C': 3900.0, 'OpeningTieS/Joist_E': 3900.0, 'LadderTopBracket/Joist_C': 7425.0, 'LadderTopBracket/Joist_E': 7425.0, 'LadderStileA/LadderFoot': 3740.0, 'LadderStileA/LadderTopBracket': 11060.2538, 'LadderStileB/LadderFoot': 3740.0, 'LadderStileB/LadderTopBracket': 11060.2538, 'LadderRung_01/LadderStileA': 0, 'LadderRung_01/LadderStileB': 0, 'LadderRung_02/LadderStileA': 2514.5492, 'LadderRung_02/LadderStileB': 2514.5492, 'LadderRung_03/LadderStileA': 2514.5492, 'LadderRung_03/LadderStileB': 2514.5492, 'LadderRung_04/LadderStileA': 2514.5492, 'LadderRung_04/LadderStileB': 2514.5492, 'LadderRung_05/LadderStileA': 2514.5492, 'LadderRung_05/LadderStileB': 2514.5492, 'LadderRung_06/LadderStileA': 2514.5492, 'LadderRung_06/LadderStileB': 2514.5492, 'LadderRung_07/LadderStileA': 2514.5492, 'LadderRung_07/LadderStileB': 2514.5492, 'LadderRung_08/LadderStileA': 2514.5492, 'LadderRung_08/LadderStileB': 2514.5492, 'LadderRung_09/LadderStileA': 2514.5492, 'LadderRung_09/LadderStileB': 2514.5492, 'LadderRung_10/LadderStileA': 2514.5492, 'LadderRung_10/LadderStileB': 2514.5492, 'LadderRung_11/LadderStileA': 2514.5492, 'LadderRung_11/LadderStileB': 2514.5492, 'LadderRung_12/LadderStileA': 2514.5492, 'LadderRung_12/LadderStileB': 2514.5492, 'LadderRung_13/LadderStileA': 2514.5492, 'LadderRung_13/LadderStileB': 2514.5492}"
+  }
+}

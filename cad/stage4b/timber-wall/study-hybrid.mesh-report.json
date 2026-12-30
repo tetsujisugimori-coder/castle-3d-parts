@@ -1,0 +1,46 @@
+{
+  "blender": "4.3.2",
+  "blend_members": 91,
+  "glb_members": 91,
+  "triangles": 4028,
+  "glb_bytes": 266644,
+  "negative_checks": [
+    "missing_color_attribute",
+    "split_primitive"
+  ],
+  "explicit_glb_color_checked": true,
+  "hybrid_one_primitive_and_two_color_readback": {
+    "WallSkin_E_1_L1": [
+      "hybrid",
+      "lime"
+    ],
+    "WallSkin_E_1_L2": [
+      "hybrid",
+      "lime"
+    ],
+    "WallSkin_W_1_L1": [
+      "hybrid",
+      "lime"
+    ],
+    "WallSkin_W_1_L2": [
+      "hybrid",
+      "lime"
+    ],
+    "WallSkin_S_1_L1": [
+      "hybrid",
+      "lime"
+    ],
+    "WallSkin_S_1_L2": [
+      "hybrid",
+      "lime"
+    ],
+    "WallSkin_N_2_L1": [
+      "hybrid",
+      "lime"
+    ],
+    "WallSkin_N_2_L2": [
+      "hybrid",
+      "lime"
+    ]
+  }
+}

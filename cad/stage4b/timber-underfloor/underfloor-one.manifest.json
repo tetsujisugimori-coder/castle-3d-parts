@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-UNDERFLOOR-REFERENCE-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-bay/timber-floor-bay.FCStd",
+    "sha256": "71391c73428d1b65dfe0a55ff0bedf77ac3edde2288d74e78b57dc1b4ba0cf59"
+  },
+  "files": {
+    "cad": {
+      "path": "underfloor-one.FCStd",
+      "sha256": "ac422238e5239b6120fd6c9123c396ff0579c2281ef7069a0f6a0687f9cf7610"
+    },
+    "step": {
+      "path": "underfloor-one.step",
+      "sha256": "bfc29927b465e809f3d543ad723c6a8ff028e5fe6d16f016a7873f3b0784f313"
+    },
+    "blender": {
+      "path": "underfloor-one.blend",
+      "sha256": "86e4cb705988d2b2f578f98a00c304029aa3778e743e04ec55ab5e9cf5d0b5e0"
+    },
+    "glb": {
+      "path": "underfloor-one.glb",
+      "sha256": "5825fc9c728e22df0471222b262e96dd9b561020c4d1d277783315e5bef74355"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Post_SW",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        0,
+        -0.9,
+        -0.9,
+        3
+      ]
+    },
+    {
+      "glb_node": "Post_SE",
+      "bounds_m": [
+        0.9,
+        -1.2,
+        0,
+        1.2,
+        -0.9,
+        3
+      ]
+    },
+    {
+      "glb_node": "Post_NW",
+      "bounds_m": [
+        -1.2,
+        0.9,
+        0,
+        -0.9,
+        1.2,
+        3
+      ]
+    },
+    {
+      "glb_node": "Post_NE",
+      "bounds_m": [
+        0.9,
+        0.9,
+        0,
+        1.2,
+        1.2,
+        3
+      ]
+    },
+    {
+      "glb_node": "Beam_S",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        3,
+        1.2,
+        -0.9,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Beam_N",
+      "bounds_m": [
+        -1.2,
+        0.9,
+        3,
+        1.2,
+        1.2,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_W",
+      "bounds_m": [
+        -0.97,
+        -0.9,
+        3.06,
+        -0.83,
+        0.9,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_C",
+      "bounds_m": [
+        -0.07,
+        -0.9,
+        3.06,
+        0.07,
+        0.9,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Joist_E",
+      "bounds_m": [
+        0.83,
+        -0.9,
+        3.06,
+        0.97,
+        0.9,
+        3.24
+      ]
+    },
+    {
+      "glb_node": "Floor_01",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        3.24,
+        1.2,
+        -0.9,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_02",
+      "bounds_m": [
+        -1.2,
+        -0.9,
+        3.24,
+        1.2,
+        -0.6,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_03",
+      "bounds_m": [
+        -1.2,
+        -0.6,
+        3.24,
+        1.2,
+        -0.3,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_04",
+      "bounds_m": [
+        -1.2,
+        -0.3,
+        3.24,
+        1.2,
+        0,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_05",
+      "bounds_m": [
+        -1.2,
+        0,
+        3.24,
+        1.2,
+        0.3,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_06",
+      "bounds_m": [
+        -1.2,
+        0.3,
+        3.24,
+        1.2,
+        0.6,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_07",
+      "bounds_m": [
+        -1.2,
+        0.6,
+        3.24,
+        1.2,
+        0.9,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Floor_08",
+      "bounds_m": [
+        -1.2,
+        0.9,
+        3.24,
+        1.2,
+        1.2,
+        3.3
+      ]
+    },
+    {
+      "glb_node": "Girder_C",
+      "bounds_m": [
+        -1.05,
+        -0.11,
+        2.82,
+        1.05,
+        0.11,
+        3.06
+      ]
+    },
+    {
+      "glb_node": "Pier_W",
+      "bounds_m": [
+        -0.81,
+        -0.11,
+        0,
+        -0.59,
+        0.11,
+        2.82
+      ]
+    },
+    {
+      "glb_node": "Pier_E",
+      "bounds_m": [
+        0.59,
+        -0.11,
+        0,
+        0.81,
+        0.11,
+        2.82
+      ]
+    }
+  ]
+}

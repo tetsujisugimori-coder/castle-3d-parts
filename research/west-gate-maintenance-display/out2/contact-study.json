@@ -1,0 +1,370 @@
+{
+  "fixed": {
+    "contacts": [
+      {
+        "i": 0,
+        "base_contact_mm2": 0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [],
+        "kind": "GAP_OR_PARTIAL"
+      },
+      {
+        "i": 1,
+        "base_contact_mm2": 0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [],
+        "kind": "GAP_OR_PARTIAL"
+      },
+      {
+        "i": 2,
+        "base_contact_mm2": 0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [],
+        "kind": "GAP_OR_PARTIAL"
+      },
+      {
+        "i": 3,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [],
+        "kind": "FULL_NOMINAL"
+      }
+    ],
+    "full_supports": [
+      3
+    ],
+    "between_support_collisions": [],
+    "overlaps_central_seat_marker": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_four_corner_complete": false,
+    "roundtrip_solids": 11
+  },
+  "stack": {
+    "contacts": [
+      {
+        "i": 0,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999,
+          99.99999999999999,
+          99.99999999999999,
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 1,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999,
+          99.99999999999999,
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 2,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "GAP_OR_PARTIAL"
+      },
+      {
+        "i": 3,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 0,
+        "interlayer_mm2": [],
+        "kind": "GAP_OR_PARTIAL"
+      }
+    ],
+    "full_supports": [
+      0,
+      1
+    ],
+    "between_support_collisions": [],
+    "overlaps_central_seat_marker": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_four_corner_complete": false,
+    "roundtrip_solids": 19
+  },
+  "two": {
+    "contacts": [
+      {
+        "i": 0,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 1,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 2,
+        "kind": "MISSING"
+      },
+      {
+        "i": 3,
+        "kind": "MISSING"
+      }
+    ],
+    "full_supports": [
+      0,
+      1
+    ],
+    "between_support_collisions": [],
+    "overlaps_central_seat_marker": [
+      0.0,
+      0.0
+    ],
+    "expected_four_corner_complete": false,
+    "roundtrip_solids": 9
+  },
+  "four": {
+    "contacts": [
+      {
+        "i": 0,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 1,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 2,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 3,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      }
+    ],
+    "full_supports": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "between_support_collisions": [],
+    "overlaps_central_seat_marker": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_four_corner_complete": true,
+    "roundtrip_solids": 15
+  },
+  "missing": {
+    "contacts": [
+      {
+        "i": 0,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 1,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 2,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 3,
+        "kind": "MISSING"
+      }
+    ],
+    "full_supports": [
+      0,
+      1,
+      2
+    ],
+    "between_support_collisions": [],
+    "overlaps_central_seat_marker": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_four_corner_complete": false
+  },
+  "shift": {
+    "contacts": [
+      {
+        "i": 0,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 1,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 2,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 3,
+        "base_contact_mm2": 35.0,
+        "top_contact_mm2": 90.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "GAP_OR_PARTIAL"
+      }
+    ],
+    "full_supports": [
+      0,
+      1,
+      2
+    ],
+    "between_support_collisions": [],
+    "overlaps_central_seat_marker": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_four_corner_complete": false
+  },
+  "sag": {
+    "contacts": [
+      {
+        "i": 0,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 1,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 2,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 100.0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "FULL_NOMINAL"
+      },
+      {
+        "i": 3,
+        "base_contact_mm2": 100.0,
+        "top_contact_mm2": 0,
+        "interlayer_mm2": [
+          99.99999999999999
+        ],
+        "kind": "GAP_OR_PARTIAL"
+      }
+    ],
+    "full_supports": [
+      0,
+      1,
+      2
+    ],
+    "between_support_collisions": [],
+    "overlaps_central_seat_marker": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_four_corner_complete": false
+  }
+}

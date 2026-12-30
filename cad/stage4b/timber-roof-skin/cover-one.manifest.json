@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-COVER-BAY-D",
+  "revision": "W15-U2-T1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "commit": "e82be41822e1de68649460d29c07ac511ff0c978",
+    "tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+    "acceptance": "must_check_linked_PR"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "centerline X=0, package center Y=0, rafter crest datum Z=0. Assembly absolute Z as Wave14."
+  },
+  "files": {
+    "cad": {
+      "path": "cover-one.FCStd",
+      "sha256": "4809d64adb7a1fe2d4162a896d675ee7a60cb3575645e795a529b1988e17e2e0"
+    },
+    "step": {
+      "path": "cover-one.step",
+      "sha256": "bac7488d12d99dedde33401d5959acd83a3c2cb8b716eb6a8f5d11f8619b1c22"
+    },
+    "blender": {
+      "path": "cover-one.blend",
+      "sha256": "fc55275f19db1a86dfa7d8f7bfbf6cd507c8b6de67bf3a00344e69bfd0dc6cca"
+    },
+    "glb": {
+      "path": "cover-one.glb",
+      "sha256": "49e333a4fec00d8f7e21549049d9cd39e44da69577a6d1684dc4dd16d65c4c8f"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Post_SW",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        0.0,
+        -0.9,
+        -0.9,
+        3.0
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Post_SE",
+      "bounds_m": [
+        0.9,
+        -1.2,
+        0.0,
+        1.2,
+        -0.9,
+        3.0
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Post_NW",
+      "bounds_m": [
+        -1.2,
+        0.9,
+        0.0,
+        -0.9,
+        1.2,
+        3.0
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Post_NE",
+      "bounds_m": [
+        0.9,
+        0.9,
+        0.0,
+        1.2,
+        1.2,
+        3.0
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Beam_S",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        3.0,
+        1.2,
+        -0.835,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Beam_N",
+      "bounds_m": [
+        -1.2,
+        0.835,
+        3.0,
+        1.2,
+        1.2,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Joist_W",
+      "bounds_m": [
+        -0.97,
+        -0.9,
+        3.06,
+        -0.83,
+        0.9,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Joist_C",
+      "bounds_m": [
+        -0.07,
+        -0.9,
+        3.06,
+        0.07,
+        0.9,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Joist_E",
+      "bounds_m": [
+        0.83,
+        -0.9,
+        3.06,
+        0.97,
+        0.9,
+        3.24
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_01",
+      "bounds_m": [
+        -1.2,
+        -1.2,
+        3.24,
+        1.2,
+        -0.9,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_02",
+      "bounds_m": [
+        -1.2,
+        -0.9,
+        3.24,
+        1.2,
+        -0.6,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_03",
+      "bounds_m": [
+        -1.2,
+        -0.6,
+        3.24,
+        1.2,
+        -0.3,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_04",
+      "bounds_m": [
+        -1.2,
+        -0.3,
+        3.24,
+        1.2,
+        0.0,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_05",
+      "bounds_m": [
+        -1.2,
+        0.0,
+        3.24,
+        1.2,
+        0.3,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_06",
+      "bounds_m": [
+        -1.2,
+        0.3,
+        3.24,
+        1.2,
+        0.6,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_07",
+      "bounds_m": [
+        -1.2,
+        0.6,
+        3.24,
+        1.2,
+        0.9,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Floor_08",
+      "bounds_m": [
+        -1.2,
+        0.9,
+        3.24,
+        1.2,
+        1.2,
+        3.3
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Girder_C",
+      "bounds_m": [
+        -1.05,
+        -0.11,
+        2.82,
+        1.05,
+        0.11,
+        3.12
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Pier_W",
+      "bounds_m": [
+        -0.81,
+        -0.11,
+        0.0,
+        -0.59,
+        0.11,
+        2.82
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Pier_E",
+      "bounds_m": [
+        0.59,
+        -0.11,
+        0.0,
+        0.81,
+        0.11,
+        2.82
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperPost_SW",
+      "bounds_m": [
+        -1.14,
+        -1.14,
+        3.24,
+        -0.96,
+        -0.96,
+        5.4
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperPost_SE",
+      "bounds_m": [
+        0.96,
+        -1.14,
+        3.24,
+        1.14,
+        -0.96,
+        5.4
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperPost_NW",
+      "bounds_m": [
+        -1.14,
+        0.96,
+        3.24,
+        -0.96,
+        1.14,
+        5.4
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperPost_NE",
+      "bounds_m": [
+        0.96,
+        0.96,
+        3.24,
+        1.14,
+        1.14,
+        5.4
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperBeam_S",
+      "bounds_m": [
+        -1.14,
+        -1.14,
+        5.4,
+        1.14,
+        -0.96,
+        5.6
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperBeam_N",
+      "bounds_m": [
+        -1.14,
+        0.96,
+        5.4,
+        1.14,
+        1.14,
+        5.6
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperGirder_W",
+      "bounds_m": [
+        -1.14,
+        -1.14,
+        5.6,
+        -0.96,
+        1.14,
+        5.78
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "UpperGirder_E",
+      "bounds_m": [
+        0.96,
+        -1.14,
+        5.6,
+        1.14,
+        1.14,
+        5.78
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofBeam_S",
+      "bounds_m": [
+        -1.14,
+        -1.14,
+        5.78,
+        1.14,
+        -0.96,
+        5.98
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofPost_W_S",
+      "bounds_m": [
+        -0.66,
+        -1.11,
+        5.98,
+        -0.54,
+        -0.99,
+        6.2
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofPost_E_S",
+      "bounds_m": [
+        0.54,
+        -1.11,
+        5.98,
+        0.66,
+        -0.99,
+        6.2
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RidgePost_S",
+      "bounds_m": [
+        -0.06,
+        -1.11,
+        5.98,
+        0.06,
+        -0.99,
+        6.5
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofBeam_N",
+      "bounds_m": [
+        -1.14,
+        0.96,
+        5.78,
+        1.14,
+        1.14,
+        5.98
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofPost_W_N",
+      "bounds_m": [
+        -0.66,
+        0.99,
+        5.98,
+        -0.54,
+        1.11,
+        6.2
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofPost_E_N",
+      "bounds_m": [
+        0.54,
+        0.99,
+        5.98,
+        0.66,
+        1.11,
+        6.2
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RidgePost_N",
+      "bounds_m": [
+        -0.06,
+        0.99,
+        5.98,
+        0.06,
+        1.11,
+        6.5
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofPurlin_W",
+      "bounds_m": [
+        -0.66,
+        -1.14,
+        6.2,
+        -0.54,
+        1.14,
+        6.35
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofPurlin_E",
+      "bounds_m": [
+        0.54,
+        -1.14,
+        6.2,
+        0.66,
+        1.14,
+        6.35
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "RoofRidge",
+      "bounds_m": [
+        -0.06,
+        -1.14,
+        6.5,
+        0.06,
+        1.14,
+        6.62
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "EaveSeat_E",
+      "bounds_m": [
+        0.99,
+        -1.14,
+        5.78,
+        1.11,
+        1.14,
+        6.125
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_E_01",
+      "bounds_m": [
+        0.0,
+        -1.0875,
+        5.825,
+        1.59,
+        -1.0125,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_E_02",
+      "bounds_m": [
+        0.0,
+        -0.7375,
+        5.825,
+        1.59,
+        -0.6625,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_E_03",
+      "bounds_m": [
+        0.0,
+        -0.3875,
+        5.825,
+        1.59,
+        -0.3125,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_E_04",
+      "bounds_m": [
+        0.0,
+        -0.0375,
+        5.825,
+        1.59,
+        0.0375,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_E_05",
+      "bounds_m": [
+        0.0,
+        0.3125,
+        5.825,
+        1.59,
+        0.3875,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_E_06",
+      "bounds_m": [
+        0.0,
+        0.6625,
+        5.825,
+        1.59,
+        0.7375,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_E_07",
+      "bounds_m": [
+        0.0,
+        1.0125,
+        5.825,
+        1.59,
+        1.0875,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "EaveSeat_W",
+      "bounds_m": [
+        -1.11,
+        -1.14,
+        5.78,
+        -0.99,
+        1.14,
+        6.125
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_W_01",
+      "bounds_m": [
+        -1.59,
+        -1.0875,
+        5.825,
+        0.0,
+        -1.0125,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_W_02",
+      "bounds_m": [
+        -1.59,
+        -0.7375,
+        5.825,
+        0.0,
+        -0.6625,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_W_03",
+      "bounds_m": [
+        -1.59,
+        -0.3875,
+        5.825,
+        0.0,
+        -0.3125,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_W_04",
+      "bounds_m": [
+        -1.59,
+        -0.0375,
+        5.825,
+        0.0,
+        0.0375,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_W_05",
+      "bounds_m": [
+        -1.59,
+        0.3125,
+        5.825,
+        0.0,
+        0.3875,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_W_06",
+      "bounds_m": [
+        -1.59,
+        0.6625,
+        5.825,
+        0.0,
+        0.7375,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Rafter_W_07",
+      "bounds_m": [
+        -1.59,
+        1.0125,
+        5.825,
+        0.0,
+        1.0875,
+        6.72
+      ],
+      "unit_id": "base"
+    },
+    {
+      "glb_node": "Deck_E",
+      "bounds_m": [
+        0.0,
+        -1.2375,
+        5.925,
+        1.59,
+        1.2375,
+        6.744
+      ],
+      "unit_id": "roof-deck"
+    },
+    {
+      "glb_node": "CoverBoards_E",
+      "bounds_m": [
+        0.0,
+        -1.2375,
+        5.949,
+        1.59,
+        1.2375,
+        6.764
+      ],
+      "unit_id": "roof-cover"
+    },
+    {
+      "glb_node": "Deck_W",
+      "bounds_m": [
+        -1.59,
+        -1.2375,
+        5.925,
+        0.0,
+        1.2375,
+        6.744
+      ],
+      "unit_id": "roof-deck"
+    },
+    {
+      "glb_node": "CoverBoards_W",
+      "bounds_m": [
+        -1.59,
+        -1.2375,
+        5.949,
+        0.0,
+        1.2375,
+        6.764
+      ],
+      "unit_id": "roof-cover"
+    },
+    {
+      "glb_node": "RoofCap",
+      "bounds_m": [
+        -0.1,
+        -1.2375,
+        6.714,
+        0.1,
+        1.2375,
+        6.808
+      ],
+      "unit_id": "roof-trim"
+    },
+    {
+      "glb_node": "Verge_Lo",
+      "bounds_m": [
+        -1.59,
+        -1.2375,
+        5.81,
+        1.59,
+        -1.2095,
+        6.72
+      ],
+      "unit_id": "roof-trim"
+    },
+    {
+      "glb_node": "Verge_Hi",
+      "bounds_m": [
+        -1.59,
+        1.2095,
+        5.81,
+        1.59,
+        1.2375,
+        6.72
+      ],
+      "unit_id": "roof-trim"
+    }
+  ],
+  "comparison_only": false,
+  "validation": "see cover-native-report.json and per-asset mesh reports"
+}

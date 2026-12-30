@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-WALL-BAND-FLOOR-SINGLE-D",
+  "revision": "W16-W1-B1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "comparison_only": false,
+  "source": {
+    "commit": "dc80e28e1753c19680dfc91c24193ebf18e514f5",
+    "tree": "1083fca313c022a44be1774faff0ae3fd6754a31",
+    "acceptance": "Wave15 integrated, user site adoption separate"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "workshop_v2": "right-handed Z-up metres",
+    "glb": "right-handed (X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "local strip centre, exterior plane Y=0, lower datum Z=0; world coordinates for reference assemblies"
+  },
+  "files": {
+    "cad": {
+      "path": "wall-band-floor-single.FCStd",
+      "sha256": "907d699dcffb426e3f6a7b468d1d43f9b4596254124d389501007142d2d19581"
+    },
+    "step": {
+      "path": "wall-band-floor-single.step",
+      "sha256": "263cc62c61522181f5975d883d970e5603fadad0f8a4bab79b573a9d227ed213"
+    },
+    "blender": {
+      "path": "wall-band-floor-single.blend",
+      "sha256": "5811890e141c19e4fb31ac146a28bf462560b10baa48d3db47894c363a40ef23"
+    },
+    "glb": {
+      "path": "wall-band-floor-single.glb",
+      "sha256": "c38e5816c804a15b5dc9f0ecbd12ba76aeca1ccb521086103b7b938dd9bffb09"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "Part_001",
+      "bounds_m": [
+        -0.9000000000000001,
+        0.0,
+        0.0,
+        0.8999999999999999,
+        0.024,
+        0.24
+      ],
+      "unit_id": "wall-finish"
+    }
+  ],
+  "validation": "wall-native-report.json and per-file mesh report",
+  "interface": "wall-interface.json; placements.json",
+  "display": {
+    "color_factors_linear_rgba": {
+      "board": [
+        0.3799999952316284,
+        0.20000000298023224,
+        0.10400000214576721,
+        1
+      ]
+    },
+    "roughness_nominal": 0.82,
+    "no_external_texture": true
+  },
+  "support": {
+    "reference_only": true,
+    "description": "exterior Y=0, mating substrate nominal Y=24; closure bands use measured beams at their sides/supports",
+    "points": "see placements.json and wall-interface.json"
+  },
+  "dimensions_mm": {
+    "Part_001": [
+      1800.0,
+      24.0,
+      240.0
+    ]
+  }
+}

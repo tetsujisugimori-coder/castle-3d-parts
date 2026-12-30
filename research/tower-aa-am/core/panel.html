@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>城郭パーツ｜第1次完成に向けた参考CAD</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#151a1d;color:#f7f0dd;font:16px/1.5 system-ui,sans-serif}header,main,footer{width:min(calc(100% - 28px),1030px);margin:auto}h1{font-size:clamp(1.5rem,4vw,2.5rem);margin-bottom:.25em}p{max-width:69ch}a{color:#ffd981}button,select{color:#fff6df;background:#293239;border:1px solid #788787;border-radius:.4rem;padding:.55rem;font:inherit}label{display:inline-block;margin:3px}button{margin:3px}canvas{width:100%;height:clamp(295px,57vh,515px);display:block;border:1px solid #57655b;border-radius:.7rem;background:#12191a;touch-action:none}small{color:#b9c8c1}#panelid{overflow-wrap:anywhere}details{margin:1em 0}summary{cursor:pointer}.tag{font-size:.84rem;letter-spacing:.1em;color:#ffda92} .tools{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:.5em}
+</style>
+<header><p class="tag">城郭パーツ研究・AA〜AM</p><h1>西櫓・木橋・門扉を確認</h1><p>固定CADの面を表示します。参考模型であり、建築施工・耐荷重・現地採用・正式供給の判定ではありません。</p></header>
+<main><div class="tools"><label>模型 <select id="model"></select></label><button type="button" data-v="front">正面</button><button type="button" data-v="side">側面</button><button type="button" data-v="top">上面</button><button type="button" data-v="reset">全景</button><button type="button" id="spread">部材を離して見る</button></div>
+<canvas id="scene" aria-label="部材を回転して観察するCADビュー" tabindex="0"></canvas><p id="panelid" aria-live="polite"></p><small>ドラッグ（タッチ可）または矢印キーで回転、ホイールで拡大。部材を離す表示は分解できる経路の証明ではありません。</small>
+<details open><summary>資料・試験</summary><ul id="refs"></ul></details></main>
+<footer><p>Windows/iPhone実機は別試験。CAD座標 mm。寸法や支持が未確定の部材を実物仕様として使用しないでください。</p></footer>
+<script type="application/json" id="data">__PAYLOAD__</script><script>
+"use strict"; const D=JSON.parse(document.getElementById('data').textContent), c=document.querySelector('canvas'), k=c.getContext('2d'), sel=document.querySelector('#model');let yaw=.61,pitch=.41,zoom=1,expanded=false,drag=null;
+for(const [key,d] of Object.entries(D.views)){const o=document.createElement('option');o.value=key;o.textContent=key;sel.append(o);}
+for(const [label,ref] of D.links){const a=document.createElement("a"), li=document.createElement("li");a.textContent=label;a.href=ref;li.append(a);document.querySelector("#refs").append(li);}
+const angle=()=>[Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch)];
+function shade(n,w){let a=/foot|stone|pad|pier/i.test(n)?[115,153,149]:/w24|receiver|seat|key|lock|stop/i.test(n)?[232,155,66]:/beam|joist|girder/i.test(n)?[163,116,74]:[196,155,111];return 'rgb('+a.map(x=>Math.round(x*w)).join(',')+')';}
+function draw(){
+ const v=D.views[sel.value];if(!v||!v.rows.length)return;
+ const ratio=window.devicePixelRatio||1, w=c.clientWidth,h=c.clientHeight;c.width=Math.round(w*ratio);c.height=Math.round(h*ratio);k.scale(ratio,ratio);k.fillStyle='#12191a';k.fillRect(0,0,w,h);
+ const low=[0,1,2].map(i=>Math.min(...v.rows.map(r=>r.bb[i]))),hi=[3,4,5].map(i=>Math.max(...v.rows.map(r=>r.bb[i]))), mid=low.map((a,i)=>(a+hi[i])/2);
+ const [cy,sy,cp,sp]=angle(), res=[];
+ let xm=0,ym=0;
+ for(const r of v.rows){
+  const off=expanded?mid.map((m,i)=>((r.bb[i]+r.bb[i+3])/2-m)*.42):[0,0,0];
+  const a=r.v.map(([x,y,z])=>{x+=off[0]-mid[0];y+=off[1]-mid[1];z+=off[2]-mid[2];const xx=cy*x-sy*y,yy=sy*x+cy*y;const b=[xx,cp*z-sp*yy,cp*yy+sp*z];xm=Math.max(xm,Math.abs(b[0]));ym=Math.max(ym,Math.abs(b[1]));return b;});
+  for(const f of r.f){
+   const t=f.map(i=>a[i]);const [p,q,s]=t;const m=(q[0]-p[0])*(s[1]-p[1])-(q[1]-p[1])*(s[0]-p[0]);if(m>=0)continue;
+   res.push([t,(p[2]+q[2]+s[2])/3,shade(r.n,.67+Math.min(.33,Math.abs(m)/(Math.hypot(q[0]-p[0],q[1]-p[1])*Math.hypot(s[0]-p[0],s[1]-p[1])||1)*.33))]);
+  }
+ }
+ const fit=zoom*.87*Math.min(w/(2*xm||1),h/(2*ym||1));res.sort((a,b)=>a[1]-b[1]);for(const [t,z,color] of res){k.beginPath();for(const [i,p] of t.entries())k[i?'lineTo':'moveTo'](w/2+p[0]*fit,h/2-p[1]*fit);k.closePath();k.fillStyle=color;k.fill();k.strokeStyle=color;k.lineWidth=.40;k.stroke();}
+ const bar=Math.min(w*.24,1000*fit),mm=Math.round(bar/fit);k.strokeStyle='#f4e2b2';k.lineWidth=2;k.beginPath();k.moveTo(16,h-20);k.lineTo(16+bar,h-20);k.stroke();k.font='12px system-ui';k.fillStyle='#f4e2b2';k.fillText('約 '+mm+' mm',16,h-27);
+ document.getElementById('panelid').textContent=sel.value+' · '+v.rows.length+'部材表示 · CAD SHA-256 '+v.sha256;
+}
+sel.onchange=()=>{expanded=false;zoom=1;draw();};
+for(const b of document.querySelectorAll('[data-v]'))b.onclick=()=>{[yaw,pitch]=({front:[0,0],side:[Math.PI/2,0],top:[0,Math.PI/2],reset:[.61,.41]})[b.dataset.v];zoom=1;draw();};
+document.querySelector('#spread').onclick=()=>{expanded=!expanded;draw();};
+c.addEventListener('pointerdown',e=>{c.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY];});c.addEventListener('pointermove',e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.009;pitch=Math.max(-1.56,Math.min(1.56,pitch+(e.clientY-drag[1])*.009));drag=[e.clientX,e.clientY];draw();});c.onpointerup=c.onpointercancel=()=>{drag=null;};
+c.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.min(3,Math.max(.4,zoom*Math.exp(-e.deltaY*.001)));draw();},{passive:false});
+c.addEventListener('keydown',e=>{if(!e.key.startsWith('Arrow'))return;e.preventDefault();if(e.key==='ArrowLeft')yaw-=.12;if(e.key==='ArrowRight')yaw+=.12;if(e.key==='ArrowUp')pitch=Math.min(1.56,pitch+.12);if(e.key==='ArrowDown')pitch=Math.max(-1.56,pitch-.12);draw();});
+(new ResizeObserver(draw)).observe(c);draw();
+</script></html>

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-L-UPPER-LOCK-PIN",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "l-upper-lock-pin.glb",
+      "sha256": "f4ed770e32c13754b09549481004233495d7b948cc32c03e7f6a39ab15e68c10",
+      "size_bytes": 25224
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "L-upper-lock-pin",
+      "unit_id": "upper-lock-pin",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0059982,
+        0.048,
+        0.006
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-L-SUPPORT-1",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "l-support-1.glb",
+      "sha256": "598224a4f4dc539b344bd069c58499450b7881ca8aa1cf9cfc535218eeb507cf",
+      "size_bytes": 1760
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "L-support-1",
+      "unit_id": "support-1",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.13,
+        0.122,
+        0.422
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-UPPER-CROSS-BEAM-D",
+  "revision": "D0",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-edge-support/edge-one.FCStd",
+    "sha256": "cbc68613cf218e1c270f8c6878e1140fca34d43800ece9d61f6a63b0f4198bf0",
+    "commit": "56cc298aa228458c2fdb74bc6763eba816d84d2a",
+    "tree": "591239927be7f5f63acff489b4838bb2f883f344"
+  },
+  "files": {
+    "cad": {
+      "path": "upper-cross-beam.FCStd",
+      "sha256": "b200da7d48245de9ae697219b4645407ef182b11f3558807329c4da39ac2760d"
+    },
+    "step": {
+      "path": "upper-cross-beam.step",
+      "sha256": "0c0360bf743846e4860a918448ff3692ab0d835bd9df412da1e46151cbb54452"
+    },
+    "blender": {
+      "path": "upper-cross-beam.blend",
+      "sha256": "56d004a286f95d6a497396d0308273f05f7e972810fb29cc80c550d301f58a4b"
+    },
+    "glb": {
+      "path": "upper-cross-beam.glb",
+      "sha256": "64df4461bf482368bf4bf72d013b0f55935fc20ff26b56f7346f74c468f77e10"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "UpperBeam_Part",
+      "bounds_m": [
+        -1.14,
+        -0.09,
+        0.0,
+        1.14,
+        0.09,
+        0.2
+      ]
+    }
+  ]
+}

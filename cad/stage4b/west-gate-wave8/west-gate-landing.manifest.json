@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "assembly_id": "YAM-WEST-LANDING",
+  "revision": "D8",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "material": "土色の参考表示",
+  "ports": {
+    "near": {
+      "point_m": [
+        0,
+        -0.8,
+        0
+      ],
+      "outward": [
+        0,
+        -1,
+        0
+      ],
+      "type": "west-gate-wave8-path"
+    },
+    "far": {
+      "point_m": [
+        0,
+        2.4,
+        0
+      ],
+      "outward": [
+        0,
+        1,
+        0
+      ],
+      "type": "west-gate-wave8-path"
+    }
+  },
+  "files": {
+    "glb": {
+      "path": "west-gate-landing.glb",
+      "repository_path": "cad/stage4b/west-gate-wave8/west-gate-landing.glb",
+      "sha256": "f0105ca854f086f3a5466438878f75de4765931c70947c6925b58e7ad1d5250e"
+    },
+    "cad": {
+      "path": "west-gate-landing.FCStd",
+      "repository_path": "cad/stage4b/west-gate-wave8/west-gate-landing.FCStd",
+      "sha256": "44a99d049e8faa491e4168c97a02fe513fe78595b6c3fa2d6bc0be7ab77b67ad"
+    },
+    "step": {
+      "path": "west-gate-landing.step",
+      "repository_path": "cad/stage4b/west-gate-wave8/west-gate-landing.step",
+      "sha256": "86a15346eb659c0c93d3fa1036cb409f1f5ce9975ceb9e16b364de0c1208e44c"
+    },
+    "blender": {
+      "path": "west-gate-landing.blend",
+      "repository_path": "blender/stage4b/wave8/west-gate-landing.blend",
+      "sha256": "aa3d854390737363099bea075b35d40f2976c06af34a227ff78357103ff1b127"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "WestGateLanding",
+      "bounds_m": [
+        -2.8,
+        -0.8,
+        -0.15,
+        2.8,
+        2.4,
+        0.0
+      ]
+    }
+  ]
+}

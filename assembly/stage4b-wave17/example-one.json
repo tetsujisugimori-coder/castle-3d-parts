@@ -1,0 +1,23 @@
+{
+  "basis": "D",
+  "catalog_commit": "707f668db6b286b1c655e2454577aa47fb93338f",
+  "connections": [],
+  "frame": "right-handed-Z-up",
+  "instances": [
+    {
+      "definition_id": "TIMBER-LADDER-BAY-D",
+      "id": "Ladder001",
+      "pose": null,
+      "revision": "W17-A83",
+      "translation_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_quarters": 0
+    }
+  ],
+  "schema_version": 2,
+  "unit": "m",
+  "catalog_sha256": "dec93c8444d62b23206291a077ac8fa7f2230decc17b495faa30b559a519ca1b"
+}

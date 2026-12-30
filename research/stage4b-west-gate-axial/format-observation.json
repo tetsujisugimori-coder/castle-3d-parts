@@ -1,0 +1,32 @@
+{
+  "4200A": {
+    "parts": 33,
+    "sha256": "ee458679ca196bbdabd342c830374a535fc5839bccaf5878d98c6984ac11a19e",
+    "max_coordinate_bound_m": 1.1444091807533141e-07
+  },
+  "4200B": {
+    "parts": 33,
+    "sha256": "e01fa215b3bbcf1337a5707aa3f4422d0d7bd9e9a77a823d552f4f750bfb12f8",
+    "max_coordinate_bound_m": 1.1444091807533141e-07
+  },
+  "4200C": {
+    "parts": 35,
+    "sha256": "a6eec7295f1f35d7456970d71710f99fee08408f760d011930297e0c12874ba0",
+    "max_coordinate_bound_m": 1.1444091807533141e-07
+  },
+  "4600A": {
+    "parts": 33,
+    "sha256": "2bc62271c9d756b032f3cb0c7f9b864804884e34fb62e6cb44f312c4088a05ed",
+    "max_coordinate_bound_m": 1.1444091807533141e-07
+  },
+  "4600B": {
+    "parts": 33,
+    "sha256": "5552cc2e16ab44061d4f9e571efd1b87f85ee67617649b74a253fdc82b530664",
+    "max_coordinate_bound_m": 1.1444091807533141e-07
+  },
+  "4600C": {
+    "parts": 35,
+    "sha256": "3cbc7f9c3a1f2865b1f0d974df68e8e4c1769469340282b28dabe2bbea2d038e",
+    "max_coordinate_bound_m": 1.1444091807533141e-07
+  }
+}

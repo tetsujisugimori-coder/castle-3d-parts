@@ -1,0 +1,1297 @@
+{
+  "variants": {
+    "one": [
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallOpening_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-single",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3000
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallBandFloor_E_1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallOpening_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-single",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3000
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallBandFloor_W_1"
+        }
+      },
+      {
+        "stem": "wall-panel-entry-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSkin_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000-entry",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-frame-door",
+        "role": "wall-opening",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallOpening_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-2100-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          3300
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSkin_S_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2100",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          3300
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_S_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-gable",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          5600
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallBandGable_S"
+        }
+      },
+      {
+        "stem": "wall-gable-rail",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          5980
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_Gable_S"
+        }
+      },
+      {
+        "stem": "wall-gable-skin",
+        "role": "wall-gable",
+        "xyz_mm": [
+          0,
+          -1140,
+          5980
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallGable_S"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          1140,
+          0
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSkin_N_2_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          1140,
+          0
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_N_2_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-2100-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          1140,
+          3300
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSkin_N_2_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2100",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          1140,
+          3300
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_N_2_L2"
+        }
+      },
+      {
+        "stem": "wall-band-gable",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          1140,
+          5600
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallBandGable_N"
+        }
+      },
+      {
+        "stem": "wall-gable-rail",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          1140,
+          5980
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_Gable_N"
+        }
+      },
+      {
+        "stem": "wall-gable-skin",
+        "role": "wall-gable",
+        "xyz_mm": [
+          0,
+          1140,
+          5980
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallGable_N"
+        }
+      },
+      {
+        "stem": "wall-eave-short",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          5780
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallEave_E"
+        }
+      },
+      {
+        "stem": "wall-eave-short",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          5780
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallEave_W"
+        }
+      }
+    ],
+    "two": [
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallOpening_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-mid-right",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3000
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallBandFloor_E_1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallOpening_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-mid-left",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3000
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallBandFloor_W_1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          2100.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_2_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          2100.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_2_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          2100.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_2_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          2100.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_2_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          1140,
+          2100.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallOpening_E_2_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-mid-left",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          2100.0,
+          3000
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallBandFloor_E_2"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          2100.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_2_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          2100.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_2_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          2100.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_2_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          2100.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_2_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          -1140,
+          2100.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallOpening_W_2_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-mid-right",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          2100.0,
+          3000
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallBandFloor_W_2"
+        }
+      },
+      {
+        "stem": "wall-panel-entry-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSkin_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000-entry",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-frame-door",
+        "role": "wall-opening",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallOpening_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-2100-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          3300
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSkin_S_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2100",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          3300
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_S_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-gable",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          5600
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallBandGable_S"
+        }
+      },
+      {
+        "stem": "wall-gable-rail",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          5980
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_Gable_S"
+        }
+      },
+      {
+        "stem": "wall-gable-skin",
+        "role": "wall-gable",
+        "xyz_mm": [
+          0,
+          -1140,
+          5980
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallGable_S"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          3240,
+          0
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSkin_N_2_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          3240,
+          0
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_N_2_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-2100-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          3240,
+          3300
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSkin_N_2_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2100",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          3240,
+          3300
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_N_2_L2"
+        }
+      },
+      {
+        "stem": "wall-band-gable",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          3240,
+          5600
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallBandGable_N"
+        }
+      },
+      {
+        "stem": "wall-gable-rail",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          3240,
+          5980
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_Gable_N"
+        }
+      },
+      {
+        "stem": "wall-gable-skin",
+        "role": "wall-gable",
+        "xyz_mm": [
+          0,
+          3240,
+          5980
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallGable_N"
+        }
+      },
+      {
+        "stem": "wall-eave-long",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          1050.0,
+          5780
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallEave_E"
+        }
+      },
+      {
+        "stem": "wall-eave-long",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          1050.0,
+          5780
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallEave_W"
+        }
+      }
+    ],
+    "slope": [
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSkin_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallSubstrate_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallOpening_E_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-single",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          3000
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallBandFloor_E_1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          0
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-window-2300-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSkin_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2300",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallSubstrate_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-frame-win",
+        "role": "wall-opening",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3300
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallOpening_W_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-floor-single",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          3000
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallBandFloor_W_1"
+        }
+      },
+      {
+        "stem": "wall-panel-entry-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSkin_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000-entry",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-frame-door",
+        "role": "wall-opening",
+        "xyz_mm": [
+          0,
+          -1140,
+          0
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallOpening_S_1_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-2100-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          3300
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSkin_S_1_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2100",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          3300
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_S_1_L2"
+        }
+      },
+      {
+        "stem": "wall-band-gable",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          -1140,
+          5600
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallBandGable_S"
+        }
+      },
+      {
+        "stem": "wall-gable-rail",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          -1140,
+          5980
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallSubstrate_Gable_S"
+        }
+      },
+      {
+        "stem": "wall-gable-skin",
+        "role": "wall-gable",
+        "xyz_mm": [
+          0,
+          -1140,
+          5980
+        ],
+        "yaw_quarters": 0,
+        "nodes": {
+          "Part_001": "WallGable_S"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-3000-1800",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          1140,
+          0
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSkin_N_2_L1"
+        }
+      },
+      {
+        "stem": "wall-substrate-1800-3000",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          1140,
+          0
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_N_2_L1"
+        }
+      },
+      {
+        "stem": "wall-panel-solid-2100-1920",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          1140,
+          3300
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSkin_N_2_L2"
+        }
+      },
+      {
+        "stem": "wall-substrate-1920-2100",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          1140,
+          3300
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_N_2_L2"
+        }
+      },
+      {
+        "stem": "wall-band-gable",
+        "role": "wall-finish",
+        "xyz_mm": [
+          0,
+          1140,
+          5600
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallBandGable_N"
+        }
+      },
+      {
+        "stem": "wall-gable-rail",
+        "role": "wall-substrate",
+        "xyz_mm": [
+          0,
+          1140,
+          5980
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallSubstrate_Gable_N"
+        }
+      },
+      {
+        "stem": "wall-gable-skin",
+        "role": "wall-gable",
+        "xyz_mm": [
+          0,
+          1140,
+          5980
+        ],
+        "yaw_quarters": 2,
+        "nodes": {
+          "Part_001": "WallGable_N"
+        }
+      },
+      {
+        "stem": "wall-eave-short",
+        "role": "wall-finish",
+        "xyz_mm": [
+          1140,
+          0.0,
+          5780
+        ],
+        "yaw_quarters": 1,
+        "nodes": {
+          "Part_001": "WallEave_E"
+        }
+      },
+      {
+        "stem": "wall-eave-short",
+        "role": "wall-finish",
+        "xyz_mm": [
+          -1140,
+          0.0,
+          5780
+        ],
+        "yaw_quarters": 3,
+        "nodes": {
+          "Part_001": "WallEave_W"
+        }
+      }
+    ]
+  }
+}

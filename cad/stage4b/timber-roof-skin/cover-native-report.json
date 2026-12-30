@@ -1,0 +1,1418 @@
+{
+  "source_head": "e82be41822e1de68649460d29c07ac511ff0c978",
+  "source_tree": "3f17ea6b1df98a39bdac515a5165518bca2a86a1",
+  "tool": [
+    "1",
+    "0",
+    "0"
+  ],
+  "occt": "7.8.1",
+  "source_verification": {
+    "rafter-one": {
+      "solids": 55,
+      "files": {
+        "cad": {
+          "path": "rafter-one.FCStd",
+          "sha256": "07dae7a412d6c207877607f31c30ec379141733f853286cf8d91fa3629da94ef"
+        },
+        "step": {
+          "path": "rafter-one.step",
+          "sha256": "10bbcbcc2c459a8d75e6bd7a606b5b4c7963ab4e6edeb9e17447223a02f031e2"
+        },
+        "blender": {
+          "path": "rafter-one.blend",
+          "sha256": "985e0f40e6c67009988f33e1cb890111892465421458b4284c35b3cdeae43b7b"
+        },
+        "glb": {
+          "path": "rafter-one.glb",
+          "sha256": "fc892b75c92a6402f8e9576ccc4afa73e45b2171e1250b303dfdaaf00a61d150"
+        }
+      }
+    },
+    "rafter-two": {
+      "solids": 90,
+      "files": {
+        "cad": {
+          "path": "rafter-two.FCStd",
+          "sha256": "aeb2b56771c9ede4b78b8a0654fcf606f08fae7a3a8b6fa43bf48e188cb02ed4"
+        },
+        "step": {
+          "path": "rafter-two.step",
+          "sha256": "8fb2004f696f4fb673887bf4c42248d9e2269accfdf37cb017ad3dc9e84f1f3f"
+        },
+        "blender": {
+          "path": "rafter-two.blend",
+          "sha256": "43c9acfaa42f19a70fe66bc29646bd4b9a38e8c4d10cd4b795572b398bce5fa6"
+        },
+        "glb": {
+          "path": "rafter-two.glb",
+          "sha256": "71085b77c23c45c6c9f1e253f1e2e4bbc9c7b3789e579dc76486e4bbab42672c"
+        }
+      }
+    },
+    "rafter-slope": {
+      "solids": 55,
+      "files": {
+        "cad": {
+          "path": "rafter-slope.FCStd",
+          "sha256": "1eaca84d805c00e3a5e5c05ec303c5927d2cdf83b5eb1b1a55e4e26234917452"
+        },
+        "step": {
+          "path": "rafter-slope.step",
+          "sha256": "54c58ddd7d4c2b99025cab31d2063780bdd136fe8d9e34192325f047871e6a5f"
+        },
+        "blender": {
+          "path": "rafter-slope.blend",
+          "sha256": "e6d06c7601f4644182ed4d3f08ac11750fe92eb828617816e2871c906cb5b0a7"
+        },
+        "glb": {
+          "path": "rafter-slope.glb",
+          "sha256": "cd66a3cd933d975b3ec84d2d0b18615648c1a0e8cb00cd87ce209127f725dea2"
+        }
+      }
+    }
+  },
+  "measurements": {
+    "rafter-one": {
+      "Rafter_E_01": {
+        "bbox_mm": [
+          0.0,
+          -1087.5,
+          5825.0,
+          1590.0,
+          -1012.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_02": {
+        "bbox_mm": [
+          0.0,
+          -737.5,
+          5825.0,
+          1590.0,
+          -662.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_03": {
+        "bbox_mm": [
+          0.0,
+          -387.5,
+          5825.0,
+          1590.0,
+          -312.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_04": {
+        "bbox_mm": [
+          0.0,
+          -37.5,
+          5825.0,
+          1590.0,
+          37.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_05": {
+        "bbox_mm": [
+          0.0,
+          312.5,
+          5825.0,
+          1590.0,
+          387.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_06": {
+        "bbox_mm": [
+          0.0,
+          662.5,
+          5825.0,
+          1590.0,
+          737.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_07": {
+        "bbox_mm": [
+          0.0,
+          1012.5,
+          5825.0,
+          1590.0,
+          1087.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_01": {
+        "bbox_mm": [
+          -1590.0,
+          -1087.5,
+          5825.0,
+          0.0,
+          -1012.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_02": {
+        "bbox_mm": [
+          -1590.0,
+          -737.5,
+          5825.0,
+          0.0,
+          -662.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_03": {
+        "bbox_mm": [
+          -1590.0,
+          -387.5,
+          5825.0,
+          0.0,
+          -312.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_04": {
+        "bbox_mm": [
+          -1590.0,
+          -37.5,
+          5825.0,
+          0.0,
+          37.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_05": {
+        "bbox_mm": [
+          -1590.0,
+          312.5,
+          5825.0,
+          0.0,
+          387.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_06": {
+        "bbox_mm": [
+          -1590.0,
+          662.5,
+          5825.0,
+          0.0,
+          737.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_07": {
+        "bbox_mm": [
+          -1590.0,
+          1012.5,
+          5825.0,
+          0.0,
+          1087.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      }
+    },
+    "rafter-two": {
+      "Rafter_E_01": {
+        "bbox_mm": [
+          0.0,
+          -1087.5,
+          5825.0,
+          1590.0,
+          -1012.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_02": {
+        "bbox_mm": [
+          0.0,
+          -737.5,
+          5825.0,
+          1590.0,
+          -662.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_03": {
+        "bbox_mm": [
+          0.0,
+          -387.5,
+          5825.0,
+          1590.0,
+          -312.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_04": {
+        "bbox_mm": [
+          0.0,
+          -37.5,
+          5825.0,
+          1590.0,
+          37.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_05": {
+        "bbox_mm": [
+          0.0,
+          312.5,
+          5825.0,
+          1590.0,
+          387.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_06": {
+        "bbox_mm": [
+          0.0,
+          662.5,
+          5825.0,
+          1590.0,
+          737.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_07": {
+        "bbox_mm": [
+          0.0,
+          1012.5,
+          5825.0,
+          1590.0,
+          1087.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_08": {
+        "bbox_mm": [
+          0.0,
+          1362.5,
+          5825.0,
+          1590.0,
+          1437.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_09": {
+        "bbox_mm": [
+          0.0,
+          1712.5,
+          5825.0,
+          1590.0,
+          1787.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_10": {
+        "bbox_mm": [
+          0.0,
+          2062.5,
+          5825.0,
+          1590.0,
+          2137.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_11": {
+        "bbox_mm": [
+          0.0,
+          2412.5,
+          5825.0,
+          1590.0,
+          2487.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_12": {
+        "bbox_mm": [
+          0.0,
+          2762.5,
+          5825.0,
+          1590.0,
+          2837.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_13": {
+        "bbox_mm": [
+          0.0,
+          3112.5,
+          5825.0,
+          1590.0,
+          3187.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_01": {
+        "bbox_mm": [
+          -1590.0,
+          -1087.5,
+          5825.0,
+          0.0,
+          -1012.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_02": {
+        "bbox_mm": [
+          -1590.0,
+          -737.5,
+          5825.0,
+          0.0,
+          -662.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_03": {
+        "bbox_mm": [
+          -1590.0,
+          -387.5,
+          5825.0,
+          0.0,
+          -312.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_04": {
+        "bbox_mm": [
+          -1590.0,
+          -37.5,
+          5825.0,
+          0.0,
+          37.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_05": {
+        "bbox_mm": [
+          -1590.0,
+          312.5,
+          5825.0,
+          0.0,
+          387.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_06": {
+        "bbox_mm": [
+          -1590.0,
+          662.5,
+          5825.0,
+          0.0,
+          737.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_07": {
+        "bbox_mm": [
+          -1590.0,
+          1012.5,
+          5825.0,
+          0.0,
+          1087.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_08": {
+        "bbox_mm": [
+          -1590.0,
+          1362.5,
+          5825.0,
+          0.0,
+          1437.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_09": {
+        "bbox_mm": [
+          -1590.0,
+          1712.5,
+          5825.0,
+          0.0,
+          1787.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_10": {
+        "bbox_mm": [
+          -1590.0,
+          2062.5,
+          5825.0,
+          0.0,
+          2137.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_11": {
+        "bbox_mm": [
+          -1590.0,
+          2412.5,
+          5825.0,
+          0.0,
+          2487.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_12": {
+        "bbox_mm": [
+          -1590.0,
+          2762.5,
+          5825.0,
+          0.0,
+          2837.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_13": {
+        "bbox_mm": [
+          -1590.0,
+          3112.5,
+          5825.0,
+          0.0,
+          3187.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      }
+    },
+    "rafter-slope": {
+      "Rafter_E_01": {
+        "bbox_mm": [
+          0.0,
+          -1087.5,
+          5825.0,
+          1590.0,
+          -1012.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_02": {
+        "bbox_mm": [
+          0.0,
+          -737.5,
+          5825.0,
+          1590.0,
+          -662.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_03": {
+        "bbox_mm": [
+          0.0,
+          -387.5,
+          5825.0,
+          1590.0,
+          -312.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_04": {
+        "bbox_mm": [
+          0.0,
+          -37.5,
+          5825.0,
+          1590.0,
+          37.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_05": {
+        "bbox_mm": [
+          0.0,
+          312.5,
+          5825.0,
+          1590.0,
+          387.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_06": {
+        "bbox_mm": [
+          0.0,
+          662.5,
+          5825.0,
+          1590.0,
+          737.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_E_07": {
+        "bbox_mm": [
+          0.0,
+          1012.5,
+          5825.0,
+          1590.0,
+          1087.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_01": {
+        "bbox_mm": [
+          -1590.0,
+          -1087.5,
+          5825.0,
+          0.0,
+          -1012.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_02": {
+        "bbox_mm": [
+          -1590.0,
+          -737.5,
+          5825.0,
+          0.0,
+          -662.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_03": {
+        "bbox_mm": [
+          -1590.0,
+          -387.5,
+          5825.0,
+          0.0,
+          -312.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_04": {
+        "bbox_mm": [
+          -1590.0,
+          -37.5,
+          5825.0,
+          0.0,
+          37.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_05": {
+        "bbox_mm": [
+          -1590.0,
+          312.5,
+          5825.0,
+          0.0,
+          387.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_06": {
+        "bbox_mm": [
+          -1590.0,
+          662.5,
+          5825.0,
+          0.0,
+          737.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      },
+      "Rafter_W_07": {
+        "bbox_mm": [
+          -1590.0,
+          1012.5,
+          5825.0,
+          0.0,
+          1087.5,
+          6720.0
+        ],
+        "plane_max_residual_mm": 0.0
+      }
+    }
+  },
+  "adopted": {
+    "cover-one": {
+      "analysis": {
+        "members": 62,
+        "pairs": 1891,
+        "face_contacts": {
+          "Post_SW\u2192Beam_S": 90000.0,
+          "Post_SE\u2192Beam_S": 90000.0,
+          "Post_NW\u2192Beam_N": 90000.0,
+          "Post_NE\u2192Beam_N": 90000.0,
+          "Beam_S\u2192Joist_W": 34300.0,
+          "Beam_S\u2192Joist_C": 34300.0,
+          "Beam_S\u2192Joist_E": 34300.0,
+          "Beam_S\u2192Floor_01": 653752.0,
+          "Beam_S\u2192UpperPost_SW": 32400.0,
+          "Beam_S\u2192UpperPost_SE": 32400.0,
+          "Beam_N\u2192Joist_W": 34300.0,
+          "Beam_N\u2192Joist_C": 34300.0,
+          "Beam_N\u2192Joist_E": 34300.0,
+          "Beam_N\u2192Floor_08": 653752.0,
+          "Beam_N\u2192UpperPost_NW": 32400.0,
+          "Beam_N\u2192UpperPost_NE": 32400.0,
+          "Joist_W\u2192Floor_02": 42000.0,
+          "Joist_W\u2192Floor_03": 42000.0,
+          "Joist_W\u2192Floor_04": 42000.0,
+          "Joist_W\u2192Floor_05": 42000.0,
+          "Joist_W\u2192Floor_06": 42000.0,
+          "Joist_W\u2192Floor_07": 42000.0,
+          "Joist_W\u2192Girder_C": 30800.0,
+          "Joist_C\u2192Floor_02": 42000.0,
+          "Joist_C\u2192Floor_03": 42000.0,
+          "Joist_C\u2192Floor_04": 42000.0,
+          "Joist_C\u2192Floor_05": 42000.0,
+          "Joist_C\u2192Floor_06": 42000.0,
+          "Joist_C\u2192Floor_07": 42000.0,
+          "Joist_C\u2192Girder_C": 30800.0,
+          "Joist_E\u2192Floor_02": 42000.0,
+          "Joist_E\u2192Floor_03": 42000.0,
+          "Joist_E\u2192Floor_04": 42000.0,
+          "Joist_E\u2192Floor_05": 42000.0,
+          "Joist_E\u2192Floor_06": 42000.0,
+          "Joist_E\u2192Floor_07": 42000.0,
+          "Joist_E\u2192Girder_C": 30800.0,
+          "Floor_01\u2192Floor_02": 144000.0,
+          "Floor_02\u2192Floor_03": 144000.0,
+          "Floor_03\u2192Floor_04": 144000.0,
+          "Floor_04\u2192Floor_05": 144000.0,
+          "Floor_05\u2192Floor_06": 144000.0,
+          "Floor_06\u2192Floor_07": 144000.0,
+          "Floor_07\u2192Floor_08": 144000.0,
+          "Girder_C\u2192Pier_W": 48399.99999999999,
+          "Girder_C\u2192Pier_E": 48399.99999999999,
+          "UpperPost_SW\u2192UpperBeam_S": 32400.0,
+          "UpperPost_SE\u2192UpperBeam_S": 32400.0,
+          "UpperPost_NW\u2192UpperBeam_N": 32400.0,
+          "UpperPost_NE\u2192UpperBeam_N": 32400.0,
+          "UpperBeam_S\u2192UpperGirder_W": 32400.0,
+          "UpperBeam_S\u2192UpperGirder_E": 32400.0,
+          "UpperBeam_N\u2192UpperGirder_W": 32400.0,
+          "UpperBeam_N\u2192UpperGirder_E": 32400.0,
+          "UpperGirder_W\u2192RoofBeam_S": 32400.0,
+          "UpperGirder_W\u2192RoofBeam_N": 32400.0,
+          "UpperGirder_W\u2192EaveSeat_W": 230400.0,
+          "UpperGirder_E\u2192RoofBeam_S": 32400.0,
+          "UpperGirder_E\u2192RoofBeam_N": 32400.0,
+          "UpperGirder_E\u2192EaveSeat_E": 230400.0,
+          "RoofBeam_S\u2192RoofPost_W_S": 14400.0,
+          "RoofBeam_S\u2192RoofPost_E_S": 14400.0,
+          "RoofBeam_S\u2192RidgePost_S": 14400.0,
+          "RoofBeam_S\u2192EaveSeat_E": 45600.0,
+          "RoofBeam_S\u2192EaveSeat_W": 45600.0,
+          "RoofPost_W_S\u2192RoofPurlin_W": 14400.0,
+          "RoofPost_E_S\u2192RoofPurlin_E": 14400.0,
+          "RidgePost_S\u2192RoofRidge": 14400.0,
+          "RoofBeam_N\u2192RoofPost_W_N": 14400.0,
+          "RoofBeam_N\u2192RoofPost_E_N": 14400.0,
+          "RoofBeam_N\u2192RidgePost_N": 14400.0,
+          "RoofBeam_N\u2192EaveSeat_E": 45600.0,
+          "RoofBeam_N\u2192EaveSeat_W": 45600.0,
+          "RoofPost_W_N\u2192RoofPurlin_W": 14400.0,
+          "RoofPost_E_N\u2192RoofPurlin_E": 14400.0,
+          "RidgePost_N\u2192RoofRidge": 14400.0,
+          "RoofPurlin_W\u2192Rafter_W_01": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_02": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_03": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_04": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_05": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_06": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_07": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_01": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_02": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_03": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_04": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_05": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_06": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_07": 10062.305898749055,
+          "RoofRidge\u2192Rafter_E_01": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_02": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_03": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_04": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_05": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_06": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_07": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_01": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_02": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_03": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_04": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_05": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_06": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_07": 5031.152949374527,
+          "EaveSeat_E\u2192Rafter_E_01": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_02": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_03": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_04": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_05": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_06": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_07": 10062.305898749055,
+          "Rafter_E_01\u2192Rafter_W_01": 7500.0,
+          "Rafter_E_01\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_02\u2192Rafter_W_02": 7500.0,
+          "Rafter_E_02\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_03\u2192Rafter_W_03": 7500.0,
+          "Rafter_E_03\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_04\u2192Rafter_W_04": 7500.0,
+          "Rafter_E_04\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_05\u2192Rafter_W_05": 7500.0,
+          "Rafter_E_05\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_06\u2192Rafter_W_06": 7500.0,
+          "Rafter_E_06\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_07\u2192Rafter_W_07": 7500.0,
+          "Rafter_E_07\u2192Deck_E": 133325.55315842494,
+          "EaveSeat_W\u2192Rafter_W_01": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_02": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_03": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_04": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_05": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_06": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_07": 10062.305898749055,
+          "Rafter_W_01\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_02\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_03\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_04\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_05\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_06\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_07\u2192Deck_W": 133325.55315842494,
+          "Deck_E\u2192CoverBoards_E": 4399743.254228024,
+          "Deck_E\u2192Deck_W": 59400.0,
+          "Deck_E\u2192Verge_Lo": 49774.87317914532,
+          "Deck_E\u2192Verge_Hi": 49774.87317914532,
+          "CoverBoards_E\u2192CoverBoards_W": 49343.99999999999,
+          "CoverBoards_E\u2192RoofCap": 270899.6354740995,
+          "Deck_W\u2192CoverBoards_W": 4399743.254228024,
+          "Deck_W\u2192Verge_Lo": 49774.8731791455,
+          "Deck_W\u2192Verge_Hi": 49774.87317914554,
+          "CoverBoards_W\u2192RoofCap": 270899.6354740996
+        },
+        "intersections": []
+      },
+      "directed_face_area_mm2": {
+        "Rafter_E_01/Deck_E": 133325.55315842494,
+        "Rafter_E_02/Deck_E": 133325.55315842494,
+        "Rafter_E_03/Deck_E": 133325.55315842494,
+        "Rafter_E_04/Deck_E": 133325.55315842494,
+        "Rafter_E_05/Deck_E": 133325.55315842494,
+        "Rafter_E_06/Deck_E": 133325.55315842494,
+        "Rafter_E_07/Deck_E": 133325.55315842494,
+        "CoverBoards_E/Deck_E": 4399743.254228024,
+        "RoofCap/CoverBoards_E": 270899.6354740995,
+        "Verge_Lo/Deck_E": 49774.87317914532,
+        "Verge_Hi/Deck_E": 49774.87317914532,
+        "Rafter_W_01/Deck_W": 133325.55315842494,
+        "Rafter_W_02/Deck_W": 133325.55315842494,
+        "Rafter_W_03/Deck_W": 133325.55315842494,
+        "Rafter_W_04/Deck_W": 133325.55315842494,
+        "Rafter_W_05/Deck_W": 133325.55315842494,
+        "Rafter_W_06/Deck_W": 133325.55315842494,
+        "Rafter_W_07/Deck_W": 133325.55315842494,
+        "CoverBoards_W/Deck_W": 4399743.254228024,
+        "RoofCap/CoverBoards_W": 270899.6354740995,
+        "Verge_Lo/Deck_W": 49774.87317914532,
+        "Verge_Hi/Deck_W": 49774.87317914532,
+        "Deck_E/Deck_W": 59400.0,
+        "CoverBoards_E/CoverBoards_W": 49343.99999999999
+      },
+      "y_mm": [
+        -1237.5,
+        1237.5
+      ],
+      "x_mm": [
+        -1590,
+        1590
+      ],
+      "unbraced_projection_rake_mm": 150
+    },
+    "cover-two": {
+      "analysis": {
+        "members": 97,
+        "pairs": 4656,
+        "face_contacts": {
+          "Post_SW_A\u2192Beam_S_A": 90000.0,
+          "Post_SE_A\u2192Beam_S_A": 90000.0,
+          "Post_NW_A\u2192Beam_N_A": 90000.0,
+          "Post_NE_A\u2192Beam_N_A": 90000.0,
+          "Beam_S_A\u2192Joist_W_A": 34300.0,
+          "Beam_S_A\u2192Joist_C_A": 34300.0,
+          "Beam_S_A\u2192Joist_E_A": 34300.0,
+          "Beam_S_A\u2192Floor_01_A": 653752.0,
+          "Beam_S_A\u2192UpperPost_SW_A": 32400.0,
+          "Beam_S_A\u2192UpperPost_SE_A": 32400.0,
+          "Beam_N_A\u2192Joist_W_A": 34300.0,
+          "Beam_N_A\u2192Joist_C_A": 34300.0,
+          "Beam_N_A\u2192Joist_E_A": 34300.0,
+          "Beam_N_A\u2192Floor_08_A": 653752.0,
+          "Beam_N_A\u2192Joist_W_B": 34300.0,
+          "Beam_N_A\u2192Joist_C_B": 34300.0,
+          "Beam_N_A\u2192Joist_E_B": 34300.0,
+          "Beam_N_A\u2192UpperPost_NW_A": 32400.0,
+          "Beam_N_A\u2192UpperPost_NE_A": 32400.0,
+          "Joist_W_A\u2192Floor_02_A": 42000.0,
+          "Joist_W_A\u2192Floor_03_A": 42000.0,
+          "Joist_W_A\u2192Floor_04_A": 42000.0,
+          "Joist_W_A\u2192Floor_05_A": 42000.0,
+          "Joist_W_A\u2192Floor_06_A": 42000.0,
+          "Joist_W_A\u2192Floor_07_A": 42000.0,
+          "Joist_W_A\u2192Girder_C_A": 30800.0,
+          "Joist_C_A\u2192Floor_02_A": 42000.0,
+          "Joist_C_A\u2192Floor_03_A": 42000.0,
+          "Joist_C_A\u2192Floor_04_A": 42000.0,
+          "Joist_C_A\u2192Floor_05_A": 42000.0,
+          "Joist_C_A\u2192Floor_06_A": 42000.0,
+          "Joist_C_A\u2192Floor_07_A": 42000.0,
+          "Joist_C_A\u2192Girder_C_A": 30800.0,
+          "Joist_E_A\u2192Floor_02_A": 42000.0,
+          "Joist_E_A\u2192Floor_03_A": 42000.0,
+          "Joist_E_A\u2192Floor_04_A": 42000.0,
+          "Joist_E_A\u2192Floor_05_A": 42000.0,
+          "Joist_E_A\u2192Floor_06_A": 42000.0,
+          "Joist_E_A\u2192Floor_07_A": 42000.0,
+          "Joist_E_A\u2192Girder_C_A": 30800.0,
+          "Floor_01_A\u2192Floor_02_A": 144000.0,
+          "Floor_02_A\u2192Floor_03_A": 144000.0,
+          "Floor_03_A\u2192Floor_04_A": 144000.0,
+          "Floor_04_A\u2192Floor_05_A": 144000.0,
+          "Floor_05_A\u2192Floor_06_A": 144000.0,
+          "Floor_06_A\u2192Floor_07_A": 144000.0,
+          "Floor_07_A\u2192Floor_08_A": 144000.0,
+          "Floor_08_A\u2192Floor_02_B": 144000.0,
+          "Girder_C_A\u2192Pier_W_A": 48399.99999999999,
+          "Girder_C_A\u2192Pier_E_A": 48399.99999999999,
+          "Post_NW_B\u2192Beam_N_B": 90000.0,
+          "Post_NE_B\u2192Beam_N_B": 90000.0,
+          "Beam_N_B\u2192Joist_W_B": 34300.0,
+          "Beam_N_B\u2192Joist_C_B": 34300.0,
+          "Beam_N_B\u2192Joist_E_B": 34300.0,
+          "Beam_N_B\u2192Floor_08_B": 653752.0,
+          "Beam_N_B\u2192UpperPost_NW_B": 32400.0,
+          "Beam_N_B\u2192UpperPost_NE_B": 32400.0,
+          "Joist_W_B\u2192Floor_02_B": 42000.0,
+          "Joist_W_B\u2192Floor_03_B": 42000.0,
+          "Joist_W_B\u2192Floor_04_B": 42000.0,
+          "Joist_W_B\u2192Floor_05_B": 42000.0,
+          "Joist_W_B\u2192Floor_06_B": 42000.0,
+          "Joist_W_B\u2192Floor_07_B": 42000.0,
+          "Joist_W_B\u2192Girder_C_B": 30800.0,
+          "Joist_C_B\u2192Floor_02_B": 42000.0,
+          "Joist_C_B\u2192Floor_03_B": 42000.0,
+          "Joist_C_B\u2192Floor_04_B": 42000.0,
+          "Joist_C_B\u2192Floor_05_B": 42000.0,
+          "Joist_C_B\u2192Floor_06_B": 42000.0,
+          "Joist_C_B\u2192Floor_07_B": 42000.0,
+          "Joist_C_B\u2192Girder_C_B": 30800.0,
+          "Joist_E_B\u2192Floor_02_B": 42000.0,
+          "Joist_E_B\u2192Floor_03_B": 42000.0,
+          "Joist_E_B\u2192Floor_04_B": 42000.0,
+          "Joist_E_B\u2192Floor_05_B": 42000.0,
+          "Joist_E_B\u2192Floor_06_B": 42000.0,
+          "Joist_E_B\u2192Floor_07_B": 42000.0,
+          "Joist_E_B\u2192Girder_C_B": 30800.0,
+          "Floor_02_B\u2192Floor_03_B": 144000.0,
+          "Floor_03_B\u2192Floor_04_B": 144000.0,
+          "Floor_04_B\u2192Floor_05_B": 144000.0,
+          "Floor_05_B\u2192Floor_06_B": 144000.0,
+          "Floor_06_B\u2192Floor_07_B": 144000.0,
+          "Floor_07_B\u2192Floor_08_B": 144000.0,
+          "Girder_C_B\u2192Pier_W_B": 48399.99999999999,
+          "Girder_C_B\u2192Pier_E_B": 48399.99999999999,
+          "UpperPost_SW_A\u2192UpperBeam_S_A": 32400.0,
+          "UpperPost_SE_A\u2192UpperBeam_S_A": 32400.0,
+          "UpperPost_NW_A\u2192UpperBeam_N_A": 32400.0,
+          "UpperPost_NE_A\u2192UpperBeam_N_A": 32400.0,
+          "UpperPost_NW_B\u2192UpperBeam_N_B": 32400.0,
+          "UpperPost_NE_B\u2192UpperBeam_N_B": 32400.0,
+          "UpperBeam_S_A\u2192UpperGirder_W": 32400.0,
+          "UpperBeam_S_A\u2192UpperGirder_E": 32400.0,
+          "UpperBeam_N_A\u2192UpperGirder_W": 32400.0,
+          "UpperBeam_N_A\u2192UpperGirder_E": 32400.0,
+          "UpperBeam_N_B\u2192UpperGirder_W": 32400.0,
+          "UpperBeam_N_B\u2192UpperGirder_E": 32400.0,
+          "UpperGirder_W\u2192RoofBeam_S": 32400.0,
+          "UpperGirder_W\u2192RoofBeam_M": 32400.0,
+          "UpperGirder_W\u2192RoofBeam_N": 32400.0,
+          "UpperGirder_W\u2192EaveSeat_W": 460800.0,
+          "UpperGirder_E\u2192RoofBeam_S": 32400.0,
+          "UpperGirder_E\u2192RoofBeam_M": 32400.0,
+          "UpperGirder_E\u2192RoofBeam_N": 32400.0,
+          "UpperGirder_E\u2192EaveSeat_E": 460800.0,
+          "RoofBeam_S\u2192RoofPost_W_S": 14400.0,
+          "RoofBeam_S\u2192RoofPost_E_S": 14400.0,
+          "RoofBeam_S\u2192RidgePost_S": 14400.0,
+          "RoofBeam_S\u2192EaveSeat_E": 45600.0,
+          "RoofBeam_S\u2192EaveSeat_W": 45600.0,
+          "RoofPost_W_S\u2192RoofPurlin_W": 14400.0,
+          "RoofPost_E_S\u2192RoofPurlin_E": 14400.0,
+          "RidgePost_S\u2192RoofRidge": 14400.0,
+          "RoofBeam_M\u2192RoofPost_W_M": 14400.0,
+          "RoofBeam_M\u2192RoofPost_E_M": 14400.0,
+          "RoofBeam_M\u2192RidgePost_M": 14400.0,
+          "RoofBeam_M\u2192EaveSeat_E": 69600.0,
+          "RoofBeam_M\u2192EaveSeat_W": 69600.0,
+          "RoofPost_W_M\u2192RoofPurlin_W": 14400.0,
+          "RoofPost_E_M\u2192RoofPurlin_E": 14400.0,
+          "RidgePost_M\u2192RoofRidge": 14400.0,
+          "RoofBeam_N\u2192RoofPost_W_N": 14400.0,
+          "RoofBeam_N\u2192RoofPost_E_N": 14400.0,
+          "RoofBeam_N\u2192RidgePost_N": 14400.0,
+          "RoofBeam_N\u2192EaveSeat_E": 45600.0,
+          "RoofBeam_N\u2192EaveSeat_W": 45600.0,
+          "RoofPost_W_N\u2192RoofPurlin_W": 14400.0,
+          "RoofPost_E_N\u2192RoofPurlin_E": 14400.0,
+          "RidgePost_N\u2192RoofRidge": 14400.0,
+          "RoofPurlin_W\u2192Rafter_W_01": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_02": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_03": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_04": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_05": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_06": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_07": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_08": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_09": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_10": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_11": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_12": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_13": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_01": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_02": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_03": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_04": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_05": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_06": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_07": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_08": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_09": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_10": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_11": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_12": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_13": 10062.305898749055,
+          "RoofRidge\u2192Rafter_E_01": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_02": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_03": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_04": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_05": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_06": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_07": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_08": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_09": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_10": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_11": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_12": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_13": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_01": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_02": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_03": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_04": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_05": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_06": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_07": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_08": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_09": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_10": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_11": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_12": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_13": 5031.152949374527,
+          "EaveSeat_E\u2192Rafter_E_01": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_02": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_03": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_04": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_05": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_06": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_07": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_08": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_09": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_10": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_11": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_12": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_13": 10062.305898749055,
+          "Rafter_E_01\u2192Rafter_W_01": 7500.0,
+          "Rafter_E_01\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_02\u2192Rafter_W_02": 7500.0,
+          "Rafter_E_02\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_03\u2192Rafter_W_03": 7500.0,
+          "Rafter_E_03\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_04\u2192Rafter_W_04": 7500.0,
+          "Rafter_E_04\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_05\u2192Rafter_W_05": 7500.0,
+          "Rafter_E_05\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_06\u2192Rafter_W_06": 7500.0,
+          "Rafter_E_06\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_07\u2192Rafter_W_07": 7500.0,
+          "Rafter_E_07\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_08\u2192Rafter_W_08": 7500.0,
+          "Rafter_E_08\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_09\u2192Rafter_W_09": 7500.0,
+          "Rafter_E_09\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_10\u2192Rafter_W_10": 7500.0,
+          "Rafter_E_10\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_11\u2192Rafter_W_11": 7500.0,
+          "Rafter_E_11\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_12\u2192Rafter_W_12": 7500.0,
+          "Rafter_E_12\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_13\u2192Rafter_W_13": 7500.0,
+          "Rafter_E_13\u2192Deck_E": 133325.55315842494,
+          "EaveSeat_W\u2192Rafter_W_01": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_02": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_03": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_04": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_05": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_06": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_07": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_08": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_09": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_10": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_11": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_12": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_13": 10062.305898749055,
+          "Rafter_W_01\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_02\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_03\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_04\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_05\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_06\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_07\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_08\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_09\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_10\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_11\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_12\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_13\u2192Deck_W": 133325.55315842494,
+          "Deck_E\u2192CoverBoards_E": 8132858.742663922,
+          "Deck_E\u2192Deck_W": 109800.0,
+          "Deck_E\u2192Verge_Lo": 49774.87317914532,
+          "Deck_E\u2192Verge_Hi": 49774.87317914532,
+          "CoverBoards_E\u2192CoverBoards_W": 91199.99999999999,
+          "CoverBoards_E\u2192RoofCap": 500320.2099655779,
+          "Deck_W\u2192CoverBoards_W": 8132858.742663922,
+          "Deck_W\u2192Verge_Lo": 49774.8731791455,
+          "Deck_W\u2192Verge_Hi": 49774.87317914514,
+          "CoverBoards_W\u2192RoofCap": 500320.20996557805
+        },
+        "intersections": []
+      },
+      "directed_face_area_mm2": {
+        "Rafter_E_01/Deck_E": 133325.55315842494,
+        "Rafter_E_02/Deck_E": 133325.55315842494,
+        "Rafter_E_03/Deck_E": 133325.55315842494,
+        "Rafter_E_04/Deck_E": 133325.55315842494,
+        "Rafter_E_05/Deck_E": 133325.55315842494,
+        "Rafter_E_06/Deck_E": 133325.55315842494,
+        "Rafter_E_07/Deck_E": 133325.55315842494,
+        "Rafter_E_08/Deck_E": 133325.55315842494,
+        "Rafter_E_09/Deck_E": 133325.55315842494,
+        "Rafter_E_10/Deck_E": 133325.55315842494,
+        "Rafter_E_11/Deck_E": 133325.55315842494,
+        "Rafter_E_12/Deck_E": 133325.55315842494,
+        "Rafter_E_13/Deck_E": 133325.55315842494,
+        "CoverBoards_E/Deck_E": 8132858.742663922,
+        "RoofCap/CoverBoards_E": 500320.2099655779,
+        "Verge_Lo/Deck_E": 49774.87317914532,
+        "Verge_Hi/Deck_E": 49774.87317914532,
+        "Rafter_W_01/Deck_W": 133325.55315842494,
+        "Rafter_W_02/Deck_W": 133325.55315842494,
+        "Rafter_W_03/Deck_W": 133325.55315842494,
+        "Rafter_W_04/Deck_W": 133325.55315842494,
+        "Rafter_W_05/Deck_W": 133325.55315842494,
+        "Rafter_W_06/Deck_W": 133325.55315842494,
+        "Rafter_W_07/Deck_W": 133325.55315842494,
+        "Rafter_W_08/Deck_W": 133325.55315842494,
+        "Rafter_W_09/Deck_W": 133325.55315842494,
+        "Rafter_W_10/Deck_W": 133325.55315842494,
+        "Rafter_W_11/Deck_W": 133325.55315842494,
+        "Rafter_W_12/Deck_W": 133325.55315842494,
+        "Rafter_W_13/Deck_W": 133325.55315842494,
+        "CoverBoards_W/Deck_W": 8132858.742663922,
+        "RoofCap/CoverBoards_W": 500320.2099655779,
+        "Verge_Lo/Deck_W": 49774.87317914532,
+        "Verge_Hi/Deck_W": 49774.87317914532,
+        "Deck_E/Deck_W": 109800.0,
+        "CoverBoards_E/CoverBoards_W": 91199.99999999999
+      },
+      "y_mm": [
+        -1237.5,
+        3337.5
+      ],
+      "x_mm": [
+        -1590,
+        1590
+      ],
+      "unbraced_projection_rake_mm": 150
+    },
+    "cover-slope": {
+      "analysis": {
+        "members": 62,
+        "pairs": 1891,
+        "face_contacts": {
+          "Post_SW\u2192Beam_S": 90000.0,
+          "Post_SE\u2192Beam_S": 90000.0,
+          "Post_NW\u2192Beam_N": 90000.0,
+          "Post_NE\u2192Beam_N": 90000.0,
+          "Beam_S\u2192Joist_W": 34300.0,
+          "Beam_S\u2192Joist_C": 34300.0,
+          "Beam_S\u2192Joist_E": 34300.0,
+          "Beam_S\u2192Floor_01": 653752.0,
+          "Beam_S\u2192UpperPost_SW": 32400.0,
+          "Beam_S\u2192UpperPost_SE": 32400.0,
+          "Beam_N\u2192Joist_W": 34300.0,
+          "Beam_N\u2192Joist_C": 34300.0,
+          "Beam_N\u2192Joist_E": 34300.0,
+          "Beam_N\u2192Floor_08": 653752.0,
+          "Beam_N\u2192UpperPost_NW": 32400.0,
+          "Beam_N\u2192UpperPost_NE": 32400.0,
+          "Joist_W\u2192Floor_02": 42000.0,
+          "Joist_W\u2192Floor_03": 42000.0,
+          "Joist_W\u2192Floor_04": 42000.0,
+          "Joist_W\u2192Floor_05": 42000.0,
+          "Joist_W\u2192Floor_06": 42000.0,
+          "Joist_W\u2192Floor_07": 42000.0,
+          "Joist_W\u2192Girder_C": 30800.0,
+          "Joist_C\u2192Floor_02": 42000.0,
+          "Joist_C\u2192Floor_03": 42000.0,
+          "Joist_C\u2192Floor_04": 42000.0,
+          "Joist_C\u2192Floor_05": 42000.0,
+          "Joist_C\u2192Floor_06": 42000.0,
+          "Joist_C\u2192Floor_07": 42000.0,
+          "Joist_C\u2192Girder_C": 30800.0,
+          "Joist_E\u2192Floor_02": 42000.0,
+          "Joist_E\u2192Floor_03": 42000.0,
+          "Joist_E\u2192Floor_04": 42000.0,
+          "Joist_E\u2192Floor_05": 42000.0,
+          "Joist_E\u2192Floor_06": 42000.0,
+          "Joist_E\u2192Floor_07": 42000.0,
+          "Joist_E\u2192Girder_C": 30800.0,
+          "Floor_01\u2192Floor_02": 144000.0,
+          "Floor_02\u2192Floor_03": 144000.0,
+          "Floor_03\u2192Floor_04": 144000.0,
+          "Floor_04\u2192Floor_05": 144000.0,
+          "Floor_05\u2192Floor_06": 144000.0,
+          "Floor_06\u2192Floor_07": 144000.0,
+          "Floor_07\u2192Floor_08": 144000.0,
+          "Girder_C\u2192Pier_W": 48399.99999999999,
+          "Girder_C\u2192Pier_E": 48399.99999999999,
+          "UpperPost_SW\u2192UpperBeam_S": 32400.0,
+          "UpperPost_SE\u2192UpperBeam_S": 32400.0,
+          "UpperPost_NW\u2192UpperBeam_N": 32400.0,
+          "UpperPost_NE\u2192UpperBeam_N": 32400.0,
+          "UpperBeam_S\u2192UpperGirder_W": 32400.0,
+          "UpperBeam_S\u2192UpperGirder_E": 32400.0,
+          "UpperBeam_N\u2192UpperGirder_W": 32400.0,
+          "UpperBeam_N\u2192UpperGirder_E": 32400.0,
+          "UpperGirder_W\u2192RoofBeam_S": 32400.0,
+          "UpperGirder_W\u2192RoofBeam_N": 32400.0,
+          "UpperGirder_W\u2192EaveSeat_W": 230400.0,
+          "UpperGirder_E\u2192RoofBeam_S": 32400.0,
+          "UpperGirder_E\u2192RoofBeam_N": 32400.0,
+          "UpperGirder_E\u2192EaveSeat_E": 230400.0,
+          "RoofBeam_S\u2192RoofPost_W_S": 14400.0,
+          "RoofBeam_S\u2192RoofPost_E_S": 14400.0,
+          "RoofBeam_S\u2192RidgePost_S": 14400.0,
+          "RoofBeam_S\u2192EaveSeat_E": 45600.0,
+          "RoofBeam_S\u2192EaveSeat_W": 45600.0,
+          "RoofPost_W_S\u2192RoofPurlin_W": 14400.0,
+          "RoofPost_E_S\u2192RoofPurlin_E": 14400.0,
+          "RidgePost_S\u2192RoofRidge": 14400.0,
+          "RoofBeam_N\u2192RoofPost_W_N": 14400.0,
+          "RoofBeam_N\u2192RoofPost_E_N": 14400.0,
+          "RoofBeam_N\u2192RidgePost_N": 14400.0,
+          "RoofBeam_N\u2192EaveSeat_E": 45600.0,
+          "RoofBeam_N\u2192EaveSeat_W": 45600.0,
+          "RoofPost_W_N\u2192RoofPurlin_W": 14400.0,
+          "RoofPost_E_N\u2192RoofPurlin_E": 14400.0,
+          "RidgePost_N\u2192RoofRidge": 14400.0,
+          "RoofPurlin_W\u2192Rafter_W_01": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_02": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_03": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_04": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_05": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_06": 10062.305898749055,
+          "RoofPurlin_W\u2192Rafter_W_07": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_01": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_02": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_03": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_04": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_05": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_06": 10062.305898749055,
+          "RoofPurlin_E\u2192Rafter_E_07": 10062.305898749055,
+          "RoofRidge\u2192Rafter_E_01": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_02": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_03": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_04": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_05": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_06": 5031.152949374527,
+          "RoofRidge\u2192Rafter_E_07": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_01": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_02": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_03": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_04": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_05": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_06": 5031.152949374527,
+          "RoofRidge\u2192Rafter_W_07": 5031.152949374527,
+          "EaveSeat_E\u2192Rafter_E_01": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_02": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_03": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_04": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_05": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_06": 10062.305898749055,
+          "EaveSeat_E\u2192Rafter_E_07": 10062.305898749055,
+          "Rafter_E_01\u2192Rafter_W_01": 7500.0,
+          "Rafter_E_01\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_02\u2192Rafter_W_02": 7500.0,
+          "Rafter_E_02\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_03\u2192Rafter_W_03": 7500.0,
+          "Rafter_E_03\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_04\u2192Rafter_W_04": 7500.0,
+          "Rafter_E_04\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_05\u2192Rafter_W_05": 7500.0,
+          "Rafter_E_05\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_06\u2192Rafter_W_06": 7500.0,
+          "Rafter_E_06\u2192Deck_E": 133325.55315842494,
+          "Rafter_E_07\u2192Rafter_W_07": 7500.0,
+          "Rafter_E_07\u2192Deck_E": 133325.55315842494,
+          "EaveSeat_W\u2192Rafter_W_01": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_02": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_03": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_04": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_05": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_06": 10062.305898749055,
+          "EaveSeat_W\u2192Rafter_W_07": 10062.305898749055,
+          "Rafter_W_01\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_02\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_03\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_04\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_05\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_06\u2192Deck_W": 133325.55315842494,
+          "Rafter_W_07\u2192Deck_W": 133325.55315842494,
+          "Deck_E\u2192CoverBoards_E": 4399743.254228024,
+          "Deck_E\u2192Deck_W": 59400.0,
+          "Deck_E\u2192Verge_Lo": 49774.87317914532,
+          "Deck_E\u2192Verge_Hi": 49774.87317914532,
+          "CoverBoards_E\u2192CoverBoards_W": 49343.99999999999,
+          "CoverBoards_E\u2192RoofCap": 270899.6354740995,
+          "Deck_W\u2192CoverBoards_W": 4399743.254228024,
+          "Deck_W\u2192Verge_Lo": 49774.8731791455,
+          "Deck_W\u2192Verge_Hi": 49774.87317914554,
+          "CoverBoards_W\u2192RoofCap": 270899.6354740996
+        },
+        "intersections": []
+      },
+      "directed_face_area_mm2": {
+        "Rafter_E_01/Deck_E": 133325.55315842494,
+        "Rafter_E_02/Deck_E": 133325.55315842494,
+        "Rafter_E_03/Deck_E": 133325.55315842494,
+        "Rafter_E_04/Deck_E": 133325.55315842494,
+        "Rafter_E_05/Deck_E": 133325.55315842494,
+        "Rafter_E_06/Deck_E": 133325.55315842494,
+        "Rafter_E_07/Deck_E": 133325.55315842494,
+        "CoverBoards_E/Deck_E": 4399743.254228024,
+        "RoofCap/CoverBoards_E": 270899.6354740995,
+        "Verge_Lo/Deck_E": 49774.87317914532,
+        "Verge_Hi/Deck_E": 49774.87317914532,
+        "Rafter_W_01/Deck_W": 133325.55315842494,
+        "Rafter_W_02/Deck_W": 133325.55315842494,
+        "Rafter_W_03/Deck_W": 133325.55315842494,
+        "Rafter_W_04/Deck_W": 133325.55315842494,
+        "Rafter_W_05/Deck_W": 133325.55315842494,
+        "Rafter_W_06/Deck_W": 133325.55315842494,
+        "Rafter_W_07/Deck_W": 133325.55315842494,
+        "CoverBoards_W/Deck_W": 4399743.254228024,
+        "RoofCap/CoverBoards_W": 270899.6354740995,
+        "Verge_Lo/Deck_W": 49774.87317914532,
+        "Verge_Hi/Deck_W": 49774.87317914532,
+        "Deck_E/Deck_W": 59400.0,
+        "CoverBoards_E/CoverBoards_W": 49343.99999999999
+      },
+      "y_mm": [
+        -1237.5,
+        1237.5
+      ],
+      "x_mm": [
+        -1590,
+        1590
+      ],
+      "unbraced_projection_rake_mm": 150
+    }
+  },
+  "studies": {
+    "verge-flush": {
+      "projection_mm": 0,
+      "roof_y_span_mm": 2175.0,
+      "true_area_m2": 7.732882083188648,
+      "comparison_only": true
+    },
+    "verge-wide": {
+      "projection_mm": 432.5,
+      "roof_y_span_mm": 3040.0,
+      "true_area_m2": 10.808258176042983,
+      "comparison_only": true
+    },
+    "thatch": {
+      "pitch": 0.8,
+      "ridge_surface_mm": 7457.0,
+      "eave_cover_bottom_mm": 5925.0,
+      "hypothesis_only": true,
+      "original_rafters_hidden": true
+    },
+    "tile": {
+      "pitch": 0.5,
+      "rib_pitch_y_mm": 140,
+      "envelope_depth_mm": 60,
+      "no_layup_or_load_rating": true,
+      "hypothesis_only": true
+    }
+  },
+  "faults": {
+    "deck_removed": "assembly inventory",
+    "rafter_support_removed": "assembly inventory",
+    "lofted_deck": "deck pitch or thickness",
+    "buried_deck": "deck pitch or thickness",
+    "ridge_shift": "deck pitch or thickness",
+    "rake_shift": "Verge_Hi top contact E: 0.0 expected 49774.873179145325",
+    "cover_gap": "cover to deck: 0.0 expected 4399743.254228024",
+    "pitch_error": "deck pitch or thickness",
+    "ridge_floats": "ridge cap at E: 0.8944271910000684 expected 0"
+  }
+}

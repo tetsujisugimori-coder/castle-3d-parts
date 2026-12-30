@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "assembly_id": "YAM-WEST-FOOT",
+  "revision": "D2",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "material": "石色（展示上の仮定）",
+  "ports": {
+    "bottom": {
+      "point_m": [
+        0,
+        0,
+        -0.15
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "type": "west-gate-d2-base"
+    },
+    "top": {
+      "point_m": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "type": "west-gate-d2-foot"
+    }
+  },
+  "files": {
+    "glb": {
+      "path": "west-gate-foot.glb",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-foot.glb",
+      "sha256": "6a75467b5e5ad10eacb1fe8eab2201c8a47eb275da3fb8bb16daf2a62ceb3f92"
+    },
+    "cad": {
+      "path": "west-gate-foot.FCStd",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-foot.FCStd",
+      "sha256": "12016aea5ca72005cb6bbf84f8af4d117a6245ef2570c150b28435cf120a484b"
+    },
+    "step": {
+      "path": "west-gate-foot.step",
+      "repository_path": "cad/stage4b/west-gate-wave3/west-gate-foot.step",
+      "sha256": "dd2858eae1bcd306c35f40048b5c184c409a724b9967cb2edd9f916dac4f6fe3"
+    },
+    "blender": {
+      "path": "west-gate-foot.blend",
+      "repository_path": "blender/stage4b/wave3/west-gate-foot.blend",
+      "sha256": "1e56dc00cfd30e8f38630716d7f3e272e10c1cc7d1868b6d379e31e7334bd9e4"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "WestGateFoot",
+      "bounds_m": [
+        -0.23,
+        -0.23,
+        -0.15,
+        0.23,
+        0.23,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "assembly_id": "YAM-WEST-STAIR",
+  "revision": "D8",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "material": "石色の参考表示",
+  "ports": {
+    "top": {
+      "point_m": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        1,
+        0
+      ],
+      "type": "west-gate-wave8-path"
+    },
+    "bottom": {
+      "point_m": [
+        0,
+        -0.9,
+        -0.3
+      ],
+      "outward": [
+        0,
+        -1,
+        0
+      ],
+      "type": "west-gate-wave8-path"
+    }
+  },
+  "files": {
+    "glb": {
+      "path": "west-gate-stair.glb",
+      "repository_path": "cad/stage4b/west-gate-wave8/west-gate-stair.glb",
+      "sha256": "6c7652db94815d318ad8585bceb7d70c9df6e99a2a52d370e1c9aa7da284c236"
+    },
+    "cad": {
+      "path": "west-gate-stair.FCStd",
+      "repository_path": "cad/stage4b/west-gate-wave8/west-gate-stair.FCStd",
+      "sha256": "ab29d8cadbfd804aefed33c7a96c058ef038921594ca7e9c70cfcdb28b402a83"
+    },
+    "step": {
+      "path": "west-gate-stair.step",
+      "repository_path": "cad/stage4b/west-gate-wave8/west-gate-stair.step",
+      "sha256": "fbfada7e09e0209621cf1affe9f57cc9030d00ee9d8db430a9fdaaadb97493f6"
+    },
+    "blender": {
+      "path": "west-gate-stair.blend",
+      "repository_path": "blender/stage4b/wave8/west-gate-stair.blend",
+      "sha256": "d5ea594f9b2ef99e187a804a83af72008e1d2c7df30f0f0390a1b041ae6edffd"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "WestGateStair",
+      "bounds_m": [
+        -1.2,
+        -0.9,
+        -0.4,
+        1.2,
+        0.0,
+        -0.1
+      ]
+    }
+  ]
+}

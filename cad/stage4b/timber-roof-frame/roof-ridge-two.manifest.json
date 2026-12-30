@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "assembly_id": "TIMBER-ROOF-RIDGE-TWO-D",
+  "revision": "R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "source": {
+    "path": "cad/stage4b/timber-upper-frame/upper-one.FCStd",
+    "sha256": "12ee85fd3df60a47e277a5ff6e0241e3b82660fbe4b6507466892a8e25ceae2a",
+    "commit": "55bafd31420ccf3c20b266a43a3e92e8706705a0",
+    "tree": "d1f991e5c8a6dd8f6e9c391414d2977f168d51b0"
+  },
+  "frame": {
+    "cad": "right-handed Z-up millimetres",
+    "glb": "(X,Z,-Y)/1000; Y-up metres",
+    "part_origin": "XY centre, Z bottom"
+  },
+  "files": {
+    "cad": {
+      "path": "roof-ridge-two.FCStd",
+      "sha256": "bd294b04b6fbd3fa2676faf9778f97c8eb9c631ce1dd226ac001d0e7e6938667"
+    },
+    "step": {
+      "path": "roof-ridge-two.step",
+      "sha256": "ad8136c5bbb92bcf65c38023dfe5fa1a0c2f320975b2d82d7fd5c6d988026d13"
+    },
+    "blender": {
+      "path": "roof-ridge-two.blend",
+      "sha256": "c6d8145346044e8d9bd0e537a3f7e00d9c886f43c194706ea58240bb655d8bf0"
+    },
+    "glb": {
+      "path": "roof-ridge-two.glb",
+      "sha256": "5953345662c0693346e1fcaf1719ba74497004a1ba4710d070d06b76c929fc88"
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "RoofPart",
+      "bounds_m": [
+        -0.06,
+        -2.19,
+        0.0,
+        0.06,
+        2.19,
+        0.12
+      ],
+      "unit_id": "roof"
+    }
+  ]
+}

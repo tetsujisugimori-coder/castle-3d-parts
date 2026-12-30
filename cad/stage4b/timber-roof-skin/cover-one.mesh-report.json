@@ -1,0 +1,13 @@
+{
+  "blender": "4.3.2",
+  "blend_members": 62,
+  "glb_members": 62,
+  "triangles": 1364,
+  "negative_checks": [
+    "offset_5mm",
+    "scale_1000x",
+    "size_110pct",
+    "missing_mesh"
+  ],
+  "glb_material_color_fallback_checked": true
+}
