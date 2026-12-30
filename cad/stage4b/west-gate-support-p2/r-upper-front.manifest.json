@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-R-UPPER-FRONT",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "r-upper-front.glb",
+      "sha256": "5b4ea8b43a9c516157bf118954fa705b44c0e95f88fa199a0c42dd07040d34b9",
+      "size_bytes": 75708
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "R-upper-front",
+      "unit_id": "upper-front",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.0699861,
+        0.046
+      ]
+    }
+  ]
+}

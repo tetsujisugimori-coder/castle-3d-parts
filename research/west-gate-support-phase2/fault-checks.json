@@ -1,0 +1,54 @@
+{
+  "4200L": {
+    "nominal": "ok",
+    "remove-seat": "missing:seat",
+    "remove-lower-keeper": "missing:lower-keeper",
+    "remove-keeper-peg": "missing:keeper-peg",
+    "remove-upper-stop": "missing:upper-stop",
+    "remove-upper-lock-pin": "missing:upper-lock-pin",
+    "remove-guide-peg-1": "missing:guide-peg-1",
+    "floating": "pin-seat-lost",
+    "offaxis": "axis-binding",
+    "overdrop": "upper-binding",
+    "inverted": "seat-reversed-or-unseated"
+  },
+  "4200R": {
+    "nominal": "ok",
+    "remove-seat": "missing:seat",
+    "remove-lower-keeper": "missing:lower-keeper",
+    "remove-keeper-peg": "missing:keeper-peg",
+    "remove-upper-stop": "missing:upper-stop",
+    "remove-upper-lock-pin": "missing:upper-lock-pin",
+    "remove-guide-peg-1": "missing:guide-peg-1",
+    "floating": "pin-seat-lost",
+    "offaxis": "axis-binding",
+    "overdrop": "upper-binding",
+    "inverted": "seat-reversed-or-unseated"
+  },
+  "4600L": {
+    "nominal": "ok",
+    "remove-seat": "missing:seat",
+    "remove-lower-keeper": "missing:lower-keeper",
+    "remove-keeper-peg": "missing:keeper-peg",
+    "remove-upper-stop": "missing:upper-stop",
+    "remove-upper-lock-pin": "missing:upper-lock-pin",
+    "remove-guide-peg-1": "missing:guide-peg-1",
+    "floating": "pin-seat-lost",
+    "offaxis": "axis-binding",
+    "overdrop": "upper-binding",
+    "inverted": "seat-reversed-or-unseated"
+  },
+  "4600R": {
+    "nominal": "ok",
+    "remove-seat": "missing:seat",
+    "remove-lower-keeper": "missing:lower-keeper",
+    "remove-keeper-peg": "missing:keeper-peg",
+    "remove-upper-stop": "missing:upper-stop",
+    "remove-upper-lock-pin": "missing:upper-lock-pin",
+    "remove-guide-peg-1": "missing:guide-peg-1",
+    "floating": "pin-seat-lost",
+    "offaxis": "axis-binding",
+    "overdrop": "upper-binding",
+    "inverted": "seat-reversed-or-unseated"
+  }
+}

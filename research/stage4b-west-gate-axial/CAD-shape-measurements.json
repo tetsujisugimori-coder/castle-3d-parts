@@ -1,0 +1,1284 @@
+{
+  "basis": "0779dbe3e3658d9c6899c43957f01ef4f8a538f8",
+  "tree": "45d00cf2e1d1e4bc2455baa90b2775b672bd9092",
+  "config": {
+    "radius_mm": 25,
+    "guide_center_gap_mm": 1700,
+    "frame": "mm Z-up",
+    "proposed_support": "C"
+  },
+  "modes": {
+    "4200": {
+      "A": {
+        "L": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.5625388004718266,
+            "seat_under": null,
+            "base": 0.18262129525711673
+          },
+          "mass": {
+            "wood_volume_m3": 0.61026,
+            "wood_only": {
+              "kg": 305.13000000000005,
+              "com_mm": [
+                -851.0711827745549,
+                85.6838069019762,
+                1431.2107953986822
+              ],
+              "offset_mm": 955.789774043072,
+              "kN": 2.9923031145000003,
+              "kNm": 2.860012717676336,
+              "horizontal_each_kN": 1.6823604221625506
+            },
+            "with_model_pins": {
+              "kg": 312.8527846226348,
+              "com_mm": [
+                -873.4615459270719,
+                88.5057071105374,
+                1428.5106629725979
+              ],
+              "offset_mm": 933.2226337925869,
+              "kN": 3.068037760319561,
+              "kNm": 2.8631622792605302,
+              "horizontal_each_kN": 1.6842131054473706
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        },
+        "R": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.5625388004718266,
+            "seat_under": null,
+            "base": 0.18262129525711673
+          },
+          "mass": {
+            "wood_volume_m3": 0.61026,
+            "wood_only": {
+              "kg": 305.13000000000005,
+              "com_mm": [
+                851.0711827745549,
+                85.6838069019762,
+                1431.2107953986822
+              ],
+              "offset_mm": 955.789774043072,
+              "kN": 2.9923031145000003,
+              "kNm": 2.860012717676336,
+              "horizontal_each_kN": 1.6823604221625506
+            },
+            "with_model_pins": {
+              "kg": 312.8527846226348,
+              "com_mm": [
+                873.4615459270719,
+                88.5057071105374,
+                1428.5106629725979
+              ],
+              "offset_mm": 933.2226337925869,
+              "kN": 3.068037760319561,
+              "kNm": 2.8631622792605302,
+              "horizontal_each_kN": 1.6842131054473706
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        }
+      },
+      "B": {
+        "L": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.5625388004718266,
+            "seat_under": null,
+            "base": 0.18262129525711673
+          },
+          "mass": {
+            "wood_volume_m3": 0.61026,
+            "wood_only": {
+              "kg": 305.13000000000005,
+              "com_mm": [
+                -851.0711827745549,
+                85.6838069019762,
+                1431.2107953986822
+              ],
+              "offset_mm": 955.789774043072,
+              "kN": 2.9923031145000003,
+              "kNm": 2.860012717676336,
+              "horizontal_each_kN": 1.6823604221625506
+            },
+            "with_model_pins": {
+              "kg": 312.8527846226348,
+              "com_mm": [
+                -873.4615459270719,
+                88.5057071105374,
+                1428.5106629725979
+              ],
+              "offset_mm": 933.2226337925869,
+              "kN": 3.068037760319561,
+              "kNm": 2.8631622792605302,
+              "horizontal_each_kN": 1.6842131054473706
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        },
+        "R": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.5625388004718266,
+            "seat_under": null,
+            "base": 0.18262129525711673
+          },
+          "mass": {
+            "wood_volume_m3": 0.61026,
+            "wood_only": {
+              "kg": 305.13000000000005,
+              "com_mm": [
+                851.0711827745549,
+                85.6838069019762,
+                1431.2107953986822
+              ],
+              "offset_mm": 955.789774043072,
+              "kN": 2.9923031145000003,
+              "kNm": 2.860012717676336,
+              "horizontal_each_kN": 1.6823604221625506
+            },
+            "with_model_pins": {
+              "kg": 312.8527846226348,
+              "com_mm": [
+                873.4615459270719,
+                88.5057071105374,
+                1428.5106629725979
+              ],
+              "offset_mm": 933.2226337925869,
+              "kN": 3.068037760319561,
+              "kNm": 2.8631622792605302,
+              "horizontal_each_kN": 1.6842131054473706
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        }
+      },
+      "C": {
+        "L": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": 5600.0,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.5625388004718266,
+            "seat_under": 0.5478638857713503,
+            "base": 0.18262129525711673
+          },
+          "mass": {
+            "wood_volume_m3": 0.61026,
+            "wood_only": {
+              "kg": 305.13000000000005,
+              "com_mm": [
+                -851.0711827745549,
+                85.6838069019762,
+                1431.2107953986822
+              ],
+              "offset_mm": 955.789774043072,
+              "kN": 2.9923031145000003,
+              "kNm": 2.860012717676336,
+              "horizontal_each_kN": 1.6823604221625506
+            },
+            "with_model_pins": {
+              "kg": 312.8527846226348,
+              "com_mm": [
+                -873.4615459270719,
+                88.5057071105374,
+                1428.5106629725979
+              ],
+              "offset_mm": 933.2226337925869,
+              "kN": 3.068037760319561,
+              "kNm": 2.8631622792605302,
+              "horizontal_each_kN": 1.6842131054473706
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0,
+          "wear": {
+            "0": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 20.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": 58.432260163168785,
+              "upper_shoulder_nominal_gap": 10,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "1": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 19.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 9,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "3": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 17.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 7,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "5": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 15.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 5,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "10": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 10.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 0,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 1273.8209978609084
+            }
+          },
+          "seat_service": {
+            "lift_3mm": [],
+            "seat_slide_0_to_160mm": [
+              [
+                0,
+                []
+              ],
+              [
+                5,
+                []
+              ],
+              [
+                10,
+                []
+              ],
+              [
+                15,
+                []
+              ],
+              [
+                20,
+                []
+              ],
+              [
+                25,
+                []
+              ],
+              [
+                30,
+                []
+              ],
+              [
+                35,
+                []
+              ],
+              [
+                40,
+                []
+              ],
+              [
+                45,
+                []
+              ],
+              [
+                50,
+                []
+              ],
+              [
+                55,
+                []
+              ],
+              [
+                60,
+                []
+              ],
+              [
+                65,
+                []
+              ],
+              [
+                70,
+                []
+              ],
+              [
+                75,
+                []
+              ],
+              [
+                80,
+                []
+              ],
+              [
+                85,
+                []
+              ],
+              [
+                90,
+                []
+              ],
+              [
+                95,
+                []
+              ],
+              [
+                100,
+                []
+              ],
+              [
+                105,
+                []
+              ],
+              [
+                110,
+                []
+              ],
+              [
+                115,
+                []
+              ],
+              [
+                120,
+                []
+              ],
+              [
+                125,
+                []
+              ],
+              [
+                130,
+                []
+              ],
+              [
+                135,
+                []
+              ],
+              [
+                140,
+                []
+              ],
+              [
+                145,
+                []
+              ],
+              [
+                150,
+                []
+              ],
+              [
+                155,
+                []
+              ],
+              [
+                160,
+                []
+              ]
+            ],
+            "full_leaf_lift_55_and_translate": [],
+            "temporary_support_and_uplift_retainer": "NOT_DESIGNED; rigid CAD exercise, not lifting instructions"
+          },
+          "fault_controls": {
+            "seat_absent_mm2": 0.0,
+            "seat_lowered_gap_mm": 1.0,
+            "off_axis_bind_mm3": 3554.5682855590103
+          }
+        },
+        "R": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": 5600.0,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.5625388004718266,
+            "seat_under": 0.5478638857713503,
+            "base": 0.18262129525711673
+          },
+          "mass": {
+            "wood_volume_m3": 0.61026,
+            "wood_only": {
+              "kg": 305.13000000000005,
+              "com_mm": [
+                851.0711827745549,
+                85.6838069019762,
+                1431.2107953986822
+              ],
+              "offset_mm": 955.789774043072,
+              "kN": 2.9923031145000003,
+              "kNm": 2.860012717676336,
+              "horizontal_each_kN": 1.6823604221625506
+            },
+            "with_model_pins": {
+              "kg": 312.8527846226348,
+              "com_mm": [
+                873.4615459270719,
+                88.5057071105374,
+                1428.5106629725979
+              ],
+              "offset_mm": 933.2226337925869,
+              "kN": 3.068037760319561,
+              "kNm": 2.8631622792605302,
+              "horizontal_each_kN": 1.6842131054473706
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0,
+          "wear": {
+            "0": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 20.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": 58.432260163168785,
+              "upper_shoulder_nominal_gap": 10,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "1": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 19.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 9,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "3": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 17.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 7,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "5": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 15.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 5,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "10": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 10.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 0,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 1273.8209978609084
+            }
+          },
+          "seat_service": {
+            "lift_3mm": [],
+            "seat_slide_0_to_160mm": [
+              [
+                0,
+                []
+              ],
+              [
+                5,
+                []
+              ],
+              [
+                10,
+                []
+              ],
+              [
+                15,
+                []
+              ],
+              [
+                20,
+                []
+              ],
+              [
+                25,
+                []
+              ],
+              [
+                30,
+                []
+              ],
+              [
+                35,
+                []
+              ],
+              [
+                40,
+                []
+              ],
+              [
+                45,
+                []
+              ],
+              [
+                50,
+                []
+              ],
+              [
+                55,
+                []
+              ],
+              [
+                60,
+                []
+              ],
+              [
+                65,
+                []
+              ],
+              [
+                70,
+                []
+              ],
+              [
+                75,
+                []
+              ],
+              [
+                80,
+                []
+              ],
+              [
+                85,
+                []
+              ],
+              [
+                90,
+                []
+              ],
+              [
+                95,
+                []
+              ],
+              [
+                100,
+                []
+              ],
+              [
+                105,
+                []
+              ],
+              [
+                110,
+                []
+              ],
+              [
+                115,
+                []
+              ],
+              [
+                120,
+                []
+              ],
+              [
+                125,
+                []
+              ],
+              [
+                130,
+                []
+              ],
+              [
+                135,
+                []
+              ],
+              [
+                140,
+                []
+              ],
+              [
+                145,
+                []
+              ],
+              [
+                150,
+                []
+              ],
+              [
+                155,
+                []
+              ],
+              [
+                160,
+                []
+              ]
+            ],
+            "full_leaf_lift_55_and_translate": [],
+            "temporary_support_and_uplift_retainer": "NOT_DESIGNED; rigid CAD exercise, not lifting instructions"
+          },
+          "fault_controls": {
+            "seat_absent_mm2": 0.0,
+            "seat_lowered_gap_mm": 1.0,
+            "off_axis_bind_mm3": 3554.568285558953
+          }
+        }
+      }
+    },
+    "4600": {
+      "A": {
+        "L": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.773056378313844,
+            "seat_under": null,
+            "base": 0.2072254796321167
+          },
+          "mass": {
+            "wood_volume_m3": 0.6945600000000001,
+            "wood_only": {
+              "kg": 347.28000000000003,
+              "com_mm": [
+                -944.9999999999999,
+                85.37620939875605,
+                1431.4158604008292
+              ],
+              "offset_mm": 1061.2085626170747,
+              "kN": 3.405653412,
+              "kNm": 3.6141085621204563,
+              "horizontal_each_kN": 2.1259462130120332
+            },
+            "with_model_pins": {
+              "kg": 355.00278462263475,
+              "com_mm": [
+                -967.0394112359705,
+                87.86975278992796,
+                1429.031857632808
+              ],
+              "offset_mm": 1039.0287629700742,
+              "kN": 3.4813880578195606,
+              "kNm": 3.6172623271350473,
+              "horizontal_each_kN": 2.127801368902969
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        },
+        "R": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.773056378313844,
+            "seat_under": null,
+            "base": 0.2072254796321167
+          },
+          "mass": {
+            "wood_volume_m3": 0.6945600000000001,
+            "wood_only": {
+              "kg": 347.28000000000003,
+              "com_mm": [
+                944.9999999999999,
+                85.37620939875605,
+                1431.4158604008292
+              ],
+              "offset_mm": 1061.2085626170747,
+              "kN": 3.405653412,
+              "kNm": 3.6141085621204563,
+              "horizontal_each_kN": 2.1259462130120332
+            },
+            "with_model_pins": {
+              "kg": 355.00278462263475,
+              "com_mm": [
+                967.0394112359705,
+                87.86975278992796,
+                1429.031857632808
+              ],
+              "offset_mm": 1039.0287629700742,
+              "kN": 3.4813880578195606,
+              "kNm": 3.6172623271350473,
+              "horizontal_each_kN": 2.127801368902969
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        }
+      },
+      "B": {
+        "L": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.773056378313844,
+            "seat_under": null,
+            "base": 0.2072254796321167
+          },
+          "mass": {
+            "wood_volume_m3": 0.6945600000000001,
+            "wood_only": {
+              "kg": 347.28000000000003,
+              "com_mm": [
+                -944.9999999999999,
+                85.37620939875605,
+                1431.4158604008292
+              ],
+              "offset_mm": 1061.2085626170747,
+              "kN": 3.405653412,
+              "kNm": 3.6141085621204563,
+              "horizontal_each_kN": 2.1259462130120332
+            },
+            "with_model_pins": {
+              "kg": 355.00278462263475,
+              "com_mm": [
+                -967.0394112359705,
+                87.86975278992796,
+                1429.031857632808
+              ],
+              "offset_mm": 1039.0287629700742,
+              "kN": 3.4813880578195606,
+              "kNm": 3.6172623271350473,
+              "horizontal_each_kN": 2.127801368902969
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        },
+        "R": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": null,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.773056378313844,
+            "seat_under": null,
+            "base": 0.2072254796321167
+          },
+          "mass": {
+            "wood_volume_m3": 0.6945600000000001,
+            "wood_only": {
+              "kg": 347.28000000000003,
+              "com_mm": [
+                944.9999999999999,
+                85.37620939875605,
+                1431.4158604008292
+              ],
+              "offset_mm": 1061.2085626170747,
+              "kN": 3.405653412,
+              "kNm": 3.6141085621204563,
+              "horizontal_each_kN": 2.1259462130120332
+            },
+            "with_model_pins": {
+              "kg": 355.00278462263475,
+              "com_mm": [
+                967.0394112359705,
+                87.86975278992796,
+                1429.031857632808
+              ],
+              "offset_mm": 1039.0287629700742,
+              "kN": 3.4813880578195606,
+              "kNm": 3.6172623271350473,
+              "horizontal_each_kN": 2.127801368902969
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0
+        }
+      },
+      "C": {
+        "L": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": 5600.0,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.773056378313844,
+            "seat_under": 0.6216764388963502,
+            "base": 0.2072254796321167
+          },
+          "mass": {
+            "wood_volume_m3": 0.6945600000000001,
+            "wood_only": {
+              "kg": 347.28000000000003,
+              "com_mm": [
+                -944.9999999999999,
+                85.37620939875605,
+                1431.4158604008292
+              ],
+              "offset_mm": 1061.2085626170747,
+              "kN": 3.405653412,
+              "kNm": 3.6141085621204563,
+              "horizontal_each_kN": 2.1259462130120332
+            },
+            "with_model_pins": {
+              "kg": 355.00278462263475,
+              "com_mm": [
+                -967.0394112359705,
+                87.86975278992796,
+                1429.031857632808
+              ],
+              "offset_mm": 1039.0287629700742,
+              "kN": 3.4813880578195606,
+              "kNm": 3.6172623271350473,
+              "horizontal_each_kN": 2.127801368902969
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0,
+          "wear": {
+            "0": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 20.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": 58.43226016316853,
+              "upper_shoulder_nominal_gap": 10,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "1": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 19.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 9,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "3": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 17.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 7,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "5": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 15.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 5,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "10": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 10.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 0,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 1273.8209978609084
+            }
+          },
+          "seat_service": {
+            "lift_3mm": [],
+            "seat_slide_0_to_160mm": [
+              [
+                0,
+                []
+              ],
+              [
+                5,
+                []
+              ],
+              [
+                10,
+                []
+              ],
+              [
+                15,
+                []
+              ],
+              [
+                20,
+                []
+              ],
+              [
+                25,
+                []
+              ],
+              [
+                30,
+                []
+              ],
+              [
+                35,
+                []
+              ],
+              [
+                40,
+                []
+              ],
+              [
+                45,
+                []
+              ],
+              [
+                50,
+                []
+              ],
+              [
+                55,
+                []
+              ],
+              [
+                60,
+                []
+              ],
+              [
+                65,
+                []
+              ],
+              [
+                70,
+                []
+              ],
+              [
+                75,
+                []
+              ],
+              [
+                80,
+                []
+              ],
+              [
+                85,
+                []
+              ],
+              [
+                90,
+                []
+              ],
+              [
+                95,
+                []
+              ],
+              [
+                100,
+                []
+              ],
+              [
+                105,
+                []
+              ],
+              [
+                110,
+                []
+              ],
+              [
+                115,
+                []
+              ],
+              [
+                120,
+                []
+              ],
+              [
+                125,
+                []
+              ],
+              [
+                130,
+                []
+              ],
+              [
+                135,
+                []
+              ],
+              [
+                140,
+                []
+              ],
+              [
+                145,
+                []
+              ],
+              [
+                150,
+                []
+              ],
+              [
+                155,
+                []
+              ],
+              [
+                160,
+                []
+              ]
+            ],
+            "full_leaf_lift_55_and_translate": [],
+            "temporary_support_and_uplift_retainer": "NOT_DESIGNED; rigid CAD exercise, not lifting instructions"
+          },
+          "fault_controls": {
+            "seat_absent_mm2": 0.0,
+            "seat_lowered_gap_mm": 1.0,
+            "off_axis_bind_mm3": 3554.568285558925
+          }
+        },
+        "R": {
+          "contact_mm2": {
+            "pin": 1963.4954084936207,
+            "seat_under": 5600.0,
+            "base": 16800.0,
+            "foot_side": 21000.0
+          },
+          "mean_N_mm2": {
+            "pin": 1.773056378313844,
+            "seat_under": 0.6216764388963502,
+            "base": 0.2072254796321167
+          },
+          "mass": {
+            "wood_volume_m3": 0.6945600000000001,
+            "wood_only": {
+              "kg": 347.28000000000003,
+              "com_mm": [
+                944.9999999999999,
+                85.37620939875605,
+                1431.4158604008292
+              ],
+              "offset_mm": 1061.2085626170747,
+              "kN": 3.405653412,
+              "kNm": 3.6141085621204563,
+              "horizontal_each_kN": 2.1259462130120332
+            },
+            "with_model_pins": {
+              "kg": 355.00278462263475,
+              "com_mm": [
+                967.0394112359705,
+                87.86975278992796,
+                1429.031857632808
+              ],
+              "offset_mm": 1039.0287629700742,
+              "kN": 3.4813880578195606,
+              "kNm": 3.6172623271350473,
+              "horizontal_each_kN": 2.127801368902969
+            }
+          },
+          "support_clearance_to_upper_mm": 1700.0,
+          "wear": {
+            "0": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 20.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": 58.43226016316867,
+              "upper_shoulder_nominal_gap": 10,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "1": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 19.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 9,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "3": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 17.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 7,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "5": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 15.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 5,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 0.0
+            },
+            "10": {
+              "intersection_over_0_001_mm3": 0,
+              "first": [],
+              "min_board_z_mm_local": 10.0,
+              "sweep_every_deg": 2,
+              "sample_new_support_clearance_mm": null,
+              "upper_shoulder_nominal_gap": 0,
+              "upper_pin_guide_horizontal_contact_mm2_closed": 1273.8209978609084
+            }
+          },
+          "seat_service": {
+            "lift_3mm": [],
+            "seat_slide_0_to_160mm": [
+              [
+                0,
+                []
+              ],
+              [
+                5,
+                []
+              ],
+              [
+                10,
+                []
+              ],
+              [
+                15,
+                []
+              ],
+              [
+                20,
+                []
+              ],
+              [
+                25,
+                []
+              ],
+              [
+                30,
+                []
+              ],
+              [
+                35,
+                []
+              ],
+              [
+                40,
+                []
+              ],
+              [
+                45,
+                []
+              ],
+              [
+                50,
+                []
+              ],
+              [
+                55,
+                []
+              ],
+              [
+                60,
+                []
+              ],
+              [
+                65,
+                []
+              ],
+              [
+                70,
+                []
+              ],
+              [
+                75,
+                []
+              ],
+              [
+                80,
+                []
+              ],
+              [
+                85,
+                []
+              ],
+              [
+                90,
+                []
+              ],
+              [
+                95,
+                []
+              ],
+              [
+                100,
+                []
+              ],
+              [
+                105,
+                []
+              ],
+              [
+                110,
+                []
+              ],
+              [
+                115,
+                []
+              ],
+              [
+                120,
+                []
+              ],
+              [
+                125,
+                []
+              ],
+              [
+                130,
+                []
+              ],
+              [
+                135,
+                []
+              ],
+              [
+                140,
+                []
+              ],
+              [
+                145,
+                []
+              ],
+              [
+                150,
+                []
+              ],
+              [
+                155,
+                []
+              ],
+              [
+                160,
+                []
+              ]
+            ],
+            "full_leaf_lift_55_and_translate": [],
+            "temporary_support_and_uplift_retainer": "NOT_DESIGNED; rigid CAD exercise, not lifting instructions"
+          },
+          "fault_controls": {
+            "seat_absent_mm2": 0.0,
+            "seat_lowered_gap_mm": 1.0,
+            "off_axis_bind_mm3": 3554.5682855590376
+          }
+        }
+      }
+    }
+  }
+}

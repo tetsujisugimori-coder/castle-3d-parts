@@ -1,0 +1,114 @@
+{
+  "4200": {
+    "L": {
+      "center_mm": [
+        -873.9261781932288,
+        88.56161827938762,
+        1428.8444251099204
+      ],
+      "vertical_kN": 3.0695770645934335,
+      "moment_kNm": 2.8631622793147353,
+      "nominal_force_kN": 1.6861968664986664,
+      "nominal_mean_MPa": [
+        1.5633227617009762,
+        0.5481387615345417,
+        0.1827129205115139
+      ],
+      "half_assumed_contact_mean_MPa": [
+        3.1266455234019523,
+        1.0962775230690833,
+        0.3654258410230278
+      ],
+      "excluded": [
+        "real contact stress",
+        "material yield",
+        "foundation",
+        "dynamic loads",
+        "piece capacity"
+      ]
+    },
+    "R": {
+      "center_mm": [
+        873.9261766414413,
+        88.56161808867179,
+        1428.8444239412247
+      ],
+      "vertical_kN": 3.0695770593401526,
+      "moment_kNm": 2.8631622792138685,
+      "nominal_force_kN": 1.686196866439263,
+      "nominal_mean_MPa": [
+        1.563322759025502,
+        0.5481387605964558,
+        0.1827129201988186
+      ],
+      "half_assumed_contact_mean_MPa": [
+        3.126645518051004,
+        1.0962775211929117,
+        0.3654258403976372
+      ],
+      "excluded": [
+        "real contact stress",
+        "material yield",
+        "foundation",
+        "dynamic loads",
+        "piece capacity"
+      ]
+    }
+  },
+  "4600": {
+    "L": {
+      "center_mm": [
+        -967.4959354264362,
+        87.91930954228502,
+        1429.3257788715132
+      ],
+      "vertical_kN": 3.4829273620934336,
+      "moment_kNm": 3.6172623271893243,
+      "nominal_force_kN": 2.1303076131857033,
+      "nominal_mean_MPa": [
+        1.7738403395429938,
+        0.6219513146595417,
+        0.20731710488651392
+      ],
+      "half_assumed_contact_mean_MPa": [
+        3.5476806790859876,
+        1.2439026293190834,
+        0.41463420977302784
+      ],
+      "excluded": [
+        "real contact stress",
+        "material yield",
+        "foundation",
+        "dynamic loads",
+        "piece capacity"
+      ]
+    },
+    "R": {
+      "center_mm": [
+        967.495933898285,
+        87.91930937323436,
+        1429.325777842243
+      ],
+      "vertical_kN": 3.4829273568401526,
+      "moment_kNm": 3.6172623270883233,
+      "nominal_force_kN": 2.130307613126221,
+      "nominal_mean_MPa": [
+        1.7738403368675197,
+        0.6219513137214558,
+        0.2073171045738186
+      ],
+      "half_assumed_contact_mean_MPa": [
+        3.5476806737350395,
+        1.2439026274429117,
+        0.4146342091476372
+      ],
+      "excluded": [
+        "real contact stress",
+        "material yield",
+        "foundation",
+        "dynamic loads",
+        "piece capacity"
+      ]
+    }
+  }
+}

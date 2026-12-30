@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-R-UPPER-STOP",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "r-upper-stop.glb",
+      "sha256": "de21a80f8d1b2970756330f455ccb336642e46cacc4b03f54cc148c947cb7c3c",
+      "size_bytes": 90472
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "R-upper-stop",
+      "unit_id": "upper-stop",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.064,
+        0.0639802,
+        0.018
+      ]
+    }
+  ]
+}

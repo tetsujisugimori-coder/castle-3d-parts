@@ -1,0 +1,553 @@
+{
+  "scope": "Closed rigid digital service moment; flat artificial datum, not ground placement or actual heavy-gate maintenance. No material qualification or restraint proof.",
+  "widths": {
+    "4200": {
+      "input_sha256": "fd4e6f1fd18e921758ba14d6e8847d30b034963de18c212781de379bcf714bed",
+      "prior_mechanics": {
+        "mass_kg": 313.0097499751122,
+        "vertical_kN": 3.0695770645934335,
+        "horizontal_each_kN": 1.6861968664986664,
+        "nominal_areas_mm2": [
+          1963.4954084936207,
+          5600.0,
+          16800.0
+        ],
+        "average_pressure_MPa": [
+          1.5633227617009762,
+          0.5481387615345417,
+          0.1827129205115139
+        ],
+        "wood_patch_25_50_75pct_pressure_MPa": {
+          "0.25": 2.1925550461381667,
+          "0.5": 1.0962775230690833,
+          "0.75": 0.7308516820460556
+        },
+        "hypothetical_pin_sweep": [
+          {
+            "example_d_mm": 40,
+            "example_lever_mm": 10,
+            "single_shear_avg_MPa": 1.3418328316466375,
+            "simple_cantilever_surface_MPa": 2.683665663293275
+          },
+          {
+            "example_d_mm": 40,
+            "example_lever_mm": 25,
+            "single_shear_avg_MPa": 1.3418328316466375,
+            "simple_cantilever_surface_MPa": 6.709164158233188
+          },
+          {
+            "example_d_mm": 40,
+            "example_lever_mm": 40,
+            "single_shear_avg_MPa": 1.3418328316466375,
+            "simple_cantilever_surface_MPa": 10.7346626531731
+          },
+          {
+            "example_d_mm": 50,
+            "example_lever_mm": 10,
+            "single_shear_avg_MPa": 0.858773012253848,
+            "simple_cantilever_surface_MPa": 1.3740368196061568
+          },
+          {
+            "example_d_mm": 50,
+            "example_lever_mm": 25,
+            "single_shear_avg_MPa": 0.858773012253848,
+            "simple_cantilever_surface_MPa": 3.435092049015392
+          },
+          {
+            "example_d_mm": 50,
+            "example_lever_mm": 40,
+            "single_shear_avg_MPa": 0.858773012253848,
+            "simple_cantilever_surface_MPa": 5.496147278424627
+          },
+          {
+            "example_d_mm": 60,
+            "example_lever_mm": 10,
+            "single_shear_avg_MPa": 0.5963701473985056,
+            "simple_cantilever_surface_MPa": 0.7951601965313407
+          },
+          {
+            "example_d_mm": 60,
+            "example_lever_mm": 25,
+            "single_shear_avg_MPa": 0.5963701473985056,
+            "simple_cantilever_surface_MPa": 1.9879004913283518
+          },
+          {
+            "example_d_mm": 60,
+            "example_lever_mm": 40,
+            "single_shear_avg_MPa": 0.5963701473985056,
+            "simple_cantilever_surface_MPa": 3.180640786125363
+          }
+        ],
+        "retainer_not_load_rated": true
+      },
+      "variants": [
+        {
+          "shim_mm": 0,
+          "datum_mm": -80,
+          "pad_rows": [
+            {
+              "pad": "L-support-1",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            },
+            {
+              "pad": "L-support-2",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            },
+            {
+              "pad": "L-support-3",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B02": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            },
+            {
+              "pad": "L-support-4",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B04": 10000.0,
+                "L-B05": 999.9999999999998
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            }
+          ],
+          "total_parts": 12,
+          "checked_pairs": 630,
+          "positive_overlap": 0
+        },
+        {
+          "shim_mm": 20,
+          "datum_mm": -100,
+          "pad_rows": [
+            {
+              "pad": "L-support-1",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            },
+            {
+              "pad": "L-support-2",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            },
+            {
+              "pad": "L-support-3",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B02": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            },
+            {
+              "pad": "L-support-4",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B04": 10000.0,
+                "L-B05": 999.9999999999998
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            }
+          ],
+          "total_parts": 16,
+          "checked_pairs": 872,
+          "positive_overlap": 0
+        },
+        {
+          "shim_mm": 40,
+          "datum_mm": -120,
+          "pad_rows": [
+            {
+              "pad": "L-support-1",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            },
+            {
+              "pad": "L-support-2",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            },
+            {
+              "pad": "L-support-3",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B02": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            },
+            {
+              "pad": "L-support-4",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B04": 10000.0,
+                "L-B05": 999.9999999999998
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            }
+          ],
+          "total_parts": 16,
+          "checked_pairs": 872,
+          "positive_overlap": 0
+        }
+      ],
+      "projected_inside_convex_footprint": true,
+      "projected_inside_rear_only": false
+    },
+    "4600": {
+      "input_sha256": "cfbc9b1dd275f86570a0875ad38c72afa689bf52cc688d15a7a33c591f6afdef",
+      "prior_mechanics": {
+        "mass_kg": 355.15974997511216,
+        "vertical_kN": 3.4829273620934336,
+        "horizontal_each_kN": 2.1303076131857033,
+        "nominal_areas_mm2": [
+          1963.4954084936207,
+          5600.0,
+          16800.0
+        ],
+        "average_pressure_MPa": [
+          1.7738403395429938,
+          0.6219513146595417,
+          0.20731710488651392
+        ],
+        "wood_patch_25_50_75pct_pressure_MPa": {
+          "0.25": 2.4878052586381667,
+          "0.5": 1.2439026293190834,
+          "0.75": 0.8292684195460557
+        },
+        "hypothetical_pin_sweep": [
+          {
+            "example_d_mm": 40,
+            "example_lever_mm": 10,
+            "single_shear_avg_MPa": 1.69524493472401,
+            "simple_cantilever_surface_MPa": 3.3904898694480203
+          },
+          {
+            "example_d_mm": 40,
+            "example_lever_mm": 25,
+            "single_shear_avg_MPa": 1.69524493472401,
+            "simple_cantilever_surface_MPa": 8.47622467362005
+          },
+          {
+            "example_d_mm": 40,
+            "example_lever_mm": 40,
+            "single_shear_avg_MPa": 1.69524493472401,
+            "simple_cantilever_surface_MPa": 13.561959477792081
+          },
+          {
+            "example_d_mm": 50,
+            "example_lever_mm": 10,
+            "single_shear_avg_MPa": 1.0849567582233663,
+            "simple_cantilever_surface_MPa": 1.7359308131573863
+          },
+          {
+            "example_d_mm": 50,
+            "example_lever_mm": 25,
+            "single_shear_avg_MPa": 1.0849567582233663,
+            "simple_cantilever_surface_MPa": 4.339827032893465
+          },
+          {
+            "example_d_mm": 50,
+            "example_lever_mm": 40,
+            "single_shear_avg_MPa": 1.0849567582233663,
+            "simple_cantilever_surface_MPa": 6.943723252629545
+          },
+          {
+            "example_d_mm": 60,
+            "example_lever_mm": 10,
+            "single_shear_avg_MPa": 0.7534421932106712,
+            "simple_cantilever_surface_MPa": 1.0045895909475615
+          },
+          {
+            "example_d_mm": 60,
+            "example_lever_mm": 25,
+            "single_shear_avg_MPa": 0.7534421932106712,
+            "simple_cantilever_surface_MPa": 2.5114739773689037
+          },
+          {
+            "example_d_mm": 60,
+            "example_lever_mm": 40,
+            "single_shear_avg_MPa": 0.7534421932106712,
+            "simple_cantilever_surface_MPa": 4.018358363790246
+          }
+        ],
+        "retainer_not_load_rated": true
+      },
+      "variants": [
+        {
+          "shim_mm": 0,
+          "datum_mm": -80,
+          "pad_rows": [
+            {
+              "pad": "L-support-1",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            },
+            {
+              "pad": "L-support-2",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            },
+            {
+              "pad": "L-support-3",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B02": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            },
+            {
+              "pad": "L-support-4",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B04": 10000.0,
+                "L-B05": 999.9999999999998
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -80
+            }
+          ],
+          "total_parts": 12,
+          "checked_pairs": 630,
+          "positive_overlap": 0
+        },
+        {
+          "shim_mm": 20,
+          "datum_mm": -100,
+          "pad_rows": [
+            {
+              "pad": "L-support-1",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            },
+            {
+              "pad": "L-support-2",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            },
+            {
+              "pad": "L-support-3",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B02": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            },
+            {
+              "pad": "L-support-4",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B04": 10000.0,
+                "L-B05": 999.9999999999998
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -100
+            }
+          ],
+          "total_parts": 16,
+          "checked_pairs": 872,
+          "positive_overlap": 0
+        },
+        {
+          "shim_mm": 40,
+          "datum_mm": -120,
+          "pad_rows": [
+            {
+              "pad": "L-support-1",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            },
+            {
+              "pad": "L-support-2",
+              "top_mm": 422.0,
+              "contact_members": {
+                "L-R01": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            },
+            {
+              "pad": "L-support-3",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B02": 12999.999999999996
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            },
+            {
+              "pad": "L-support-4",
+              "top_mm": 22.0,
+              "contact_members": {
+                "L-B04": 10000.0,
+                "L-B05": 999.9999999999998
+              },
+              "support_interfaces_mm2": [
+                12786.17535001504,
+                12786.17535001504,
+                12786.17535001504
+              ],
+              "datum_mm": -120
+            }
+          ],
+          "total_parts": 16,
+          "checked_pairs": 872,
+          "positive_overlap": 0
+        }
+      ],
+      "projected_inside_convex_footprint": true,
+      "projected_inside_rear_only": false
+    }
+  },
+  "faults": [
+    {
+      "width_mm": 4200,
+      "cap_floating_1mm_contact_area": 0,
+      "cassette_missing_gap_mm": 14.002231964940446,
+      "offset_registration_overlap_mm3": 62.218996381852335,
+      "cap_too_high_overlap_mm3": 13000.0
+    },
+    {
+      "width_mm": 4600,
+      "cap_floating_1mm_contact_area": 0,
+      "cassette_missing_gap_mm": 14.002231964940446,
+      "offset_registration_overlap_mm3": 62.218996381852335,
+      "cap_too_high_overlap_mm3": 13000.0
+    }
+  ]
+}

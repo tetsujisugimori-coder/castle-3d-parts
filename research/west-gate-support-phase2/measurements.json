@@ -1,0 +1,696 @@
+{
+  "4200": {
+    "nominal_new_collisions": [],
+    "placements": 49,
+    "reused": 27,
+    "sides": {
+      "L": {
+        "mass_kg": 313.0097499751122,
+        "center_mm": [
+          -873.9261781932288,
+          88.56161827938762,
+          1428.8444251099204
+        ],
+        "eccentric_mm": 932.7546496031571,
+        "gravity_kN": 3.0695770645934335,
+        "moment_kNm": 2.8631622793147353,
+        "reference_force_1_698m_kN": 1.6861968664986664,
+        "notes": "Static nominal couple. Fixed guide centers Z=425 and Z=2123; no material or ground adequacy.",
+        "vertical_mm2": [
+          1963.4954084936207,
+          5600.0,
+          16800.0
+        ],
+        "pressures_MPa": [
+          1.5633227617009762,
+          0.5481387615345417,
+          0.1827129205115139
+        ],
+        "floating_distance_mm": 1.0,
+        "off_axis_collision_mm3": 3554.5682855590103,
+        "seat_absent_pin_to_platform_gap_mm": 4.697073557013984,
+        "upper_front_overtravel_mm3": 361.4207495649215,
+        "seat_fault_overtravel_mm3": {
+          "forward": 510.0,
+          "reverse": 525.0,
+          "side": 1065.0,
+          "up": 690.0
+        },
+        "wear": [
+          {
+            "drop": 0,
+            "upper_z_gap": 14,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 1,
+            "upper_z_gap": 13,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 3,
+            "upper_z_gap": 11,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 5,
+            "upper_z_gap": 9,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 9.9,
+            "upper_z_gap": 4.1,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10,
+            "upper_z_gap": 4,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10.1,
+            "upper_z_gap": 3.9000000000000004,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 11,
+            "upper_z_gap": 3,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 13.9,
+            "upper_z_gap": 0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14,
+            "upper_z_gap": 0,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 1273.820997860968,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14.1,
+            "upper_z_gap": -0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 45.9,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 127.38209978614397
+          }
+        ],
+        "guide_peg_fall_fault_intersection_mm3": {
+          "1": 117.73903867499023,
+          "2": 117.73903867499024
+        },
+        "upper_stop_drop_with_pegged_stem_mm3": 93.5669597467309,
+        "upper_lock_pin_escape_mm3": 29.45325705059931,
+        "uplift": [
+          {
+            "lift": 0,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2.9,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3,
+            "face_mm2": 926.7698328089891,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3.1,
+            "face_mm2": 0,
+            "collision_mm3": 92.67698328074424
+          },
+          {
+            "lift": 5,
+            "face_mm2": 0,
+            "collision_mm3": 1853.539665617906
+          }
+        ],
+        "samples_intersection": [],
+        "maintenance": {
+          "lift": 2,
+          "bearing_reaction_kN": [
+            1.5303936272440164,
+            1.5391834373494169
+          ],
+          "com_y_inside_support_footprint": true,
+          "support_at_z422_mm2": [
+            15859.999999999996,
+            15859.999999999996
+          ],
+          "support_at_board_z22_mm2": {
+            "L-support-3": 12999.999999999996,
+            "L-support-4": 11000.0
+          },
+          "transverse_front_force_fraction": 0.818062086819351,
+          "no_floor_or_jacking_capacity_claim": true,
+          "service_collisions": []
+        }
+      },
+      "R": {
+        "mass_kg": 313.00974943942657,
+        "center_mm": [
+          873.9261766414413,
+          88.56161808867179,
+          1428.8444239412247
+        ],
+        "eccentric_mm": 932.7546511666152,
+        "gravity_kN": 3.0695770593401526,
+        "moment_kNm": 2.8631622792138685,
+        "reference_force_1_698m_kN": 1.686196866439263,
+        "notes": "Static nominal couple. Fixed guide centers Z=425 and Z=2123; no material or ground adequacy.",
+        "vertical_mm2": [
+          1963.4954084936207,
+          5600.0,
+          16800.0
+        ],
+        "pressures_MPa": [
+          1.563322759025502,
+          0.5481387605964558,
+          0.1827129201988186
+        ],
+        "floating_distance_mm": 1.0,
+        "off_axis_collision_mm3": 3554.568285558951,
+        "seat_absent_pin_to_platform_gap_mm": 4.697073557013984,
+        "upper_front_overtravel_mm3": 361.4207495649192,
+        "seat_fault_overtravel_mm3": {
+          "forward": 510.0,
+          "reverse": 525.0,
+          "side": 1065.0,
+          "up": 690.0
+        },
+        "wear": [
+          {
+            "drop": 0,
+            "upper_z_gap": 14,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 1,
+            "upper_z_gap": 13,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 3,
+            "upper_z_gap": 11,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 5,
+            "upper_z_gap": 9,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 9.9,
+            "upper_z_gap": 4.1,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10,
+            "upper_z_gap": 4,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10.1,
+            "upper_z_gap": 3.9000000000000004,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 11,
+            "upper_z_gap": 3,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 13.9,
+            "upper_z_gap": 0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14,
+            "upper_z_gap": 0,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 1273.8209978609673,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14.1,
+            "upper_z_gap": -0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 45.9,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 127.38209978598462
+          }
+        ],
+        "guide_peg_fall_fault_intersection_mm3": {
+          "1": 117.73903867491143,
+          "2": 117.73903867491143
+        },
+        "upper_stop_drop_with_pegged_stem_mm3": 93.56695974672823,
+        "upper_lock_pin_escape_mm3": 29.453257043305797,
+        "uplift": [
+          {
+            "lift": 0,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2.9,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3,
+            "face_mm2": 926.7698328089889,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3.1,
+            "face_mm2": 0,
+            "collision_mm3": 92.67698328081447
+          },
+          {
+            "lift": 5,
+            "face_mm2": 0,
+            "collision_mm3": 1853.539665617976
+          }
+        ],
+        "samples_intersection": [],
+        "maintenance": {
+          "lift": 2,
+          "bearing_reaction_kN": [
+            1.5303936182737892,
+            1.5391834410663634
+          ],
+          "com_y_inside_support_footprint": true,
+          "support_at_z422_mm2": [
+            15859.999999999996,
+            15859.999999999996
+          ],
+          "support_at_board_z22_mm2": {
+            "R-support-3": 12999.999999999996,
+            "R-support-4": 11000.0
+          },
+          "transverse_front_force_fraction": 0.8180620882320608,
+          "no_floor_or_jacking_capacity_claim": true,
+          "service_collisions": []
+        }
+      }
+    }
+  },
+  "4600": {
+    "nominal_new_collisions": [],
+    "placements": 49,
+    "reused": 27,
+    "sides": {
+      "L": {
+        "mass_kg": 355.15974997511216,
+        "center_mm": [
+          -967.4959354264362,
+          87.91930954228502,
+          1429.3257788715132
+        ],
+        "eccentric_mm": 1038.5695569071954,
+        "gravity_kN": 3.4829273620934336,
+        "moment_kNm": 3.6172623271893243,
+        "reference_force_1_698m_kN": 2.1303076131857033,
+        "notes": "Static nominal couple. Fixed guide centers Z=425 and Z=2123; no material or ground adequacy.",
+        "vertical_mm2": [
+          1963.4954084936207,
+          5600.0,
+          16800.0
+        ],
+        "pressures_MPa": [
+          1.7738403395429938,
+          0.6219513146595417,
+          0.20731710488651392
+        ],
+        "floating_distance_mm": 1.0,
+        "off_axis_collision_mm3": 3554.568285558925,
+        "seat_absent_pin_to_platform_gap_mm": 4.697073557013984,
+        "upper_front_overtravel_mm3": 361.4207495649097,
+        "seat_fault_overtravel_mm3": {
+          "forward": 510.0,
+          "reverse": 525.0,
+          "side": 1065.0,
+          "up": 690.0
+        },
+        "wear": [
+          {
+            "drop": 0,
+            "upper_z_gap": 14,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 1,
+            "upper_z_gap": 13,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 3,
+            "upper_z_gap": 11,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 5,
+            "upper_z_gap": 9,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 9.9,
+            "upper_z_gap": 4.1,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10,
+            "upper_z_gap": 4,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10.1,
+            "upper_z_gap": 3.9000000000000004,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 11,
+            "upper_z_gap": 3,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 13.9,
+            "upper_z_gap": 0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14,
+            "upper_z_gap": 0,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 1273.820997860968,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14.1,
+            "upper_z_gap": -0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 45.9,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 127.38209978614395
+          }
+        ],
+        "guide_peg_fall_fault_intersection_mm3": {
+          "1": 117.73903867498929,
+          "2": 117.73903867498976
+        },
+        "upper_stop_drop_with_pegged_stem_mm3": 93.5669597467226,
+        "upper_lock_pin_escape_mm3": 29.45325705059931,
+        "uplift": [
+          {
+            "lift": 0,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2.9,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3,
+            "face_mm2": 926.7698328089891,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3.1,
+            "face_mm2": 0,
+            "collision_mm3": 92.67698328074424
+          },
+          {
+            "lift": 5,
+            "face_mm2": 0,
+            "collision_mm3": 1853.5396656179055
+          }
+        ],
+        "samples_intersection": [],
+        "maintenance": {
+          "lift": 2,
+          "bearing_reaction_kN": [
+            1.2422252169940167,
+            2.240702145099417
+          ],
+          "com_y_inside_support_footprint": true,
+          "support_at_z422_mm2": [
+            15859.999999999996,
+            15859.999999999996
+          ],
+          "support_at_board_z22_mm2": {
+            "L-support-3": 12999.999999999996,
+            "L-support-4": 11000.0
+          },
+          "transverse_front_force_fraction": 0.8228199293164072,
+          "no_floor_or_jacking_capacity_claim": true,
+          "service_collisions": []
+        }
+      },
+      "R": {
+        "mass_kg": 355.1597494394266,
+        "center_mm": [
+          967.495933898285,
+          87.91930937323436,
+          1429.325777842243
+        ],
+        "eccentric_mm": 1038.5695584446655,
+        "gravity_kN": 3.4829273568401526,
+        "moment_kNm": 3.6172623270883233,
+        "reference_force_1_698m_kN": 2.130307613126221,
+        "notes": "Static nominal couple. Fixed guide centers Z=425 and Z=2123; no material or ground adequacy.",
+        "vertical_mm2": [
+          1963.4954084936207,
+          5600.0,
+          16800.0
+        ],
+        "pressures_MPa": [
+          1.7738403368675197,
+          0.6219513137214558,
+          0.2073171045738186
+        ],
+        "floating_distance_mm": 1.0,
+        "off_axis_collision_mm3": 3554.568285559036,
+        "seat_absent_pin_to_platform_gap_mm": 4.697073557013984,
+        "upper_front_overtravel_mm3": 361.4207495649099,
+        "seat_fault_overtravel_mm3": {
+          "forward": 510.0,
+          "reverse": 525.0,
+          "side": 1065.0,
+          "up": 690.0
+        },
+        "wear": [
+          {
+            "drop": 0,
+            "upper_z_gap": 14,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 1,
+            "upper_z_gap": 13,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 3,
+            "upper_z_gap": 11,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 5,
+            "upper_z_gap": 9,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 9.9,
+            "upper_z_gap": 4.1,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10,
+            "upper_z_gap": 4,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 10.1,
+            "upper_z_gap": 3.9000000000000004,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 11,
+            "upper_z_gap": 3,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 13.9,
+            "upper_z_gap": 0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14,
+            "upper_z_gap": 0,
+            "upper_nominal_shaft_overlap_mm": 46,
+            "upper_face_mm2": 1273.8209978609673,
+            "upper_collision_mm3": 0.0
+          },
+          {
+            "drop": 14.1,
+            "upper_z_gap": -0.09999999999999964,
+            "upper_nominal_shaft_overlap_mm": 45.9,
+            "upper_face_mm2": 0,
+            "upper_collision_mm3": 127.38209978598461
+          }
+        ],
+        "guide_peg_fall_fault_intersection_mm3": {
+          "1": 117.73903867491049,
+          "2": 117.73903867491089
+        },
+        "upper_stop_drop_with_pegged_stem_mm3": 93.5669597467309,
+        "upper_lock_pin_escape_mm3": 29.453257043305797,
+        "uplift": [
+          {
+            "lift": 0,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 2.9,
+            "face_mm2": 0,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3,
+            "face_mm2": 926.7698328089889,
+            "collision_mm3": 0.0
+          },
+          {
+            "lift": 3.1,
+            "face_mm2": 0,
+            "collision_mm3": 92.67698328081447
+          },
+          {
+            "lift": 5,
+            "face_mm2": 0,
+            "collision_mm3": 1853.539665617976
+          }
+        ],
+        "samples_intersection": [],
+        "maintenance": {
+          "lift": 2,
+          "bearing_reaction_kN": [
+            1.2422252080237888,
+            2.240702148816364
+          ],
+          "com_y_inside_support_footprint": true,
+          "support_at_z422_mm2": [
+            15859.999999999996,
+            15859.999999999996
+          ],
+          "support_at_board_z22_mm2": {
+            "R-support-3": 12999.999999999996,
+            "R-support-4": 11000.0
+          },
+          "transverse_front_force_fraction": 0.8228199305686345,
+          "no_floor_or_jacking_capacity_claim": true,
+          "service_collisions": []
+        }
+      }
+    }
+  }
+}

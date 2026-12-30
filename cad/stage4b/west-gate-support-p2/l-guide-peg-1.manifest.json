@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-L-GUIDE-PEG-1",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "l-guide-peg-1.glb",
+      "sha256": "c7ba20c422bb512d14a8af539416adee0f4fe627cf29d7f6a05e6089fa98e63c",
+      "size_bytes": 49416
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "L-guide-peg-1",
+      "unit_id": "guide-peg-1",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.016,
+        0.015995,
+        0.05
+      ]
+    }
+  ]
+}

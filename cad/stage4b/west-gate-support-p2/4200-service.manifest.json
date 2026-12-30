@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-4200-SERVICE",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "4200-service.glb",
+      "sha256": "168fe3a82ea48b4914fbf2d7b1c92641e843649521a8bd02f78e01efba58894c",
+      "size_bytes": 1411388
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "L-post",
+      "unit_id": "post",
+      "bounds_m": [
+        -2.25,
+        0.05,
+        0.0,
+        -1.95,
+        0.35,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "L-B01",
+      "unit_id": "b",
+      "bounds_m": [
+        -1.605,
+        0.0,
+        0.022,
+        -1.335,
+        0.13,
+        2.872
+      ]
+    },
+    {
+      "glb_node": "L-B02",
+      "unit_id": "b",
+      "bounds_m": [
+        -1.315,
+        0.0,
+        0.022,
+        -1.045,
+        0.13,
+        2.872
+      ]
+    },
+    {
+      "glb_node": "L-B03",
+      "unit_id": "b",
+      "bounds_m": [
+        -1.025,
+        0.0,
+        0.022,
+        -0.755,
+        0.13,
+        2.872
+      ]
+    },
+    {
+      "glb_node": "L-B04",
+      "unit_id": "b",
+      "bounds_m": [
+        -0.735,
+        0.0,
+        0.022,
+        -0.465,
+        0.13,
+        2.872
+      ]
+    },
+    {
+      "glb_node": "L-B05",
+      "unit_id": "b",
+      "bounds_m": [
+        -0.445,
+        0.0,
+        0.022,
+        -0.175,
+        0.13,
+        2.872
+      ]
+    },
+    {
+      "glb_node": "L-B06",
+      "unit_id": "b",
+      "bounds_m": [
+        -0.155,
+        0.0,
+        0.022,
+        -0.085,
+        0.13,
+        2.872
+      ]
+    },
+    {
+      "glb_node": "L-R01",
+      "unit_id": "r",
+      "bounds_m": [
+        -1.67,
+        0.13,
+        0.422,
+        -0.02,
+        0.3,
+        0.572
+      ]
+    },
+    {
+      "glb_node": "L-R02",
+      "unit_id": "r",
+      "bounds_m": [
+        -1.67,
+        0.13,
+        2.122,
+        -0.02,
+        0.3,
+        2.272
+      ]
+    },
+    {
+      "glb_node": "L-bearing-0",
+      "unit_id": "bearing-0",
+      "bounds_m": [
+        -1.95,
+        0.1500139,
+        0.4,
+        -1.75,
+        0.2499861,
+        0.45
+      ]
+    },
+    {
+      "glb_node": "L-pin-0",
+      "unit_id": "pin-0",
+      "bounds_m": [
+        -1.825,
+        0.175,
+        0.402,
+        -1.67,
+        0.225,
+        0.512
+      ]
+    },
+    {
+      "glb_node": "L-foot",
+      "unit_id": "foot",
+      "bounds_m": [
+        -2.33,
+        -0.03,
+        -0.15,
+        -1.87,
+        0.43,
+        0.0
+      ]
+    },
+    {
+      "glb_node": "L-base",
+      "unit_id": "base",
+      "bounds_m": [
+        -2.46,
+        -0.16,
+        -0.35,
+        -1.74,
+        0.56,
+        -0.15
+      ]
+    },
+    {
+      "glb_node": "R-post",
+      "unit_id": "post",
+      "bounds_m": [
+        1.95,
+        0.05,
+        0.0,
+        2.25,
+        0.35,
+        3.0
+      ]
+    },
+    {
+      "glb_node": "R-B01",
+      "unit_id": "b",
+      "bounds_m": [
+        1.335,
+        0.0,
+        0.02,
+        1.605,
+        0.13,
+        2.87
+      ]
+    },
+    {
+      "glb_node": "R-B02",
+      "unit_id": "b",
+      "bounds_m": [
+        1.045,
+        0.0,
+        0.02,
+        1.315,
+        0.13,
+        2.87
+      ]
+    },
+    {
+      "glb_node": "R-B03",
+      "unit_id": "b",
+      "bounds_m": [
+        0.755,
+        0.0,
+        0.02,
+        1.025,
+        0.13,
+        2.87
+      ]
+    },
+    {
+      "glb_node": "R-B04",
+      "unit_id": "b",
+      "bounds_m": [
+        0.465,
+        0.0,
+        0.02,
+        0.735,
+        0.13,
+        2.87
+      ]
+    },
+    {
+      "glb_node": "R-B05",
+      "unit_id": "b",
+      "bounds_m": [
+        0.175,
+        0.0,
+        0.02,
+        0.445,
+        0.13,
+        2.87
+      ]
+    },
+    {
+      "glb_node": "R-B06",
+      "unit_id": "b",
+      "bounds_m": [
+        0.085,
+        0.0,
+        0.02,
+        0.155,
+        0.13,
+        2.87
+      ]
+    },
+    {
+      "glb_node": "R-R01",
+      "unit_id": "r",
+      "bounds_m": [
+        0.02,
+        0.13,
+        0.42,
+        1.67,
+        0.3,
+        0.57
+      ]
+    },
+    {
+      "glb_node": "R-R02",
+      "unit_id": "r",
+      "bounds_m": [
+        0.02,
+        0.13,
+        2.12,
+        1.67,
+        0.3,
+        2.27
+      ]
+    },
+    {
+      "glb_node": "R-bearing-0",
+      "unit_id": "bearing-0",
+      "bounds_m": [
+        1.75,
+        0.1500139,
+        0.4,
+        1.95,
+        0.2499861,
+        0.45
+      ]
+    },
+    {
+      "glb_node": "R-pin-0",
+      "unit_id": "pin-0",
+      "bounds_m": [
+        1.67,
+        0.175,
+        0.4,
+        1.825,
+        0.225,
+        0.51
+      ]
+    },
+    {
+      "glb_node": "R-foot",
+      "unit_id": "foot",
+      "bounds_m": [
+        1.87,
+        -0.03,
+        -0.15,
+        2.33,
+        0.43,
+        0.0
+      ]
+    },
+    {
+      "glb_node": "R-base",
+      "unit_id": "base",
+      "bounds_m": [
+        1.74,
+        -0.16,
+        -0.35,
+        2.46,
+        0.56,
+        -0.15
+      ]
+    },
+    {
+      "glb_node": "lintel",
+      "unit_id": "lintel",
+      "bounds_m": [
+        -2.55,
+        0.005,
+        3.0,
+        2.55,
+        0.395,
+        3.39
+      ]
+    },
+    {
+      "glb_node": "L-plinth",
+      "unit_id": "plinth",
+      "bounds_m": [
+        -1.87,
+        0.13,
+        -0.15,
+        -1.75,
+        0.27,
+        0.398
+      ]
+    },
+    {
+      "glb_node": "L-seat",
+      "unit_id": "seat",
+      "bounds_m": [
+        -1.835,
+        0.035,
+        0.38,
+        -1.765,
+        0.115,
+        0.4
+      ]
+    },
+    {
+      "glb_node": "L-upper-back",
+      "unit_id": "upper-back",
+      "bounds_m": [
+        -1.95,
+        0.181,
+        2.1,
+        -1.75,
+        0.2499861,
+        2.146
+      ]
+    },
+    {
+      "glb_node": "L-upper-front",
+      "unit_id": "upper-front",
+      "bounds_m": [
+        -1.95,
+        0.1500139,
+        2.1,
+        -1.75,
+        0.22,
+        2.146
+      ]
+    },
+    {
+      "glb_node": "L-upper-pivot",
+      "unit_id": "upper-pivot",
+      "bounds_m": [
+        -1.825,
+        0.175,
+        2.102,
+        -1.67,
+        0.225,
+        2.212
+      ]
+    },
+    {
+      "glb_node": "L-upper-stop",
+      "unit_id": "upper-stop",
+      "bounds_m": [
+        -1.832,
+        0.1680099,
+        2.093,
+        -1.768,
+        0.2319901,
+        2.111
+      ]
+    },
+    {
+      "glb_node": "L-upper-lock-pin",
+      "unit_id": "upper-lock-pin",
+      "bounds_m": [
+        -1.8029991,
+        0.176,
+        2.104,
+        -1.7970009,
+        0.224,
+        2.11
+      ]
+    },
+    {
+      "glb_node": "L-guide-peg-1",
+      "unit_id": "guide-peg-1",
+      "bounds_m": [
+        -1.901,
+        0.1920025,
+        2.1,
+        -1.885,
+        0.2079975,
+        2.15
+      ]
+    },
+    {
+      "glb_node": "L-guide-peg-2",
+      "unit_id": "guide-peg-2",
+      "bounds_m": [
+        -1.86,
+        0.1920025,
+        2.1,
+        -1.844,
+        0.2079975,
+        2.15
+      ]
+    },
+    {
+      "glb_node": "R-plinth",
+      "unit_id": "plinth",
+      "bounds_m": [
+        1.75,
+        0.13,
+        -0.15,
+        1.87,
+        0.27,
+        0.398
+      ]
+    },
+    {
+      "glb_node": "R-seat",
+      "unit_id": "seat",
+      "bounds_m": [
+        1.765,
+        0.16,
+        0.38,
+        1.835,
+        0.24,
+        0.4
+      ]
+    },
+    {
+      "glb_node": "R-lower-keeper",
+      "unit_id": "lower-keeper",
+      "bounds_m": [
+        1.766,
+        0.132,
+        0.365,
+        1.834,
+        0.15975,
+        0.39
+      ]
+    },
+    {
+      "glb_node": "R-keeper-peg",
+      "unit_id": "keeper-peg",
+      "bounds_m": [
+        1.74575,
+        0.1370019,
+        0.367,
+        1.86975,
+        0.1489981,
+        0.379
+      ]
+    },
+    {
+      "glb_node": "R-upper-back",
+      "unit_id": "upper-back",
+      "bounds_m": [
+        1.75,
+        0.181,
+        2.1,
+        1.95,
+        0.2499861,
+        2.146
+      ]
+    },
+    {
+      "glb_node": "R-upper-front",
+      "unit_id": "upper-front",
+      "bounds_m": [
+        1.75,
+        0.1500139,
+        2.1,
+        1.95,
+        0.22,
+        2.146
+      ]
+    },
+    {
+      "glb_node": "R-upper-pivot",
+      "unit_id": "upper-pivot",
+      "bounds_m": [
+        1.67,
+        0.175,
+        2.1,
+        1.825,
+        0.225,
+        2.21
+      ]
+    },
+    {
+      "glb_node": "R-upper-stop",
+      "unit_id": "upper-stop",
+      "bounds_m": [
+        1.768,
+        0.1680099,
+        2.091,
+        1.832,
+        0.2319901,
+        2.109
+      ]
+    },
+    {
+      "glb_node": "R-upper-lock-pin",
+      "unit_id": "upper-lock-pin",
+      "bounds_m": [
+        1.7970009,
+        0.176,
+        2.102,
+        1.8029991,
+        0.224,
+        2.108
+      ]
+    },
+    {
+      "glb_node": "R-guide-peg-1",
+      "unit_id": "guide-peg-1",
+      "bounds_m": [
+        1.885,
+        0.1920025,
+        2.1,
+        1.901,
+        0.2079975,
+        2.15
+      ]
+    },
+    {
+      "glb_node": "R-guide-peg-2",
+      "unit_id": "guide-peg-2",
+      "bounds_m": [
+        1.844,
+        0.1920025,
+        2.1,
+        1.86,
+        0.2079975,
+        2.15
+      ]
+    },
+    {
+      "glb_node": "L-support-1",
+      "unit_id": "support-1",
+      "bounds_m": [
+        -1.315,
+        0.138,
+        0.0,
+        -1.185,
+        0.26,
+        0.422
+      ]
+    },
+    {
+      "glb_node": "L-support-2",
+      "unit_id": "support-2",
+      "bounds_m": [
+        -0.565,
+        0.138,
+        0.0,
+        -0.435,
+        0.26,
+        0.422
+      ]
+    },
+    {
+      "glb_node": "L-support-3",
+      "unit_id": "support-3",
+      "bounds_m": [
+        -1.315,
+        0.014,
+        0.0,
+        -1.185,
+        0.114,
+        0.022
+      ]
+    },
+    {
+      "glb_node": "L-support-4",
+      "unit_id": "support-4",
+      "bounds_m": [
+        -0.565,
+        0.014,
+        0.0,
+        -0.435,
+        0.114,
+        0.022
+      ]
+    }
+  ]
+}

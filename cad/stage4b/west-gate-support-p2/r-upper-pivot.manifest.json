@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assembly_id": "WG-P2-R-UPPER-PIVOT",
+  "revision": "WG-SUPPORT-P2-R1",
+  "basis": "D",
+  "cad_eligibility": "reference_only",
+  "unit": "m",
+  "frame": "right-handed-Z-up",
+  "files": {
+    "glb": {
+      "path": "r-upper-pivot.glb",
+      "sha256": "694c5f05f3a05ec64a910ae606780657a6d836bac595169bc7fbbe0920557f3c",
+      "size_bytes": 148448
+    }
+  },
+  "parts": [
+    {
+      "glb_node": "R-upper-pivot",
+      "unit_id": "upper-pivot",
+      "bounds_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.155,
+        0.05,
+        0.11
+      ]
+    }
+  ]
+}
