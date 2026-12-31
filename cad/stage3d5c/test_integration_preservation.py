@@ -125,10 +125,37 @@ class IntegrationPreservationTests(unittest.TestCase):
         self.git("read-tree", "--reset", "-u", self.submit)
         self.git("update-index", "--chmod=+x", "cad/stage3d5c/run.py")
         replacement = self.git("commit-tree", self.git("write-tree"), "-p", self.legacy, "-m", "mode")
-        self.reset(replacement)
+        # The synthetic commit keeps the index-only mode change. Clear the
+        # disposable checkout before switching back to the clean merge tree.
+        self.git("reset", "--hard", "-q", "HEAD")
         self.activate(self.merged_tree, self.main, replacement)
-        with self.assertRaisesRegex(ValueError, "INTEGRATION_AMENDMENT_MODE_MISMATCH"):
+        with self.assertRaisesRegex(
+            ValueError, r"^INTEGRATION_AMENDMENT_MODE_MISMATCH: cad/stage3d5c/run\.py$"
+        ):
             self.verify(replacement)
+
+    def test_accepts_single_fixture_repair_on_the_fixed_submission(self):
+        self.reset(self.submit)
+        for path in sorted(guard.FIXTURE_REPAIR_PATHS):
+            self.write(path, "fixture repair")
+        repair = self.commit("fixture repair")
+        merged_tree = self.merge_tree(self.main, repair)
+        self.activate(merged_tree, self.main, repair)
+        with patch.object(guard, "FIXTURE_REPAIR_PARENT", self.submit):
+            result = self.verify(repair)
+        self.assertEqual(result["checkout_tree"], merged_tree)
+        self.assertEqual(result["parents"], [self.main, repair])
+
+    def test_rejects_fixture_repair_with_an_extra_change(self):
+        self.reset(self.submit)
+        for path in sorted(guard.FIXTURE_REPAIR_PATHS):
+            self.write(path, "fixture repair")
+        self.write("cad/stage3d5c/run.py", "out-of-scope change")
+        repair = self.commit("fixture repair with an extra change")
+        self.activate(self.merge_tree(self.main, repair), self.main, repair)
+        with patch.object(guard, "FIXTURE_REPAIR_PARENT", self.submit):
+            with self.assertRaisesRegex(ValueError, "INTEGRATION_FIXTURE_REPAIR_PATHS_MISMATCH"):
+                self.verify(repair)
 
     def test_rejects_forged_merge_with_protected_blob_replaced(self):
         self.write("cad/original.fcstd", "wrong protected blob")

@@ -10,6 +10,11 @@ MAIN_COMMIT = "cac252e1c2b2f4f8a3ce815c3c662681f90b2b47"
 MAIN_TREE = "4cde5d0284b8dd6bafa33b5bcd0886bcabb74042"
 LEGACY_BASE = "6ed080ff38e50c7cb808d42ff0c36aeafc118ecd"
 LEGACY_HEAD = "bbf76540baa866c32b9c35612c6738dd679d72be"
+FIXTURE_REPAIR_PARENT = "752df3f28c668904edcbbe44d8895ac0a892cd2a"
+FIXTURE_REPAIR_PATHS = {
+    "cad/stage3d5c/integration_preservation.py",
+    "cad/stage3d5c/test_integration_preservation.py",
+}
 AMENDED_PATHS = {".github/workflows/stage3d5c.yml", "cad/stage3d5c/run.py"}
 NEW_PATHS = {
     "cad/stage3d5c/integration_preservation.py",
@@ -61,12 +66,18 @@ def verify_checkout(repo, submitted_head):
     if parents != [main_commit, submitted_head]:
         raise ValueError("INTEGRATION_PARENTS_MISMATCH")
     submitted, submitted_tree, submitted_parents = commit_identity(repo, submitted_head)
-    if submitted != submitted_head or submitted_parents != [LEGACY_HEAD]:
+    if submitted != submitted_head or submitted_parents not in ([LEGACY_HEAD], [FIXTURE_REPAIR_PARENT]):
         raise ValueError("INTEGRATION_SUBMISSION_PARENT_MISMATCH")
 
     legacy_base = tree_entries(repo, LEGACY_BASE)
     legacy = tree_entries(repo, LEGACY_HEAD)
     submission = tree_entries(repo, submitted_tree)
+    if submitted_parents == [FIXTURE_REPAIR_PARENT]:
+        require_paths_equal(
+            differences(tree_entries(repo, FIXTURE_REPAIR_PARENT), submission),
+            FIXTURE_REPAIR_PATHS,
+            "INTEGRATION_FIXTURE_REPAIR_PATHS_MISMATCH",
+        )
     amendment = differences(legacy, submission)
     require_paths_equal(amendment, AMENDED_PATHS | NEW_PATHS, "INTEGRATION_AMENDMENT_PATHS_MISMATCH")
     for path in sorted(amendment):
