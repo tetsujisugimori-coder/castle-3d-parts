@@ -13,10 +13,11 @@ def sha(b):return hashlib.sha256(b).hexdigest()
 def git(*a):return subprocess.check_output(['git','-c','safe.directory='+str(ROOT),*a],cwd=ROOT)
 def write(p,x):p.write_text(json.dumps(x,indent=2,allow_nan=False)+'\n',encoding='utf-8')
 
-def preserve(out):
-    base=git('ls-tree','-r','-z',BASE).split(b'\0')[:-1];rows={}
+def preserve(out, integration=None):
+    base_revision = BASE if integration is None else integration['base']
+    base=git('ls-tree','-r','-z',base_revision).split(b'\0')[:-1];rows={}
     for row in base:
-        meta,name=row.split(b'\t');p=name.decode();raw=git('show',BASE+':'+p);actual=(ROOT/p).read_bytes()
+        meta,name=row.split(b'\t');p=name.decode();raw=git('show',base_revision+':'+p);actual=(ROOT/p).read_bytes()
         if p!='LOG.md' and raw!=actual:raise ValueError('BASE_BYTES_CHANGED:'+p)
         if p=='LOG.md' and not actual.startswith(raw):raise ValueError('LOG_HISTORY_NOT_PRESERVED')
         rows[p]={'size_bytes':len(raw),'sha256':sha(raw),'current_size':len(actual),'current_sha256':sha(actual),'equal':raw==actual,'allowed_additive_log':p=='LOG.md'}
@@ -24,10 +25,11 @@ def preserve(out):
     paths=git('ls-files','-z').decode().split('\0')[:-1]
     base_paths=set(rows)
     added=set(paths)-base_paths
-    if any(not (p.startswith(('cad/stage3d5c/','docs/stage3d5c/')) or p=='.github/workflows/stage3d5c.yml') for p in added):raise ValueError('UNAPPROVED_ADDED_PATH')
+    if integration is None and any(not (p.startswith(('cad/stage3d5c/','docs/stage3d5c/')) or p=='.github/workflows/stage3d5c.yml') for p in added):raise ValueError('UNAPPROVED_ADDED_PATH')
     if base_paths-set(paths):raise ValueError('REMOVED_TRACKED_PATH')
-    paths+= [p.relative_to(ROOT).as_posix() for d in ('cad/stage3d5c','docs/stage3d5c') for p in (ROOT/d).rglob('*') if p.is_file() and '__pycache__' not in str(p)]
-    paths+=['.github/workflows/stage3d5c.yml']
+    if integration is None:
+        paths+= [p.relative_to(ROOT).as_posix() for d in ('cad/stage3d5c','docs/stage3d5c') for p in (ROOT/d).rglob('*') if p.is_file() and '__pycache__' not in str(p)]
+        paths+=['.github/workflows/stage3d5c.yml']
     manifest={}
     for p in sorted(set(paths)):
         raw=(ROOT/p).read_bytes();dst=out/'source'/p;dst.parent.mkdir(parents=True,exist_ok=True);dst.write_bytes(raw)
@@ -35,9 +37,16 @@ def preserve(out):
     write(out/'source-manifest.json',manifest)
     return manifest
 
-def main(out,with_native):
+def main(out,with_native,*,integration_main=False):
+    integration = None
+    if integration_main:
+        from integration_preservation import verify_checkout
+
+        integration = verify_checkout(ROOT, os.environ.get('SUBMITTED_HEAD'))
     out.mkdir(parents=True,exist_ok=False);tmp=out/'tmp';tmp.mkdir();os.environ['TMPDIR']=str(tmp.resolve())
-    m=preserve(out);write(out/'identity.json',{'git':git('show','-s','--format=%H %T %P').decode().strip(),'submitted_head':os.environ.get('SUBMITTED_HEAD'),'status':git('status','--porcelain').decode(),'started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'base':BASE})
+    if integration is not None:
+        write(out/'integration-preservation.json', integration)
+    m=preserve(out, integration);write(out/'identity.json',{'git':git('show','-s','--format=%H %T %P').decode().strip(),'submitted_head':os.environ.get('SUBMITTED_HEAD'),'status':git('status','--porcelain').decode(),'started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'base':BASE if integration is None else integration['base']})
     commands=[]
     def run(label,args):
         with (out/(label+'.stdout')).open('wb') as so,(out/(label+'.stderr')).open('wb') as se:
@@ -80,4 +89,4 @@ def main(out,with_native):
     manifest={p.relative_to(out).as_posix():{'size_bytes':p.stat().st_size,'sha256':sha(p.read_bytes())} for p in out.rglob('*') if p.is_file()}
     write(out/'manifest.json',manifest)
 
-if __name__=='__main__':main(Path(sys.argv[1]).resolve(),'--native' in sys.argv)
+if __name__=='__main__':main(Path(sys.argv[1]).resolve(),'--native' in sys.argv,integration_main='--integration-main' in sys.argv)
